@@ -62,6 +62,11 @@ export interface ImportOption {
 export type ImportOptionData = Omit<ImportOption, "id">;
 
 const bitwardenExportHelp = "https://jamitd.co.uk/help/export-your-data/";
+
+/** This fork and Bitwarden write the same export formats, so one option imports both. It is the one
+ *  place where the Bitwarden name is kept on purpose, for people moving their vault over. */
+export const bitwardenSourceName = "Bitwarden / JAM Vault";
+
 const chromeImportHelp = "https://jamitd.co.uk/help/import-from-chrome/";
 
 /** Every supported importer, keyed by id. This is the canonical, exhaustively-checked source —
@@ -83,25 +88,25 @@ export const importOptionsById = deepFreeze({
     instructionLink: "https://jamitd.co.uk/help/import-from-1password/",
   },
   bitwardenjson: {
-    name: "JAM Vault (json)",
+    name: `${bitwardenSourceName} (json)`,
     featuredImporter: true,
     isBrowser: false,
     acceptedFileTypes: ["json"],
     pasteFormats: ["json"],
     hasDirectImporter: false,
     loaders: [Loader.file],
-    sourceName: "JAM Vault",
+    sourceName: bitwardenSourceName,
     instructionLink: bitwardenExportHelp,
   },
   bitwardencsv: {
-    name: "JAM Vault (csv)",
+    name: `${bitwardenSourceName} (csv)`,
     featuredImporter: true,
     isBrowser: false,
     acceptedFileTypes: ["csv"],
     pasteFormats: ["csv"],
     hasDirectImporter: false,
     loaders: [Loader.file],
-    sourceName: "JAM Vault",
+    sourceName: bitwardenSourceName,
     instructionLink: bitwardenExportHelp,
   },
   // `loaders` here is `[Loader.file]` for chromecsv and every other Chromium-family entry
