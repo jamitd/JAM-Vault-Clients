@@ -30,15 +30,11 @@ nx affected --target=build --base=origin/main
 # Build, lint, and test every project at once
 npx nx run-many --target=build,test,lint --all
 
-# Most projects default to the "oss-dev" build, so if you need the bitwarden license build add a --configuration
-npx nx build cli --configuration=commercial-dev
-
 # If you need a production build drop the "dev" suffix
-npx nx build cli --configuration=oss # or "commercial"
+npx nx build cli --configuration=oss
 
 # Configurations can also be passed to run-many
-# For example: to run all Bitwarden licensed builds
-npx nx run-many --target=build,test,lint --all --configuration=commercial
+npx nx run-many --target=build,test,lint --all --configuration=oss
 
 # Outputs are distributed in a root level /dist/ folder
 
