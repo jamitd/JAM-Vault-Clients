@@ -42,7 +42,7 @@ export class GetAppsDialogComponent {
       ],
     },
     { nameKey: "getAppsBrowserExtension", downloads: [] },
-    { nameKey: "getAppsAndroid", downloads: [] },
+    { nameKey: "getAppsAndroid", downloads: [{ label: "Android", url: AppDownloads.Android }] },
     { nameKey: "getAppsIphone", downloads: [] },
     { nameKey: "getAppsMac", downloads: [] },
   ];

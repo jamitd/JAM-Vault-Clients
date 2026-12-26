@@ -2,6 +2,7 @@ import { MenuItemConstructorOptions, app } from "electron";
 
 import { I18nService } from "@bitwarden/common/platform/abstractions/i18n.service";
 import { MessagingService } from "@bitwarden/common/platform/abstractions/messaging.service";
+import { AppDownloads } from "@bitwarden/common/platform/misc/app-downloads";
 import { UrlType } from "@bitwarden/common/platform/misc/safe-urls";
 
 import { SafeShell } from "../../platform/main/safe-shell.main";
@@ -157,9 +158,9 @@ export class HelpMenu implements IMenubarMenu {
       },
       {
         id: "android",
-        label: this.i18nService.t("appComingSoon", "Android"),
+        label: this.i18nService.t("appTestVersion", "Android"),
         visible: !isMacAppStore(), // Apple Guideline 2.3.10 - Accurate Metadata
-        enabled: false,
+        click: () => this.shell.openExternal(AppDownloads.Android, UrlType.WebUrl),
       },
     ];
   }
