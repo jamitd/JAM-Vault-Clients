@@ -221,12 +221,11 @@ describe("PremiumUpgradeNudgeComponent", () => {
   });
 
   describe("price line", () => {
-    it("shows the monthly Premium price", async () => {
+    it("shows the yearly price", async () => {
       await setup();
 
-      expect(priceLine()?.textContent).toContain("$10.00");
-      expect(priceLine()?.textContent).toMatch(/\/ month\b/);
-      expect(priceLine()?.textContent).toContain("cancelAnytime");
+      expect(priceLine()?.textContent).toContain("£120.00");
+      expect(priceLine()?.textContent).toMatch(/\/ year\b/);
     });
 
     it("appears when pricing arrives after the first render", async () => {
@@ -238,15 +237,13 @@ describe("PremiumUpgradeNudgeComponent", () => {
       tier$.next(premiumTier(120));
       fixture.detectChanges();
 
-      expect(priceLine()?.textContent).toContain("$10.00");
+      expect(priceLine()?.textContent).toContain("£120.00");
     });
 
     it("is hidden when the Premium tier has no annual price", async () => {
       await setup({ clientType: ClientType.Browser, tier$: of(premiumTier(undefined)) });
 
       expect(priceLine()).toBeNull();
-      expect(text()).not.toContain("cancelAnytime");
-      expect(text()).not.toContain("secureCheckoutViaStripe");
     });
 
     it("is hidden when pricing fails, without closing the dialog or blocking upgrade", async () => {
@@ -341,33 +338,30 @@ describe("PremiumUpgradeNudgeComponent", () => {
   });
 
   describe("layout by client type", () => {
-    it("renders the extension sheet with Not now, Stripe subtext and external-link icon", async () => {
+    it("renders the extension sheet with Not now and external-link icon", async () => {
       await setup({ clientType: ClientType.Browser });
 
       expect(dismissButton().textContent?.trim()).toBe("notNow");
-      expect(priceLine()?.textContent).toContain("secureCheckoutViaStripe");
       expect(upgradeButton().querySelector(".bwi-external-link")).not.toBeNull();
       expect(query("footer")).toBeNull();
     });
 
-    it("renders the web modal with Close in the footer and no external checkout cues", async () => {
+    it("renders the web modal with Close in the footer and no external-link icon", async () => {
       await setup({ clientType: ClientType.Web });
 
       expect(query("footer #premium-upgrade-nudge_button_dismiss")?.textContent?.trim()).toBe(
         "close",
       );
       expect(query("footer #premium-upgrade-nudge_button_upgrade")).not.toBeNull();
-      expect(text()).not.toContain("secureCheckoutViaStripe");
       expect(upgradeButton().querySelector(".bwi-external-link")).toBeNull();
     });
 
-    it("renders the desktop modal with Close in the footer plus external checkout cues", async () => {
+    it("renders the desktop modal with Close in the footer plus external-link icon", async () => {
       await setup({ clientType: ClientType.Desktop });
 
       expect(query("footer #premium-upgrade-nudge_button_dismiss")?.textContent?.trim()).toBe(
         "close",
       );
-      expect(priceLine()?.textContent).toContain("secureCheckoutViaStripe");
       expect(upgradeButton().querySelector(".bwi-external-link")).not.toBeNull();
     });
   });

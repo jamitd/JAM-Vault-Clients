@@ -8298,6 +8298,12 @@
   "prioritySupport247": {
     "message": "24/7 priority support"
   },
+  "seePlans": {
+    "message": "See plans"
+  },
+  "year": {
+    "message": "year"
+  },
   "advancedOnlineSecurity": {
     "message": "Advanced online security"
   },

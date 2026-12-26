@@ -60,8 +60,7 @@ describe("ExternalCheckoutPremiumUpgradeNudgeService", () => {
   const account = { id: userId } as Account;
   const checkoutSessionUrl = "https://checkout.stripe.com/session";
   const webVaultUrl = "https://vault.bitwarden.com";
-  const webVaultSubscriptionUrl =
-    webVaultUrl + "/#/settings/subscription/premium?callToAction=upgradeToPremium";
+  const webVaultSubscriptionUrl = webVaultUrl + "/#/plans";
   const options: PremiumUpgradeNudgeOptions = {
     titleKey: "title",
     descriptionKey: "description",
@@ -523,7 +522,7 @@ describe("ExternalCheckoutPremiumUpgradeNudgeService", () => {
         await openNudgeAndUpgrade();
 
         expect(platformUtilsService.launchUri).toHaveBeenCalledWith(
-          selfHostedVaultUrl + "/#/settings/subscription/premium?callToAction=upgradeToPremium",
+          selfHostedVaultUrl + "/#/plans",
         );
         expect(billingApiService.createPremiumCheckoutSession).not.toHaveBeenCalled();
         expect(premiumCheckoutPendingService.markCheckoutLaunched).not.toHaveBeenCalled();

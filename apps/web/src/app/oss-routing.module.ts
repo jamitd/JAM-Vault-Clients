@@ -54,6 +54,7 @@ import {
 } from "@bitwarden/auth/angular";
 import { canAccessEmergencyAccess } from "@bitwarden/common/admin-console/abstractions/organization/organization.service.abstraction";
 import { PolicyType } from "@bitwarden/common/admin-console/enums";
+import { PLANS_ROUTE } from "@bitwarden/common/billing/types/jam-vault-plans";
 import { FeatureFlag } from "@bitwarden/common/enums/feature-flag.enum";
 import { ConfigService } from "@bitwarden/common/platform/abstractions/config/config.service";
 import { AnonLayoutWrapperComponent, AnonLayoutWrapperData } from "@bitwarden/components";
@@ -91,6 +92,7 @@ import { SsoLoginFailedComponent } from "./auth/sso/sso-login-failed.component";
 import { VerifyEmailTokenComponent } from "./auth/verify-email-token.component";
 import { VerifyRecoverDeleteComponent } from "./auth/verify-recover-delete.component";
 import { PremiumCheckoutSuccessComponent } from "./billing/individual/premium-checkout/premium-checkout-success.component";
+import { PlansComponent } from "./billing/plans/plans.component";
 import { SponsoredFamiliesComponent } from "./billing/settings/sponsored-families.component";
 import { CompleteTrialInitiationComponent } from "./billing/trial-initiation/complete-trial-initiation/complete-trial-initiation.component";
 import { freeTrialTextResolver } from "./billing/trial-initiation/complete-trial-initiation/resolver/free-trial-text.resolver";
@@ -673,6 +675,17 @@ const routes: Routes = [
         children: [{ path: "", component: PremiumCheckoutSuccessComponent }],
       },
       {
+        path: PLANS_ROUTE,
+        data: {
+          pageTitle: { key: "jamVaultPlans" },
+          titleId: "plans",
+          hidePageIcon: true,
+          hideCardWrapper: true,
+          maxWidth: "4xl",
+        } satisfies RouteDataProperties & AnonLayoutWrapperData,
+        children: [{ path: "", component: PlansComponent }],
+      },
+      {
         path: AuthRoute.ChangePassword,
         component: ChangePasswordComponent,
         canActivate: [authGuard],
@@ -779,7 +792,7 @@ const routes: Routes = [
           {
             path: "add-plan",
             component: CreateOrganizationComponent,
-            data: { titleId: "addPlan" } satisfies RouteDataProperties,
+            data: { titleId: "setUpOrganization" } satisfies RouteDataProperties,
           },
           {
             path: "subscription",

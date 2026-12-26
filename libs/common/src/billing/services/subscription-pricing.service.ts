@@ -1,5 +1,6 @@
 import {
   combineLatest,
+  defer,
   from,
   map,
   Observable,
@@ -22,7 +23,7 @@ import { BillingApiServiceAbstraction } from "../abstractions";
 import { SubscriptionPricingServiceAbstraction } from "../abstractions/subscription-pricing.service.abstraction";
 import { PlanType } from "../enums";
 import { PlanResponse } from "../models/response/plan.response";
-import { PremiumPlanResponse } from "../models/response/premium-plan.response";
+import { JamVaultPrices } from "../types/jam-vault-plans";
 import {
   BusinessSubscriptionPricingTier,
   BusinessSubscriptionPricingTierIds,
@@ -113,59 +114,28 @@ export class DefaultSubscriptionPricingService implements SubscriptionPricingSer
     shareReplay({ bufferSize: 1, refCount: false }),
   );
 
-  private premiumPlanResponse$: Observable<PremiumPlanResponse> = combineLatest([
-    this.environmentService.environment$,
-    this.bypassSelfHostPremiumCheck$,
-  ]).pipe(
-    take(1),
-    switchMap(([environment, bypassSelfHostCheck]) =>
-      !environment.isCloud() && !bypassSelfHostCheck
-        ? of({ seat: undefined, storage: undefined } as unknown as PremiumPlanResponse)
-        : from(this.billingApiService.getPremiumPlan()).pipe(
-            catchError((error: unknown) => {
-              this.logService.error("Failed to fetch premium plan from API", error);
-              return throwError(() => error); // Re-throw to propagate to higher-level error handler
-            }),
-          ),
-    ),
-    shareReplay({ bufferSize: 1, refCount: false }),
-  );
-
   private featureBasedUpgradePaths$ = this.configService.getFeatureFlag$(
     FeatureFlag.PM42214_FeatureBasedUpgradePaths,
   );
 
-  private premium$: Observable<PersonalSubscriptionPricingTier> = combineLatest([
-    this.premiumPlanResponse$,
-    this.featureBasedUpgradePaths$,
-  ]).pipe(
-    map(([premiumPlan, featureBasedUpgradePaths]) => ({
+  // JAM Vault sets its own prices, so this doesn't ask the server, which has no pricing service.
+  private premium$: Observable<PersonalSubscriptionPricingTier> = defer(() =>
+    of({
       id: PersonalSubscriptionPricingTierIds.Premium,
       name: this.i18nService.t("premium"),
       description: this.i18nService.t("advancedOnlineSecurity"),
       availableCadences: [SubscriptionCadenceIds.Annually],
       passwordManager: {
-        type: "standalone",
-        annualPrice: premiumPlan.seat?.price,
-        annualPricePerAdditionalStorageGB: premiumPlan.storage?.price,
-        providedStorageGB: premiumPlan.storage?.provided,
-        features: featureBasedUpgradePaths
-          ? [
-              this.featureTranslations.builtInVerificationCodes(),
-              this.featureTranslations.reportsOnRiskyPasswords(),
-              this.featureTranslations.secureFileStorageAndSharing(),
-              this.featureTranslations.trustedEmergencyContacts(),
-              this.featureTranslations.prioritySupport247(),
-            ]
-          : [
-              this.featureTranslations.builtInAuthenticator(),
-              this.featureTranslations.secureFileStorage(),
-              this.featureTranslations.emergencyAccess(),
-              this.featureTranslations.breachMonitoring(),
-              this.featureTranslations.andMoreFeatures(),
-            ],
+        type: "standalone" as const,
+        annualPrice: JamVaultPrices.individual.annual,
+        features: [
+          this.featureTranslations.builtInVerificationCodes(),
+          this.featureTranslations.reportsOnRiskyPasswords(),
+          this.featureTranslations.secureFileStorageAndSharing(),
+          this.featureTranslations.trustedEmergencyContacts(),
+        ],
       },
-    })),
+    }),
   );
 
   private families$: Observable<PersonalSubscriptionPricingTier> = combineLatest([
@@ -335,29 +305,9 @@ export class DefaultSubscriptionPricingService implements SubscriptionPricingSer
     );
 
   private featureTranslations = {
-    builtInAuthenticator: () => ({
-      key: "builtInAuthenticator",
-      value: this.i18nService.t("builtInAuthenticator"),
-    }),
-    emergencyAccess: () => ({
-      key: "emergencyAccess",
-      value: this.i18nService.t("emergencyAccess"),
-    }),
-    breachMonitoring: () => ({
-      key: "breachMonitoring",
-      value: this.i18nService.t("breachMonitoring"),
-    }),
-    andMoreFeatures: () => ({
-      key: "andMoreFeatures",
-      value: this.i18nService.t("andMoreFeatures"),
-    }),
     premiumAccounts: () => ({
       key: "premiumAccounts",
       value: this.i18nService.t("premiumAccounts"),
-    }),
-    secureFileStorage: () => ({
-      key: "secureFileStorage",
-      value: this.i18nService.t("secureFileStorage"),
     }),
     familiesUnlimitedSharing: () => ({
       key: "familiesUnlimitedSharing",
@@ -382,10 +332,6 @@ export class DefaultSubscriptionPricingService implements SubscriptionPricingSer
     trustedEmergencyContacts: () => ({
       key: "trustedEmergencyContacts",
       value: this.i18nService.t("trustedEmergencyContacts"),
-    }),
-    prioritySupport247: () => ({
-      key: "prioritySupport247",
-      value: this.i18nService.t("prioritySupport247"),
     }),
     premiumAccountsV2: () => ({
       key: "premiumAccountsV2",
