@@ -17,6 +17,11 @@
       </button>
     </bit-item>
     <bit-item>
+      <a bit-item-content [routerLink]="legalNoticesLink">
+        {{ "legalNotices" | i18n }}
+      </a>
+    </bit-item>
+    <bit-item>
       <button type="button" bit-item-content (click)="launchHelp()">
         {{ "helpCenter" | i18n }}
         <i slot="end" class="bwi bwi-external-link" aria-hidden="true"></i>

@@ -48,7 +48,12 @@ import {
 import { canAccessAutoConfirmSettings } from "@bitwarden/auto-confirm/angular";
 import { FeatureFlag } from "@bitwarden/common/enums/feature-flag.enum";
 import { RestrictedCipherAction } from "@bitwarden/common/vault/utils/restricted-cipher-policy";
-import { AnonLayoutWrapperComponent, AnonLayoutWrapperData } from "@bitwarden/components";
+import {
+  AnonLayoutWrapperComponent,
+  AnonLayoutWrapperData,
+  LEGAL_NOTICES_ROUTE,
+  LegalNoticesComponent,
+} from "@bitwarden/components";
 import { canActivateImportType, IMPORT_DESTINATION_ROUTE_PATH } from "@bitwarden/importer-ui";
 import {
   LockComponent,
@@ -733,6 +738,20 @@ const routes: Routes = [
           // `TwoFactorAuthComponent` manually sets its icon based on the 2fa type
           pageIcon: null,
         } satisfies RouteDataProperties & ExtensionAnonLayoutWrapperData,
+      },
+      {
+        path: LEGAL_NOTICES_ROUTE,
+        data: {
+          pageTitle: {
+            key: "legalNotices",
+          },
+          hidePageIcon: true,
+          showBackButton: true,
+          hideFooter: true,
+          contentVerticalPadding: "compact",
+          elevation: 2,
+        } satisfies RouteDataProperties & ExtensionAnonLayoutWrapperData,
+        children: [{ path: "", component: LegalNoticesComponent }],
       },
       {
         path: AuthRoute.ChangePassword,

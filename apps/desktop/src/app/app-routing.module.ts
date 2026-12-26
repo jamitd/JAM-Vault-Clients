@@ -45,7 +45,12 @@ import {
 } from "@bitwarden/auth/angular";
 import { FeatureFlag } from "@bitwarden/common/enums/feature-flag.enum";
 import { ConfigService } from "@bitwarden/common/platform/abstractions/config/config.service";
-import { AnonLayoutWrapperComponent, AnonLayoutWrapperData } from "@bitwarden/components";
+import {
+  AnonLayoutWrapperComponent,
+  AnonLayoutWrapperData,
+  LEGAL_NOTICES_ROUTE,
+  LegalNoticesComponent,
+} from "@bitwarden/components";
 import { canActivateImportType, IMPORT_DESTINATION_ROUTE_PATH } from "@bitwarden/importer-ui";
 import {
   LockComponent,
@@ -252,6 +257,17 @@ export const routes: Routes = [
             outlet: "header-actions",
           },
         ],
+      },
+      {
+        path: LEGAL_NOTICES_ROUTE,
+        data: {
+          pageTitle: {
+            key: "legalNotices",
+          },
+          hidePageIcon: true,
+          maxWidth: "lg",
+        } satisfies AnonLayoutWrapperData,
+        children: [{ path: "", component: LegalNoticesComponent }],
       },
       {
         path: AuthRoute.Sso,

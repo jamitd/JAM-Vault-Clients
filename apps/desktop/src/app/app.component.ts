@@ -56,7 +56,13 @@ import { InternalFolderService } from "@bitwarden/common/vault/abstractions/fold
 import { PremiumUpgradePromptService } from "@bitwarden/common/vault/abstractions/premium-upgrade-prompt.service";
 import { CipherType } from "@bitwarden/common/vault/enums";
 import { RestrictedItemTypesService } from "@bitwarden/common/vault/services/restricted-item-types.service";
-import { DialogRef, DialogService, ToastOptions, ToastService } from "@bitwarden/components";
+import {
+  DialogRef,
+  DialogService,
+  LEGAL_NOTICES_ROUTE,
+  ToastOptions,
+  ToastService,
+} from "@bitwarden/components";
 import { CredentialGeneratorHistoryDialogComponent } from "@bitwarden/generator-components";
 import { KeyService, BiometricStateService } from "@bitwarden/key-management";
 // eslint-disable-next-line no-restricted-imports
@@ -255,6 +261,9 @@ export class AppComponent implements OnInit, OnDestroy {
           case "openTroubleshootingDialog":
             TroubleshootingDialogComponent.open(this.dialogService);
             break;
+          case "openLegalNotices":
+            await this.router.navigate([LEGAL_NOTICES_ROUTE]);
+            break;
           case "openPremium":
             await this.premiumUpgradePromptService.promptForPremium();
             break;
@@ -342,9 +351,7 @@ export class AppComponent implements OnInit, OnDestroy {
               type: "info",
             });
             if (emailVerificationConfirmed) {
-              this.platformUtilsService.launchUri(
-                "https://jamitd.co.uk/help/create-account/",
-              );
+              this.platformUtilsService.launchUri("https://jamitd.co.uk/help/create-account/");
             }
             break;
           }
