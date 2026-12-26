@@ -22502,5 +22502,8 @@
         "example": "12"
       }
     }
+  },
+  "setUpOrganizationDesc": {
+    "message": "This page is for JAM IT & Design to set up a business or family with a licence file. If you want a plan for yourself, your family or your business, you don't need it."
   }
 }
