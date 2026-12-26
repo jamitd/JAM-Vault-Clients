@@ -9,11 +9,8 @@ import { PremiumCheckoutPendingService } from "@bitwarden/common/billing/abstrac
 import { BillingApiServiceAbstraction } from "@bitwarden/common/billing/abstractions/billing-api.service.abstraction";
 import { SubscriptionPricingServiceAbstraction } from "@bitwarden/common/billing/abstractions/subscription-pricing.service.abstraction";
 import { PremiumCheckoutSessionPlatform } from "@bitwarden/common/billing/models/request/premium-checkout-session.request";
-import {
-  PersonalSubscriptionPricingTier,
-  PersonalSubscriptionPricingTierIds,
-  SubscriptionCadenceIds,
-} from "@bitwarden/common/billing/types/subscription-pricing-tier";
+import { PLANS_ROUTE } from "@bitwarden/common/billing/types/jam-vault-plans";
+import { PersonalSubscriptionPricingTier } from "@bitwarden/common/billing/types/subscription-pricing-tier";
 import { FeatureFlag } from "@bitwarden/common/enums/feature-flag.enum";
 import { ConfigService } from "@bitwarden/common/platform/abstractions/config/config.service";
 import { EnvironmentService } from "@bitwarden/common/platform/abstractions/environment.service";
@@ -53,9 +50,8 @@ export class PremiumUpgradeDialogComponent {
   protected readonly upgrading = signal(false);
 
   protected readonly cardDetails$: Observable<SubscriptionPricingCardDetails | null> =
-    this.subscriptionPricingService.getPersonalSubscriptionPricingTiers$().pipe(
-      map((tiers) => tiers.find((tier) => tier.id === PersonalSubscriptionPricingTierIds.Premium)),
-      map((tier) => this.mapPremiumTierToCardDetails(tier!)),
+    this.subscriptionPricingService.getPremiumSubscriptionPricingTier$().pipe(
+      map((tier) => this.mapPremiumTierToCardDetails(tier)),
       catchError((error: unknown) => {
         this.toastService.showToast({
           variant: "error",
@@ -124,10 +120,7 @@ export class PremiumUpgradeDialogComponent {
           }
         }
       } else {
-        const vaultUrl =
-          environment.getWebVaultUrl() +
-          "/#/settings/subscription/premium?callToAction=upgradeToPremium";
-        this.platformUtilsService.launchUri(vaultUrl);
+        this.platformUtilsService.launchUri(`${environment.getWebVaultUrl()}/#/${PLANS_ROUTE}`);
       }
     } catch (error: unknown) {
       this.toastService.showToast({
@@ -165,12 +158,12 @@ export class PremiumUpgradeDialogComponent {
       tagline: tier.description,
       price: tier.passwordManager.annualPrice
         ? {
-            amount: tier.passwordManager.annualPrice / 12,
-            cadence: SubscriptionCadenceIds.Monthly,
+            amount: tier.passwordManager.annualPrice,
+            cadence: "year",
           }
         : undefined,
       button: {
-        text: this.i18nService.t("upgradeNow"),
+        text: this.i18nService.t("seePlans"),
         type: "primary",
         icon: { type: "bwi-external-link", position: "after" },
       },

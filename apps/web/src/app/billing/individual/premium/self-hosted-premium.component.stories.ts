@@ -1,38 +1,15 @@
 import { importProvidersFrom } from "@angular/core";
-import { ActivatedRoute, Router } from "@angular/router";
+import { provideRouter } from "@angular/router";
 import { applicationConfig, Meta, moduleMetadata, StoryObj } from "@storybook/angular";
 import { of } from "rxjs";
 
 import { AccountService } from "@bitwarden/common/auth/abstractions/account.service";
 import { BillingAccountProfileStateService } from "@bitwarden/common/billing/abstractions";
-import { FeatureFlag } from "@bitwarden/common/enums/feature-flag.enum";
-import { ConfigService } from "@bitwarden/common/platform/abstractions/config/config.service";
-import { EnvironmentService } from "@bitwarden/common/platform/abstractions/environment.service";
-import { DialogService, ToastService } from "@bitwarden/components";
+import { PlatformUtilsService } from "@bitwarden/common/platform/abstractions/platform-utils.service";
 
 import { PreloadedEnglishI18nModule } from "../../../core/tests";
 
 import { SelfHostedPremiumComponent } from "./self-hosted-premium.component";
-
-const mockAccountService = {
-  activeAccount$: of({ id: "user-1", email: "user@example.com" }),
-};
-
-const mockBillingAccountProfileStateService = {
-  hasPremiumFromAnyOrganization$: () => of(false),
-  hasPremiumPersonally$: () => of(false),
-};
-
-const mockEnvironmentService = {
-  cloudWebVaultUrl$: of("https://vault.jamitd.co.uk"),
-};
-
-const mockDialogService: Partial<DialogService> = {};
-const mockToastService = { showToast: () => {} };
-const mockRouter = { navigate: () => Promise.resolve(true) };
-const mockConfigService = {
-  getFeatureFlag$: (flag: FeatureFlag) => of(flag === FeatureFlag.PM42214_FeatureBasedUpgradePaths),
-} as unknown as ConfigService;
 
 export default {
   title: "Billing/Individual/Self-Hosted Premium",
@@ -40,26 +17,24 @@ export default {
   decorators: [
     moduleMetadata({
       providers: [
-        { provide: ActivatedRoute, useValue: {} },
-        { provide: Router, useValue: mockRouter },
-        { provide: AccountService, useValue: mockAccountService },
+        {
+          provide: AccountService,
+          useValue: { activeAccount$: of({ id: "user-1", email: "user@example.com" }) },
+        },
         {
           provide: BillingAccountProfileStateService,
-          useValue: mockBillingAccountProfileStateService,
+          useValue: { hasPremiumPersonally$: () => of(false) },
         },
-        { provide: EnvironmentService, useValue: mockEnvironmentService },
-        { provide: DialogService, useValue: mockDialogService },
-        { provide: ToastService, useValue: mockToastService },
-        { provide: ConfigService, useValue: mockConfigService },
+        { provide: PlatformUtilsService, useValue: { launchUri: () => {} } },
       ],
     }),
     applicationConfig({
-      providers: [importProvidersFrom(PreloadedEnglishI18nModule)],
+      providers: [importProvidersFrom(PreloadedEnglishI18nModule), provideRouter([])],
     }),
   ],
 } as Meta<SelfHostedPremiumComponent>;
 
 type Story = StoryObj<SelfHostedPremiumComponent>;
 
-/** Self-hosted upgrade page — Premium and Families cards, including the Families feature list. */
+/** The upgrade page, with the Individual, Family and Business plans. */
 export const Default: Story = {};

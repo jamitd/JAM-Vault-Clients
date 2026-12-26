@@ -2843,12 +2843,6 @@
   "newOrganization": {
     "message": "New organization"
   },
-  "addPlan": {
-    "message": "Add plan"
-  },
-  "addPlanDesc": {
-    "message": "You can create a new shared vault with 1 other person for free. If you'd like to store, manage, and share items with more people, you will need to add a new plan first. Just know that some options may require a billing change."
-  },
   "noOrganizationsList": {
     "message": "You do not belong to any organizations. Organizations allow you to securely share items with other users."
   },
@@ -17446,17 +17440,184 @@
       }
     }
   },
-  "alreadyHaveSubscriptionQuestion": {
-    "message": "Already have a subscription?"
-  },
   "alreadyHaveSubscriptionSelfHostedMessageV2": {
     "message": "Open the subscription page on your JAM Vault account and download your license file. Then return to this screen and upload it below."
   },
-  "alreadyHaveSubscriptionSelfHostedMessageV3": {
-    "message": "On your cloud environment, log in to your JAM Vault account, open the subscription page, and download your license file. Then, return to this screen and upload it."
-  },
   "viewAllPlans": {
     "message": "View all plans"
+  },
+  "plans": {
+    "message": "Plans"
+  },
+  "seePlans": {
+    "message": "See plans"
+  },
+  "jamVaultPlans": {
+    "message": "JAM Vault plans"
+  },
+  "comparePlans": {
+    "message": "Compare plans"
+  },
+  "choosePlanDesc": {
+    "message": "Choose the plan that fits you, your family or your business."
+  },
+  "planNameIndividual": {
+    "message": "Individual"
+  },
+  "planNameFamily": {
+    "message": "Family"
+  },
+  "planNameBusiness": {
+    "message": "Business"
+  },
+  "individualPlanDesc": {
+    "message": "For one person"
+  },
+  "familyPlanDesc": {
+    "message": "For you and your family"
+  },
+  "businessPlanDesc": {
+    "message": "For your team"
+  },
+  "buyThisPlan": {
+    "message": "Buy this plan"
+  },
+  "notOnSaleYet": {
+    "message": "Not on sale yet"
+  },
+  "buyingNotOpenYet": {
+    "message": "Buying online isn't open yet"
+  },
+  "buyingNotOpenYetDesc": {
+    "message": "You can't buy an Individual or Family plan here yet. For a Business plan, contact us."
+  },
+  "contactUs": {
+    "message": "Contact us"
+  },
+  "businessPlanEmailSubject": {
+    "message": "JAM Vault for my business"
+  },
+  "businessPlanEmailUs": {
+    "message": "Buying for a business? You can also email us at"
+  },
+  "familyPlanPeople": {
+    "message": "Up to $COUNT$ people included",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "6"
+      }
+    }
+  },
+  "familyPlanExtraPeople": {
+    "message": "Add more people, up to $COUNT$ in total, for $PRICE$ each a year",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "10"
+      },
+      "price": {
+        "content": "$2",
+        "example": "£6"
+      }
+    }
+  },
+  "familyPlanSharedVaults": {
+    "message": "Shared vaults for family passwords"
+  },
+  "familyPlanEverythingInIndividual": {
+    "message": "Everything in Individual, for each person"
+  },
+  "familyPlanPeopleRange": {
+    "message": "$INCLUDED$ included, up to $MAX$",
+    "placeholders": {
+      "included": {
+        "content": "$1",
+        "example": "6"
+      },
+      "max": {
+        "content": "$2",
+        "example": "10"
+      }
+    }
+  },
+  "businessPlanAnnualPrice": {
+    "message": "Or $PRICE$ per user, paid yearly",
+    "placeholders": {
+      "price": {
+        "content": "$1",
+        "example": "£32.89"
+      }
+    }
+  },
+  "businessPlanSharedVaults": {
+    "message": "Shared vaults and groups for teams"
+  },
+  "businessPlanControls": {
+    "message": "Security policies and an activity log"
+  },
+  "businessPlanRecovery": {
+    "message": "Account recovery for staff"
+  },
+  "businessPlanPeople": {
+    "message": "Priced per user"
+  },
+  "planFeature": {
+    "message": "Feature"
+  },
+  "planFeaturePeople": {
+    "message": "People"
+  },
+  "planFeatureUnlimitedItems": {
+    "message": "Unlimited passwords, passkeys, cards and notes"
+  },
+  "planFeatureApps": {
+    "message": "Web vault, browser extension, and desktop and Android apps"
+  },
+  "planFeatureGenerator": {
+    "message": "Password and username generator"
+  },
+  "planFeatureVerificationCodes": {
+    "message": "Built-in codes for two-step login"
+  },
+  "planFeatureAttachments": {
+    "message": "File attachments"
+  },
+  "planFeatureSend": {
+    "message": "Send text and files securely to anyone"
+  },
+  "planFeatureReports": {
+    "message": "Reports on weak, reused and exposed passwords"
+  },
+  "planFeatureEmergencyAccess": {
+    "message": "Emergency access for people you trust"
+  },
+  "planFeatureSharedVaults": {
+    "message": "Shared vaults"
+  },
+  "planFeatureGroups": {
+    "message": "Groups"
+  },
+  "planFeaturePolicies": {
+    "message": "Security policies"
+  },
+  "planFeatureEventLog": {
+    "message": "Activity log"
+  },
+  "planFeatureRecovery": {
+    "message": "Account recovery by an administrator"
+  },
+  "planFeatureCustomRoles": {
+    "message": "Custom administrator roles"
+  },
+  "backToJamVault": {
+    "message": "Back to JAM Vault"
+  },
+  "setUpOrganization": {
+    "message": "Set up a shared vault"
+  },
+  "setUpOrganizationDesc": {
+    "message": "This page is for JAM IT & Design to set up a business or family with a license file. If you want a plan for yourself, your family or your business, you don't need it."
   },
   "planDescPremium": {
     "message": "Complete online security"

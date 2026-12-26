@@ -2,13 +2,16 @@
   <bit-breadcrumbs slot="breadcrumbs">
     <bit-breadcrumb [route]="['/settings']" icon="bwi-cog">{{ "settings" | i18n }}</bit-breadcrumb>
     <bit-breadcrumb [route]="[]" queryParamsHandling="preserve">{{
-      "addPlan" | i18n
+      "setUpOrganization" | i18n
     }}</bit-breadcrumb>
   </bit-breadcrumbs>
 </app-header>
 
 <bit-container>
-  <p>{{ "addPlanDesc" | i18n }}</p>
+  <p>
+    {{ "setUpOrganizationDesc" | i18n }}
+    <a bitLink [routerLink]="plansRoute">{{ "viewAllPlans" | i18n }}</a>
+  </p>
   <app-organization-plans
     [enableSecretsManagerByDefault]="secretsManager"
     [initialPlan]="plan"

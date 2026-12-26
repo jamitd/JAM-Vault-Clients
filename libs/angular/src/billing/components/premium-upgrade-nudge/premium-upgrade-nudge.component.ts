@@ -72,11 +72,9 @@ export class PremiumUpgradeNudgeComponent {
   protected readonly externalCheckout =
     this.clientType === ClientType.Browser || this.clientType === ClientType.Desktop;
 
-  protected readonly monthlyPrice = toSignal(
+  protected readonly annualPrice = toSignal(
     this.subscriptionPricingService.getPremiumSubscriptionPricingTier$().pipe(
-      map(({ passwordManager: { annualPrice } }) =>
-        annualPrice != null ? annualPrice / 12 : undefined,
-      ),
+      map(({ passwordManager }) => passwordManager.annualPrice),
       catchError(() => of(undefined)),
     ),
   );

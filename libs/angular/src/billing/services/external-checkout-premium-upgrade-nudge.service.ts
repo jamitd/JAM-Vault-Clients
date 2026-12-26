@@ -15,6 +15,7 @@ import {
   PremiumUpgradeNudgeService,
 } from "@bitwarden/common/billing/abstractions/premium-upgrade-nudge.service";
 import { PremiumCheckoutSessionPlatform } from "@bitwarden/common/billing/models/request/premium-checkout-session.request";
+import { PLANS_ROUTE } from "@bitwarden/common/billing/types/jam-vault-plans";
 import { FeatureFlag } from "@bitwarden/common/enums/feature-flag.enum";
 import { ConfigService } from "@bitwarden/common/platform/abstractions/config/config.service";
 import { EnvironmentService } from "@bitwarden/common/platform/abstractions/environment.service";
@@ -119,10 +120,7 @@ export class ExternalCheckoutPremiumUpgradeNudgeService implements PremiumUpgrad
           this.logService.error("Failed to mark premium checkout as pending", error);
         }
       } else {
-        this.platformUtilsService.launchUri(
-          environment.getWebVaultUrl() +
-            "/#/settings/subscription/premium?callToAction=upgradeToPremium",
-        );
+        this.platformUtilsService.launchUri(`${environment.getWebVaultUrl()}/#/${PLANS_ROUTE}`);
       }
       return true;
     } catch (error: unknown) {

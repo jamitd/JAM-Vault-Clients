@@ -326,8 +326,7 @@ describe("UserLayoutComponent", () => {
   it("renders Add plan after Appearance and before Domain rules", () => {
     const children = childText(expandGroup("settings"));
 
-    expect(children).toContain("addPlan");
-    expect(children.indexOf("appearance")).toBeLessThan(children.indexOf("addPlan"));
-    expect(children.indexOf("addPlan")).toBeLessThan(children.indexOf("domainRules"));
+    expect(children).not.toContain("addPlan");
+    expect(children.indexOf("appearance")).toBeLessThan(children.indexOf("domainRules"));
   });
 });

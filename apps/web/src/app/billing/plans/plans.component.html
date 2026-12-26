@@ -1,0 +1,45 @@
+<app-plan-cards />
+
+<h2 bitTypography="h2" class="tw-mt-10 tw-text-center">{{ "comparePlans" | i18n }}</h2>
+<div class="tw-overflow-x-auto">
+  <bit-table>
+    <ng-container header>
+      <tr>
+        <th bitCell scope="col">{{ "planFeature" | i18n }}</th>
+        <th bitCell scope="col" class="tw-text-center">{{ "planNameIndividual" | i18n }}</th>
+        <th bitCell scope="col" class="tw-text-center">{{ "planNameFamily" | i18n }}</th>
+        <th bitCell scope="col" class="tw-text-center">{{ "planNameBusiness" | i18n }}</th>
+      </tr>
+    </ng-container>
+    <ng-template body>
+      <tr bitRow>
+        <th bitCell scope="row" class="tw-font-normal">{{ "planFeaturePeople" | i18n }}</th>
+        <td bitCell class="tw-text-center">1</td>
+        <td bitCell class="tw-text-center">
+          {{ "familyPlanPeopleRange" | i18n: familyPeople[0] : familyPeople[1] }}
+        </td>
+        <td bitCell class="tw-text-center">{{ "businessPlanPeople" | i18n }}</td>
+      </tr>
+      @for (feature of features; track feature.labelKey) {
+        <tr bitRow>
+          <th bitCell scope="row" class="tw-font-normal">{{ feature.labelKey | i18n }}</th>
+          @for (plan of plans; track plan) {
+            <td bitCell class="tw-text-center">
+              @if (feature[plan]) {
+                <bit-icon name="bwi-check" class="tw-text-primary-600" aria-hidden="true" />
+                <span class="tw-sr-only">{{ "yes" | i18n }}</span>
+              } @else {
+                <span class="tw-text-muted" aria-hidden="true">–</span>
+                <span class="tw-sr-only">{{ "no" | i18n }}</span>
+              }
+            </td>
+          }
+        </tr>
+      }
+    </ng-template>
+  </bit-table>
+</div>
+
+<p class="tw-mt-8 tw-text-center">
+  <a bitLink routerLink="/">{{ "backToJamVault" | i18n }}</a>
+</p>
