@@ -1,0 +1,40 @@
+<div bitTypography="body1" class="tw-flex tw-flex-col tw-gap-4">
+  <div>
+    <div>&copy; 2015-{{ year }} Bitwarden Inc.</div>
+    <div>Modifications &copy; {{ year }} JAM IT &amp; Design Ltd</div>
+  </div>
+  <div>{{ "legalNoticesModified" | i18n }}</div>
+  <div>{{ "legalNoticesNoWarranty" | i18n }}</div>
+  <div>
+    <div>{{ "legalNoticesLicense" | i18n }}</div>
+    <a bitLink [href]="licenseUrl" target="_blank" rel="noreferrer" endIcon="bwi-external-link">{{
+      "readTheLicense" | i18n
+    }}</a>
+  </div>
+  <div>
+    <div>{{ "legalNoticesSourceCode" | i18n }}</div>
+    <div class="tw-flex tw-flex-col tw-items-start">
+      <a
+        bitLink
+        [href]="appSourceUrl"
+        target="_blank"
+        rel="noreferrer"
+        endIcon="bwi-external-link"
+        >{{ "appSourceCode" | i18n }}</a
+      >
+      <a
+        bitLink
+        [href]="serverSourceUrl"
+        target="_blank"
+        rel="noreferrer"
+        endIcon="bwi-external-link"
+        >{{ "serverSourceCode" | i18n }}</a
+      >
+    </div>
+  </div>
+  @if (showBackButton) {
+    <button type="button" bitButton buttonType="secondary" block (click)="goBack()">
+      {{ "back" | i18n }}
+    </button>
+  }
+</div>

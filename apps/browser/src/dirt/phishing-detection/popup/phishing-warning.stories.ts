@@ -65,6 +65,7 @@ export default {
             new I18nMockService({
               accessing: "Accessing",
               appLogoLabel: "JAM Vault logo",
+              legalNotices: "Legal notices",
               phishingPageTitleV2: "Phishing attempt detected",
               phishingPageCloseTabV2: "Close this tab",
               phishingPageSummary:

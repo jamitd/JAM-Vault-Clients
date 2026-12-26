@@ -41,6 +41,7 @@ export * from "./kbd";
 export * from "./item";
 export * from "./landing-layout";
 export * from "./layout";
+export * from "./legal-notices";
 export * from "./link";
 export * from "./menu";
 export * from "./multi-select";
