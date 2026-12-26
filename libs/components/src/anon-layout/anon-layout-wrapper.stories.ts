@@ -83,6 +83,7 @@ const decorators = (options: {
             return new I18nMockService({
               setAStrongPassword: "Set a strong password",
               appLogoLabel: "app logo label",
+              legalNotices: "Legal notices",
               finishCreatingYourAccountBySettingAPassword:
                 "Finish creating your account by setting a password",
               enterpriseSingleSignOn: "Enterprise Single Sign-On",

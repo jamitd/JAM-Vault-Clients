@@ -56,7 +56,12 @@ import { canAccessEmergencyAccess } from "@bitwarden/common/admin-console/abstra
 import { PolicyType } from "@bitwarden/common/admin-console/enums";
 import { FeatureFlag } from "@bitwarden/common/enums/feature-flag.enum";
 import { ConfigService } from "@bitwarden/common/platform/abstractions/config/config.service";
-import { AnonLayoutWrapperComponent, AnonLayoutWrapperData } from "@bitwarden/components";
+import {
+  AnonLayoutWrapperComponent,
+  AnonLayoutWrapperData,
+  LEGAL_NOTICES_ROUTE,
+  LegalNoticesComponent,
+} from "@bitwarden/components";
 import { canActivateImportType, IMPORT_DESTINATION_ROUTE_PATH } from "@bitwarden/importer-ui";
 import { LockComponent, RemovePasswordComponent } from "@bitwarden/key-management-ui";
 import {
@@ -644,6 +649,18 @@ const routes: Routes = [
           maxWidth: "3xl",
           pageIcon: BusinessWelcome,
         } satisfies AnonLayoutWrapperData,
+      },
+      {
+        path: LEGAL_NOTICES_ROUTE,
+        data: {
+          pageTitle: {
+            key: "legalNotices",
+          },
+          hidePageIcon: true,
+          titleId: "legalNotices",
+          maxWidth: "lg",
+        } satisfies RouteDataProperties & AnonLayoutWrapperData,
+        children: [{ path: "", component: LegalNoticesComponent }],
       },
       {
         path: "browser-extension-prompt",

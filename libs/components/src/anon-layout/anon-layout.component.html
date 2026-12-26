@@ -42,12 +42,7 @@
         }
       </div>
 
-      @if (!hideYearAndVersion) {
-        <div bitTypography="body2">
-          &copy; {{ year }} Bitwarden Inc. Modifications &copy; JAM IT &amp; Design
-        </div>
-        <div bitTypography="body2">{{ version() }}</div>
-      }
+      <bit-legal-notices-footer></bit-legal-notices-footer>
     </bit-landing-footer>
   }
 </bit-landing-layout>

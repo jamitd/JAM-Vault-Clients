@@ -26,6 +26,7 @@ export class HelpMenu implements IMenubarMenu {
       this.helpAndFeedback,
       this.fileBugReport,
       this.legal,
+      this.legalNotices,
       this.separator,
       this.followUs,
       this.separator,
@@ -79,6 +80,14 @@ export class HelpMenu implements IMenubarMenu {
       label: this.localize("legal"),
       visible: isMacAppStore(),
       submenu: this.legalSubmenu,
+    };
+  }
+
+  private get legalNotices(): MenuItemConstructorOptions {
+    return {
+      id: "legalNotices",
+      label: this.localize("legalNotices"),
+      click: () => this.messagingService.send("openLegalNotices"),
     };
   }
 

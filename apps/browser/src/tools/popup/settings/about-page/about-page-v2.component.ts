@@ -3,10 +3,14 @@ import { Component } from "@angular/core";
 import { RouterModule } from "@angular/router";
 import { firstValueFrom } from "rxjs";
 
-import { DeviceType } from "@bitwarden/common/enums";
 import { EnvironmentService } from "@bitwarden/common/platform/abstractions/environment.service";
 import { PlatformUtilsService } from "@bitwarden/common/platform/abstractions/platform-utils.service";
-import { CenterPositionStrategy, DialogService, ItemModule } from "@bitwarden/components";
+import {
+  CenterPositionStrategy,
+  DialogService,
+  ItemModule,
+  LEGAL_NOTICES_ROUTE,
+} from "@bitwarden/components";
 import { TroubleshootingDialogComponent } from "@bitwarden/logging-angular";
 import { I18nPipe } from "@bitwarden/ui-common";
 
@@ -34,6 +38,8 @@ const RATE_URL = "https://jamitd.co.uk/download/";
   ],
 })
 export class AboutPageV2Component {
+  protected readonly legalNoticesLink = `/${LEGAL_NOTICES_ROUTE}`;
+
   constructor(
     private dialogService: DialogService,
     private environmentService: EnvironmentService,
