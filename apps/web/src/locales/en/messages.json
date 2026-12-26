@@ -22525,7 +22525,7 @@
     "message": "Verifying a domain turns on the single organization policy. Members who also belong to another organization lose access to this one until they leave the other. Owners and admins are not affected."
   },
   "microsoftSsoDomainDnsHint": {
-    "message": "Where your domain's DNS is managed, add a TXT record for the domain with the value below. Then select Verify. DNS changes can take up to 72 hours to appear, and a domain that is still not verified after 7 days is removed."
+    "message": "If JAM IT & Design is confirming this domain for you, you don't need to do anything. Otherwise, where your domain's DNS is managed, add a TXT record for the domain with the value below. Then select Verify. DNS changes can take up to 72 hours to appear, and a domain that is still not verified after 7 days is removed."
   },
   "microsoftSsoConnectHeading": {
     "message": "2. Connect your Microsoft tenant"
