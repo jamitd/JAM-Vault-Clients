@@ -121,6 +121,15 @@ describe("ImportService", () => {
         expect(!!option.instructionLink).toEqual(!!option.sourceName);
       }
     });
+
+    it.each([
+      ["bitwardenjson", "Bitwarden / JAM Vault (json)"],
+      ["bitwardencsv", "Bitwarden / JAM Vault (csv)"],
+    ])("names both products that write the %s format", (id, name) => {
+      const option = importService.importOptions.find((o) => o.id === id);
+
+      expect(option).toMatchObject({ name, sourceName: "Bitwarden / JAM Vault" });
+    });
   });
 
   describe("getImporterInstance", () => {

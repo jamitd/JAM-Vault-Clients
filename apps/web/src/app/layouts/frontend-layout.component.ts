@@ -1,8 +1,6 @@
-import { Component, inject, OnDestroy, OnInit } from "@angular/core";
-import { toSignal } from "@angular/core/rxjs-interop";
-import { from } from "rxjs";
+import { Component, OnDestroy, OnInit } from "@angular/core";
 
-import { PlatformUtilsService } from "@bitwarden/common/platform/abstractions/platform-utils.service";
+import { LegalNoticesFooterComponent } from "@bitwarden/components";
 
 import { EnvironmentSelectorComponent } from "../components/environment-selector/environment-selector.component";
 import { SharedModule } from "../shared";
@@ -12,14 +10,9 @@ import { SharedModule } from "../shared";
 @Component({
   selector: "app-frontend-layout",
   templateUrl: "frontend-layout.component.html",
-  imports: [SharedModule, EnvironmentSelectorComponent],
+  imports: [SharedModule, EnvironmentSelectorComponent, LegalNoticesFooterComponent],
 })
 export class FrontendLayoutComponent implements OnInit, OnDestroy {
-  private readonly platformUtilsService = inject(PlatformUtilsService);
-
-  protected readonly year = new Date().getFullYear().toString();
-  protected readonly version = toSignal(from(this.platformUtilsService.getApplicationVersion()));
-
   ngOnInit() {
     document.body.classList.add("layout_frontend");
   }

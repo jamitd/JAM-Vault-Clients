@@ -143,6 +143,7 @@ const decorators = (options: {
               back: "Back",
               activeAccount: "Active account",
               appLogoLabel: "app logo label",
+              legalNotices: "Legal notices",
               bitwardenAccount: "JAM Vault Account",
             });
           },

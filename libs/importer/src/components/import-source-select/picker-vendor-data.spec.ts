@@ -33,6 +33,10 @@ describe("pickerDisplayNameFor", () => {
 
     expect(leaked).toEqual([]);
   });
+
+  it("names both Bitwarden and JAM Vault on the card that imports either product's export", () => {
+    expect(pickerDisplayNameFor("bitwarden")).toBe("Bitwarden / JAM Vault");
+  });
 });
 
 describe("pickerFormatsFor", () => {

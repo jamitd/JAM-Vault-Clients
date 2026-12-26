@@ -8099,5 +8099,30 @@
   },
   "signInWithMicrosoft": {
     "message": "Sign in with Microsoft"
+  },
+  "legalNotices": {
+    "message": "Legal notices",
+    "description": "Link to, and title of, the page with the copyright notices, the license and the source code."
+  },
+  "legalNoticesModified": {
+    "message": "JAM Vault is a modified version of Bitwarden's open source software, first changed by JAM IT & Design Ltd on 26 December 2026. JAM IT & Design Ltd is not affiliated with or endorsed by Bitwarden Inc."
+  },
+  "legalNoticesNoWarranty": {
+    "message": "This software comes with no warranty, to the extent permitted by law, except where a warranty has been agreed with you in writing."
+  },
+  "legalNoticesLicense": {
+    "message": "You can copy, change and share this software under the terms of the GNU General Public License, version 3."
+  },
+  "readTheLicense": {
+    "message": "Read the GNU General Public License"
+  },
+  "legalNoticesSourceCode": {
+    "message": "You can get the source code free of charge. The server is covered by the GNU Affero General Public License, version 3."
+  },
+  "appSourceCode": {
+    "message": "Source code for this app"
+  },
+  "serverSourceCode": {
+    "message": "Source code for the server"
   }
 }

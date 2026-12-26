@@ -2,7 +2,12 @@ import { deepFreeze } from "@bitwarden/common/tools/util";
 
 import { Loader } from "../metadata/data";
 
-import { ImportOption, ImportOptionData, importOptionsById } from "./import-options";
+import {
+  bitwardenSourceName,
+  ImportOption,
+  ImportOptionData,
+  importOptionsById,
+} from "./import-options";
 
 // TODO: remove once pm-35053-import-upgrade is retired
 
@@ -14,14 +19,14 @@ const bitwardenExportHelp = "https://jamitd.co.uk/help/export-your-data/";
 export const importUpgradeOptionsById = deepFreeze({
   ...importOptionsById,
   bitwarden: {
-    name: "JAM Vault",
+    name: bitwardenSourceName,
     featuredImporter: false,
     isBrowser: false,
     acceptedFileTypes: ["csv", "json"],
     pasteFormats: ["csv", "json"],
     hasDirectImporter: false,
     loaders: [Loader.file],
-    sourceName: "JAM Vault",
+    sourceName: bitwardenSourceName,
     instructionLink: bitwardenExportHelp,
   },
   dashlane: {
