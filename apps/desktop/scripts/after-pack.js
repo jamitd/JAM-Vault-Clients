@@ -234,10 +234,11 @@ async function addElectronFuses(context) {
     linux: "",
   }[platform];
 
-  const IS_LINUX = platform === "linux";
-  const executableName = IS_LINUX
-    ? context.packager.appInfo.productFilename.toLowerCase().replace("-dev", "").replace(" ", "-")
-    : context.packager.appInfo.productFilename; // .toLowerCase() to accommodate Linux file named `name` but productFileName is `Name` -- Replaces '-dev' because on Linux the executable name is `name` even for the DEV builds
+  // Only Linux names the executable after the package instead of the product.
+  const executableName =
+    platform === "linux"
+      ? context.packager.executableName
+      : context.packager.appInfo.productFilename;
 
   const electronBinaryPath = path.join(context.appOutDir, `${executableName}${ext}`);
 

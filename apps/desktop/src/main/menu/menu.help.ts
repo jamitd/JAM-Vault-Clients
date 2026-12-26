@@ -11,9 +11,6 @@ import { isMacAppStore, isWindowsStore } from "../platform-utils.main";
 import { AboutMenu } from "./menu.about";
 import { IMenubarMenu } from "./menubar";
 
-// JAM Vault has no store listings yet, so every download entry opens this page.
-const DOWNLOAD_PAGE_URL = "https://jamitd.co.uk/download/";
-
 export class HelpMenu implements IMenubarMenu {
   readonly id: string = "help";
 
@@ -150,18 +147,19 @@ export class HelpMenu implements IMenubarMenu {
     };
   }
 
+  // JAM Vault has no mobile or browser store listings yet. Enable each entry as its listing goes live.
   private get getMobileAppSubmenu(): MenuItemConstructorOptions[] {
     return [
       {
         id: "iOS",
-        label: "iOS",
-        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
+        label: this.i18nService.t("appComingSoon", "iOS"),
+        enabled: false,
       },
       {
         id: "android",
-        label: "Android",
+        label: this.i18nService.t("appComingSoon", "Android"),
         visible: !isMacAppStore(), // Apple Guideline 2.3.10 - Accurate Metadata
-        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
+        enabled: false,
       },
     ];
   }
@@ -179,28 +177,28 @@ export class HelpMenu implements IMenubarMenu {
     return [
       {
         id: "chrome",
-        label: "Chrome",
-        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
+        label: this.i18nService.t("appComingSoon", "Chrome"),
+        enabled: false,
       },
       {
         id: "firefox",
-        label: "Firefox",
-        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
+        label: this.i18nService.t("appComingSoon", "Firefox"),
+        enabled: false,
       },
       {
         id: "firefox",
-        label: "Opera",
-        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
+        label: this.i18nService.t("appComingSoon", "Opera"),
+        enabled: false,
       },
       {
         id: "firefox",
-        label: "Edge",
-        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
+        label: this.i18nService.t("appComingSoon", "Edge"),
+        enabled: false,
       },
       {
         id: "safari",
-        label: "Safari",
-        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
+        label: this.i18nService.t("appComingSoon", "Safari"),
+        enabled: false,
       },
     ];
   }

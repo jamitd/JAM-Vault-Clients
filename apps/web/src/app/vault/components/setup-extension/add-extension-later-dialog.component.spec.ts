@@ -33,22 +33,21 @@ describe("AddExtensionLaterDialogComponent", () => {
     fixture.detectChanges();
   });
 
-  it("renders the 'Get the Extension' link with correct href", () => {
-    const link = fixture.debugElement.queryAll(By.css("a[bitButton]"))[0];
+  it("shows a disabled 'coming soon' button while no store lists the extension", () => {
+    const button = fixture.debugElement.query(By.css("button[bitButton]"));
 
-    expect(link.nativeElement.getAttribute("href")).toBe(
-      "https://jamitd.co.uk/download/#downloads-web-browser",
-    );
+    expect(button.nativeElement.textContent.trim()).toBe("comingSoon");
+    expect(button.nativeElement.getAttribute("aria-disabled")).toBe("true");
   });
 
   it("renders the 'Skip to Web App' link with correct routerLink", () => {
-    const skipLink = fixture.debugElement.queryAll(By.css("a[bitButton]"))[1];
+    const skipLink = fixture.debugElement.queryAll(By.css("a[bitButton]"))[0];
 
     expect(skipLink.attributes.href).toBe("/vault");
   });
 
   it('invokes `onDismiss` when "Skip to Web App" is clicked', () => {
-    const skipLink = fixture.debugElement.queryAll(By.css("a[bitButton]"))[1];
+    const skipLink = fixture.debugElement.queryAll(By.css("a[bitButton]"))[0];
     skipLink.triggerEventHandler("click", {});
 
     expect(onDismiss).toHaveBeenCalled();

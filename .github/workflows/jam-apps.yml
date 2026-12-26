@@ -1,0 +1,276 @@
+name: JAM Vault apps
+
+# Builds the Windows, Linux and command line apps from the open source code. Nothing is published unless the workflow is
+# started by hand on main with "Publish" ticked. It uses no secrets apart from the token GitHub provides, so the
+# installers are not signed.
+#
+# Published files go to three places:
+# - "test-downloads" always holds the newest files under names that never change. The download buttons link there.
+# - "desktop-v<version>-test.<run>" keeps each desktop build.
+# - "cli-v<version>" is where the command line tool's own update command looks.
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/jam-apps.yml"
+      - "apps/cli/package.json"
+      - "apps/desktop/desktop_native/**"
+      - "apps/desktop/electron-builder.json"
+      - "apps/desktop/package.json"
+      - "apps/desktop/scripts/**"
+      - "package-lock.json"
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish the installers as test versions"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  desktop:
+    name: Desktop ${{ matrix.name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Windows
+            # Same Windows image as the upstream build.
+            runner: windows-2022
+            target: x86_64-pc-windows-msvc
+            package: --win nsis --x64
+          - name: Linux
+            # The oldest supported image, so the app runs on as many distributions as possible.
+            runner: ubuntu-22.04
+            target: x86_64-unknown-linux-gnu
+            package: --linux deb rpm AppImage --x64
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+        working-directory: apps/desktop
+    env:
+      NODE_OPTIONS: --max_old_space_size=4096
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          cache: npm
+          cache-dependency-path: "**/package-lock.json"
+          node-version-file: .nvmrc
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: apps/desktop/desktop_native -> target
+
+      - name: Install Linux build tools
+        if: ${{ runner.os == 'Linux' }}
+        run: |
+          sudo apt-get update
+          sudo apt-get -y install pkg-config libxss-dev rpm
+
+      - name: Install Node dependencies
+        run: npm ci
+        working-directory: .
+
+      - name: Build native modules
+        working-directory: apps/desktop/desktop_native
+        env:
+          PKG_CONFIG_ALLOW_CROSS: true
+          PKG_CONFIG_ALL_STATIC: true
+        run: node build.js --target=${{ matrix.target }} --release
+
+      - name: Build app
+        run: npm run build:oss
+
+      - name: Package app
+        run: npx electron-builder ${{ matrix.package }} -p never
+
+      - name: Collect files
+        run: |
+          mkdir release
+          shopt -s nullglob
+          for file in dist/*.exe dist/*.deb dist/*.rpm dist/*.AppImage; do
+            extension="${file##*.}"
+            case "$extension" in
+              exe) name="JAM-Vault-Test-Windows.exe" ;;
+              *) name="JAM-Vault-Test-Linux.$extension" ;;
+            esac
+            if [[ -e "release/$name" ]]; then
+              echo "::error::More than one .$extension file was built"
+              exit 1
+            fi
+            cp "$file" "release/$name"
+          done
+          ls -l release
+
+      - name: Install and start the Windows app
+        if: ${{ runner.os == 'Windows' }}
+        shell: pwsh
+        run: |
+          Start-Process -FilePath release/JAM-Vault-Test-Windows.exe -ArgumentList "/S" -Wait
+          $app = Get-ChildItem "$env:LOCALAPPDATA/Programs" -Recurse -Filter "JAM Vault.exe" | Select-Object -First 1
+          if (-not $app) { throw "The installer did not install JAM Vault" }
+          $process = Start-Process -FilePath $app.FullName -PassThru
+          Start-Sleep -Seconds 20
+          if ($process.HasExited) { throw "JAM Vault closed with exit code $($process.ExitCode)" }
+          Stop-Process -Id $process.Id -Force
+
+      - name: Install and start the Linux app
+        if: ${{ runner.os == 'Linux' }}
+        run: |
+          sudo apt-get -y install xvfb ./release/JAM-Vault-Test-Linux.deb
+          app=$(dpkg -L jamvault | grep -E '^/opt/.*/jamvault$')
+          status=0
+          timeout 20 xvfb-run -a dbus-run-session -- "$app" --no-sandbox || status=$?
+          # 124 means the app was still running when the time ran out.
+          if [[ "$status" != 124 ]]; then
+            echo "::error::JAM Vault closed with exit code $status"
+            exit 1
+          fi
+
+      - name: Upload files
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: desktop-${{ matrix.name }}
+          path: apps/desktop/release/*
+          if-no-files-found: error
+
+  cli:
+    name: Command line ${{ matrix.name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Windows
+            runner: windows-2022
+            script: win
+            folder: windows
+            binary: bw.exe
+          - name: Linux
+            runner: ubuntu-22.04
+            script: lin
+            folder: linux
+            binary: bw
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash
+        working-directory: apps/cli
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          cache: npm
+          cache-dependency-path: "**/package-lock.json"
+          node-version-file: .nvmrc
+
+      - name: Install Node dependencies
+        run: npm ci
+        working-directory: .
+
+      - name: Build and package
+        run: npm run dist:oss:${{ matrix.script }} --quiet
+
+      - name: Check version
+        run: |
+          expected=$(jq -r .version package.json)
+          actual=$(./dist/oss/${{ matrix.folder }}/${{ matrix.binary }} --version | tr -d '\r')
+          echo "Expected $expected, got $actual"
+          [[ "$actual" == "$expected" ]]
+
+      - name: Zip
+        run: |
+          mkdir release
+          cp ../../LICENSE_GPL.txt dist/oss/${{ matrix.folder }}/
+          cd dist/oss/${{ matrix.folder }}
+          7z a "../../../release/JAM-Vault-Test-Command-Line-${{ matrix.name }}.zip" ${{ matrix.binary }} LICENSE_GPL.txt
+
+      - name: Upload files
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cli-${{ matrix.name }}
+          path: apps/cli/release/*
+          if-no-files-found: error
+
+  publish:
+    name: Publish test versions
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' }}
+    needs:
+      - desktop
+      - cli
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Download files
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: files
+          merge-multiple: true
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          desktop_version=$(jq -r .version apps/desktop/src/package.json)
+          cli_version=$(jq -r .version apps/cli/package.json)
+          (cd files && sha256sum JAM-Vault-Test-* > SHA256SUMS.txt && cat SHA256SUMS.txt)
+
+          cat > notes.md <<EOF
+          **Test version.** It has not had its security review yet, so do not keep real passwords in it.
+
+          The installers are not signed, so Windows shows an "unknown publisher" warning when you run one.
+
+          Desktop $desktop_version, command line $cli_version, built from the source code at $GITHUB_SHA.
+          EOF
+
+          # publish <tag> <title> <files...>: creates the release, or moves an existing one to this build.
+          publish() {
+            local tag="$1" title="$2"
+            shift 2
+            if gh release view "$tag" > /dev/null 2>&1; then
+              gh api -X PATCH "repos/$GH_REPO/git/refs/tags/$tag" -f sha="$GITHUB_SHA" -F force=true > /dev/null
+              gh release upload "$tag" "$@" --clobber
+              gh release edit "$tag" --title "$title" --notes-file notes.md --prerelease
+            else
+              gh release create "$tag" "$@" --target "$GITHUB_SHA" --title "$title" --notes-file notes.md --prerelease
+            fi
+          }
+
+          publish "desktop-v$desktop_version-test.$GITHUB_RUN_NUMBER" \
+            "JAM Vault desktop $desktop_version, test build $GITHUB_RUN_NUMBER" \
+            files/JAM-Vault-Test-Windows.exe files/JAM-Vault-Test-Linux.* files/SHA256SUMS.txt
+
+          # The update command looks for these file names.
+          mkdir cli
+          cp files/JAM-Vault-Test-Command-Line-Windows.zip "cli/bw-oss-windows-$cli_version.zip"
+          cp files/JAM-Vault-Test-Command-Line-Linux.zip "cli/bw-oss-linux-$cli_version.zip"
+          publish "cli-v$cli_version" "JAM Vault command line $cli_version, test version" cli/*.zip
+
+          publish test-downloads "JAM Vault test downloads" files/*

@@ -29,9 +29,9 @@ export class BrowserExtensionPromptInstallComponent implements OnInit {
   protected BrowserPromptState = BrowserPromptState;
 
   /**
-   * Installation link for the extension
+   * Installation link for the extension, `null` until the browser's store lists it
    */
-  protected webStoreUrl: string = "https://jamitd.co.uk/download/#downloads-web-browser";
+  protected webStoreUrl: string | null = null;
 
   constructor(
     private browserExtensionPromptService: BrowserExtensionPromptService,

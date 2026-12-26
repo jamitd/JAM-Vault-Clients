@@ -8127,5 +8127,14 @@
   },
   "serverSourceCode": {
     "message": "Source code for the server"
+  },
+  "appComingSoon": {
+    "message": "$APP$ (coming soon)",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Android"
+      }
+    }
   }
 }

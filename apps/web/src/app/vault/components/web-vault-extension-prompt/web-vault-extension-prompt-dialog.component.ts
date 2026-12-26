@@ -35,8 +35,8 @@ export class WebVaultExtensionPromptDialogComponent implements OnInit {
     private webVaultExtensionPromptService: WebVaultExtensionPromptService,
   ) {}
 
-  /** Download Url for the extension based on the browser */
-  protected webStoreUrl: string = "";
+  /** Download Url for the extension based on the browser, `null` until its store lists it */
+  protected webStoreUrl: string | null = null;
 
   protected extensionMockLogin = ExtensionMockLogin;
 

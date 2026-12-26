@@ -9,15 +9,21 @@
     <div bitTypography="body1">{{ "cannotAutofillPasswordsWithoutExtensionDesc" | i18n }}</div>
   </ng-container>
   <ng-container bitDialogFooter>
-    <a
-      bitButton
-      buttonType="primary"
-      [href]="webStoreUrl"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      {{ "getTheExtension" | i18n }}
-    </a>
+    @if (webStoreUrl) {
+      <a
+        bitButton
+        buttonType="primary"
+        [href]="webStoreUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {{ "getTheExtension" | i18n }}
+      </a>
+    } @else {
+      <button bitButton buttonType="primary" type="button" [disabled]="true">
+        {{ "comingSoon" | i18n }}
+      </button>
+    }
     <a
       bitButton
       buttonType="secondary"
