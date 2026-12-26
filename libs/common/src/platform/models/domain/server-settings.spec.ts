@@ -68,4 +68,14 @@ describe("ServerSettings", () => {
       expect(settings.disableOpenInviteLinkEmailVerification).toBe(false);
     });
   });
+
+  describe("enableMicrosoftSso", () => {
+    it("defaults enableMicrosoftSso to false", () => {
+      expect(new ServerSettings().enableMicrosoftSso).toBe(false);
+    });
+
+    it("sets enableMicrosoftSso to true when provided", () => {
+      expect(new ServerSettings({ enableMicrosoftSso: true }).enableMicrosoftSso).toBe(true);
+    });
+  });
 });

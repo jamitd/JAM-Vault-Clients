@@ -184,7 +184,6 @@ import {
   POLICY_EDIT_REGISTER,
 } from "../admin-console/organizations/policies";
 import {
-  LinkSsoService,
   WebChangePasswordService,
   WebDeepLinkRedirectService,
   WebLoginComponentService,
@@ -466,18 +465,6 @@ const safeProviders: SafeProvider[] = [
     provide: SsoComponentService,
     useClass: WebSsoComponentService,
     deps: [I18nServiceAbstraction],
-  }),
-  safeProvider({
-    provide: LinkSsoService,
-    useClass: LinkSsoService,
-    deps: [
-      SsoLoginServiceAbstraction,
-      ApiService,
-      CryptoFunctionService,
-      EnvironmentService,
-      PasswordGenerationServiceAbstraction,
-      PlatformUtilsService,
-    ],
   }),
   safeProvider({
     provide: TwoFactorAuthDuoComponentService,

@@ -47,7 +47,8 @@
         {{ "continue" | i18n }}
       </button>
 
-      @if (ssoLoginAvailable || isLoginWithPasskeySupported()) {
+      @let showMicrosoftSignIn = (microsoftSsoEnabled$ | async) || ssoRequired;
+      @if (showMicrosoftSignIn || isLoginWithPasskeySupported()) {
         <div class="tw-text-center">{{ "or" | i18n }}</div>
       }
 
@@ -69,8 +70,8 @@
         </button>
       </ng-container>
 
-      <!-- Button to Login with SSO -->
-      @if (ssoLoginAvailable) {
+      <!-- Button to sign in with Microsoft, which is the only kind of SSO there is -->
+      @if (showMicrosoftSignIn) {
         <button
           type="button"
           bitButton
@@ -79,8 +80,17 @@
           data-testid="login-sso-button"
           (click)="handleSsoClick()"
         >
-          <bit-icon name="bwi-provider" class="tw-mr-1"></bit-icon>
-          {{ "useSingleSignOn" | i18n }}
+          <svg
+            aria-hidden="true"
+            class="tw-mr-1 tw-inline-block tw-size-4 tw-align-text-bottom"
+            viewBox="0 0 21 21"
+          >
+            <path fill="#f25022" d="M0 0h10v10H0z" />
+            <path fill="#7fba00" d="M11 0h10v10H11z" />
+            <path fill="#00a4ef" d="M0 11h10v10H0z" />
+            <path fill="#ffb900" d="M11 11h10v10H11z" />
+          </svg>
+          {{ "signInWithMicrosoft" | i18n }}
         </button>
       }
     </div>

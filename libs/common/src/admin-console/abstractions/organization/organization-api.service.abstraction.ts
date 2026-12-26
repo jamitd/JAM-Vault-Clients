@@ -1,8 +1,6 @@
 import { OrganizationApiKeyRequest } from "../../../admin-console/models/request/organization-api-key.request";
-import { OrganizationSsoRequest } from "../../../auth/models/request/organization-sso.request";
 import { SecretVerificationRequest } from "../../../auth/models/request/secret-verification.request";
 import { ApiKeyResponse } from "../../../auth/models/response/api-key.response";
-import { OrganizationSsoResponse } from "../../../auth/models/response/organization-sso.response";
 import { OrganizationNoPaymentMethodCreateRequest } from "../../../billing/models/request/organization-no-payment-method-create-request";
 import { OrganizationSmSubscriptionUpdateRequest } from "../../../billing/models/request/organization-sm-subscription-update.request";
 import { OrganizationSubscriptionUpdateRequest } from "../../../billing/models/request/organization-subscription-update.request";
@@ -75,8 +73,6 @@ export abstract class OrganizationApiServiceAbstraction {
     id: string,
     request: OrganizationKeysRequest,
   ): Promise<OrganizationKeysResponse>;
-  abstract getSso(id: string): Promise<OrganizationSsoResponse>;
-  abstract updateSso(id: string, request: OrganizationSsoRequest): Promise<OrganizationSsoResponse>;
   abstract selfHostedSyncLicense(id: string): Promise<void>;
   abstract subscribeToSecretsManager(
     id: string,

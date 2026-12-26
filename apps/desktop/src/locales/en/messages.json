@@ -8100,6 +8100,9 @@
     "message": "Biometrics, fingerprint, face recognition, touchid, touch id, windows hello, windows-hello, system unlock, system-unlock, polkit",
     "description": "Comma-separated search synonyms for the biometric unlock settings. Not shown in the UI; translate as words a user might type to find this setting."
   },
+  "signInWithMicrosoft": {
+    "message": "Sign in with Microsoft"
+  },
   "legalNotices": {
     "message": "Legal notices",
     "description": "Link to, and title of, the page with the copyright notices, the license and the source code."

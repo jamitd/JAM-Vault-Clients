@@ -17,6 +17,7 @@ import { organizationRedirectGuard } from "../../organizations/guards/org-redire
 import { PoliciesComponent, PoliciesDeactivateGuard } from "../../organizations/policies";
 
 import { AccountComponent } from "./account.component";
+import { MicrosoftSsoComponent } from "./microsoft-sso/microsoft-sso.component";
 import { TwoFactorSetupComponent } from "./two-factor-setup.component";
 
 // An unknown vendor goes back to the start of this organization's import.
@@ -53,6 +54,14 @@ export const organizationSettingsRoutes: Routes = [
         canActivate: [organizationPermissionsGuard((o) => o.use2fa && o.isOwner)],
         data: {
           titleId: "twoStepLogin",
+        },
+      },
+      {
+        path: "sso",
+        component: MicrosoftSsoComponent,
+        canActivate: [organizationPermissionsGuard((org) => org.canManageSso)],
+        data: {
+          titleId: "signInWithMicrosoft",
         },
       },
       {

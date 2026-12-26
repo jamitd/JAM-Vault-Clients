@@ -1,4 +1,4 @@
-import { of } from "rxjs";
+import { firstValueFrom, of } from "rxjs";
 
 import { ConfigService } from "../abstractions/config/config.service";
 import { ServerSettings } from "../models/domain/server-settings";
@@ -62,6 +62,14 @@ describe("DefaultServerSettingsService", () => {
       service.isOpenInviteLinkEmailVerificationDisabled$.subscribe((isDisabled: boolean) => {
         expect(isDisabled).toBe(false);
       });
+    });
+  });
+
+  describe("isMicrosoftSsoEnabled$", () => {
+    it.each([true, false])("returns the server's setting (%s)", async (enableMicrosoftSso) => {
+      configServiceMock.serverSettings$ = of(new ServerSettings({ enableMicrosoftSso }));
+
+      expect(await firstValueFrom(service.isMicrosoftSsoEnabled$)).toBe(enableMicrosoftSso);
     });
   });
 });

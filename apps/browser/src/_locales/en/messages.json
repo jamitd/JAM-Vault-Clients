@@ -9686,6 +9686,9 @@
     "message": "archive",
     "description": "Feature name inserted mid-sentence after 'Premium features like'"
   },
+  "signInWithMicrosoft": {
+    "message": "Sign in with Microsoft"
+  },
   "legalNotices": {
     "message": "Legal notices",
     "description": "Link to, and title of, the page with the copyright notices, the license and the source code."

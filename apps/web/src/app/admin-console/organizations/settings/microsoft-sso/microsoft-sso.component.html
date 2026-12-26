@@ -1,0 +1,99 @@
+<app-header>
+  <bit-breadcrumbs slot="breadcrumbs">
+    <bit-breadcrumb [route]="settingsRoute()" icon="bwi-cog">{{
+      "settings" | i18n
+    }}</bit-breadcrumb>
+    <bit-breadcrumb [route]="[]" queryParamsHandling="preserve">{{
+      "signInWithMicrosoft" | i18n
+    }}</bit-breadcrumb>
+  </bit-breadcrumbs>
+</app-header>
+
+<bit-container>
+  @let current = settings();
+  @let id = organizationId();
+  @if (current && id) {
+    <div class="tw-max-w-2xl">
+      <p bitTypography="body1">{{ "microsoftSsoDescription" | i18n }}</p>
+
+      @if (!current.available) {
+        <bit-callout type="info">{{ "microsoftSsoNotAvailable" | i18n }}</bit-callout>
+      } @else if (!isOwner()) {
+        <bit-callout type="info">{{ "microsoftSsoOwnersOnly" | i18n }}</bit-callout>
+      }
+
+      <bit-section>
+        <h2 bitTypography="h3">{{ "microsoftSsoDomainsHeading" | i18n }}</h2>
+        <p bitTypography="body1">{{ "microsoftSsoDomainsDescription" | i18n }}</p>
+        <bit-callout type="warning">{{ "microsoftSsoDomainsWarning" | i18n }}</bit-callout>
+        <app-verified-domains [organizationId]="id"></app-verified-domains>
+      </bit-section>
+
+      <form [formGroup]="formGroup" [bitSubmit]="submit">
+        <bit-section>
+          <h2 bitTypography="h3">{{ "microsoftSsoConnectHeading" | i18n }}</h2>
+          <bit-form-field>
+            <bit-label>{{ "microsoftTenantId" | i18n }}</bit-label>
+            <input
+              bitInput
+              type="text"
+              id="microsoft-sso_input_tenant-id"
+              formControlName="tenantId"
+              autocomplete="off"
+              [spellcheck]="false"
+            />
+            <bit-hint>{{ "microsoftTenantIdHint" | i18n }}</bit-hint>
+          </bit-form-field>
+          @if (approveUrl(); as url) {
+            <p bitTypography="body1">{{ "microsoftApproveDescription" | i18n }}</p>
+            <a
+              bitButton
+              buttonType="secondary"
+              endIcon="bwi-external-link"
+              id="microsoft-sso_link_approve"
+              target="_blank"
+              rel="noreferrer"
+              [href]="url"
+            >
+              {{ "microsoftApprove" | i18n }}
+            </a>
+          }
+        </bit-section>
+
+        <bit-section>
+          <h2 bitTypography="h3">{{ "microsoftSsoTurnOnHeading" | i18n }}</h2>
+          <bit-form-control>
+            <bit-switch formControlName="enabled" id="microsoft-sso_input_enabled"></bit-switch>
+            <bit-label>{{ "microsoftSsoAllow" | i18n }}</bit-label>
+            <bit-hint>{{ "microsoftSsoAllowHint" | i18n }}</bit-hint>
+          </bit-form-control>
+          @if (current.enabled && current.identifier) {
+            <bit-form-field>
+              <bit-label>{{ "ssoIdentifier" | i18n }}</bit-label>
+              <input
+                bitInput
+                readonly
+                id="microsoft-sso_input_identifier"
+                [value]="current.identifier"
+              />
+              <bit-hint>{{ "microsoftSsoIdentifierHint" | i18n }}</bit-hint>
+            </bit-form-field>
+          }
+          @if (isOwner() && current.available) {
+            <button
+              type="submit"
+              bitButton
+              bitFormButton
+              buttonType="primary"
+              id="microsoft-sso_button_save"
+            >
+              {{ "save" | i18n }}
+            </button>
+          }
+        </bit-section>
+      </form>
+    </div>
+  } @else {
+    <bit-icon name="bwi-spinner" class="bwi-spin" [ariaLabel]="'loading' | i18n"></bit-icon>
+  }
+</bit-container>

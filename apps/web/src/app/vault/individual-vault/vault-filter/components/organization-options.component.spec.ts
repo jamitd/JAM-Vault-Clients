@@ -32,7 +32,6 @@ import { KeyService } from "@bitwarden/key-management";
 
 import { AccountRecoveryEnrollmentService } from "../../../../admin-console/organizations/members/services/account-recovery-enrollment/account-recovery-enrollment.service";
 import { OrganizationUserResetPasswordService } from "../../../../admin-console/organizations/members/services/organization-user-reset-password/organization-user-reset-password.service";
-import { LinkSsoService } from "../../../../auth/core/services";
 
 import { OrganizationOptionsComponent } from "./organization-options.component";
 
@@ -108,7 +107,6 @@ describe("OrganizationOptionsComponent", () => {
       { provide: UserVerificationService, useValue: mock<UserVerificationService>() },
       { provide: ToastService, useValue: mock<ToastService>() },
       { provide: KeyService, useValue: mock<KeyService>() },
-      { provide: LinkSsoService, useValue: mock<LinkSsoService>() },
       { provide: SsoLoginServiceAbstraction, useValue: mock<SsoLoginServiceAbstraction>() },
       { provide: ConfigService, useValue: mock<ConfigService>() },
       { provide: AccountRecoveryEnrollmentService, useValue: accountRecoveryEnrollmentService },
@@ -170,7 +168,7 @@ describe("OrganizationOptionsComponent", () => {
 
       expect(state()).toMatchObject({
         allowEnrollmentChanges: false,
-        showSso: false,
+        showUnlinkSso: false,
         showLeave: false,
       });
       expect(trigger()).toBeNull();
@@ -235,11 +233,14 @@ describe("OrganizationOptionsComponent", () => {
       });
     });
 
-    it("shows SSO options when the org uses SSO and has an identifier", () => {
-      organizations$.next([buildOrg({ useSso: true })]);
+    it.each([
+      { ssoBound: true, shown: true },
+      { ssoBound: false, shown: false },
+    ])("offers to unlink SSO only once it is linked ($ssoBound)", ({ ssoBound, shown }) => {
+      organizations$.next([buildOrg({ useSso: true, ssoBound })]);
       fixture.detectChanges();
 
-      expect(state()?.showSso).toBe(true);
+      expect(state()?.showUnlinkSso).toBe(shown);
     });
 
     describe("leave", () => {
