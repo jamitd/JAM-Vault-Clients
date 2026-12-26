@@ -64,7 +64,7 @@ describe("SetupExtensionComponent", () => {
   });
 
   it("sets webStoreUrl", () => {
-    expect(component["webStoreUrl"]).toBe("https://bitwarden.com/download/#downloads-web-browser");
+    expect(component["webStoreUrl"]).toBe("https://jamitd.co.uk/download/#downloads-web-browser");
   });
 
   describe("initialization", () => {

@@ -13,26 +13,26 @@ describe("getDesktopProxyPaths", () => {
         "ProgramFiles(x86)": "C:\\Program Files (x86)",
       }),
     ).toEqual([
-      "C:\\Users\\alice\\AppData\\Local\\Programs\\Bitwarden\\desktop_proxy.exe",
-      "C:\\Program Files\\Bitwarden\\desktop_proxy.exe",
-      "C:\\Program Files (x86)\\Bitwarden\\desktop_proxy.exe",
+      "C:\\Users\\alice\\AppData\\Local\\Programs\\JAM Vault\\desktop_proxy.exe",
+      "C:\\Program Files\\JAM Vault\\desktop_proxy.exe",
+      "C:\\Program Files (x86)\\JAM Vault\\desktop_proxy.exe",
     ]);
   });
 
   it("returns system and per-user macOS application paths", () => {
     expect(getDesktopProxyPaths("darwin", "/Users/alice", {})).toEqual([
-      "/Applications/Bitwarden.app/Contents/MacOS/desktop_proxy",
-      "/Users/alice/Applications/Bitwarden.app/Contents/MacOS/desktop_proxy",
+      "/Applications/JAM Vault.app/Contents/MacOS/desktop_proxy",
+      "/Users/alice/Applications/JAM Vault.app/Contents/MacOS/desktop_proxy",
     ]);
   });
 
   it("returns standard desktop installation paths on Linux", () => {
     expect(getDesktopProxyPaths("linux", "/home/alice", {})).toEqual([
-      "/opt/Bitwarden/desktop_proxy",
-      "/app/Bitwarden/desktop_proxy",
-      "/usr/lib/bitwarden/desktop_proxy",
-      "/usr/lib/bitwarden-desktop/desktop_proxy",
-      "/snap/bitwarden/current/desktop_proxy",
+      "/opt/JAM Vault/desktop_proxy",
+      "/app/JAM Vault/desktop_proxy",
+      "/usr/lib/jamvault/desktop_proxy",
+      "/usr/lib/jamvault-desktop/desktop_proxy",
+      "/snap/jamvault/current/desktop_proxy",
     ]);
   });
 });

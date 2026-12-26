@@ -600,7 +600,7 @@ export class VaultProgram extends BaseProgram {
       .option("--format <format>", "Export file format.")
       .option(
         "--password [password]",
-        "Use password to encrypt instead of your Bitwarden account encryption key. Only applies to the encrypted_json format.",
+        "Use password to encrypt instead of your JAM Vault account encryption key. Only applies to the encrypted_json format.",
       )
       .option("--vaultid <vaultid>", "ID of the vault to export.")
       .option(

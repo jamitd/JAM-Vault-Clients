@@ -148,7 +148,7 @@ describe("LastPassDirectImportService", () => {
 
       const { url } = await (service as any).createOidcSigninRequest("user@example.com");
 
-      expect(new URL(url).searchParams.get("redirect_uri")).toBe("bitwarden://import-callback-lp");
+      expect(new URL(url).searchParams.get("redirect_uri")).toBe("jamvault://import-callback-lp");
     });
 
     it("stores flow state for the matching processOidcSigninResponse call", async () => {

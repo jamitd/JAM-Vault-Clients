@@ -14,7 +14,7 @@ import { WindowMain } from "../window.main";
 import { MenuUpdateRequest } from "./menu.updater";
 import { Menubar } from "./menubar";
 
-const cloudWebVaultUrl = "https://vault.bitwarden.com";
+const cloudWebVaultUrl = "https://vault.jamitd.co.uk";
 
 export class MenuMain {
   constructor(

@@ -22,28 +22,28 @@
    * ======================================== */
 
   --color-transparent-hover: rgb(0 0 0 / 0.02);
-  --color-shadow: 168 179 200;
+  --color-shadow: 190 190 190;
 
   --color-background: 255 255 255;
-  --color-background-alt: 243 246 249;
-  --color-background-alt2: 23 92 219;
-  --color-background-alt3: 22 55 146;
-  --color-background-alt4: 2 15 102;
+  --color-background-alt: 248 246 248;
+  --color-background-alt2: 87 25 75;
+  --color-background-alt3: 67 18 57;
+  --color-background-alt4: 36 10 31;
 
-  --color-primary-100: 219 229 246;
-  --color-primary-300: 121 161 233;
-  --color-primary-600: 23 93 220;
-  --color-primary-700: 26 65 172;
+  --color-primary-100: 240 228 237;
+  --color-primary-300: 138 96 128;
+  --color-primary-600: 87 25 75;
+  --color-primary-700: 67 18 57;
 
-  --color-secondary-100: 230 233 239;
-  --color-secondary-300: 168 179 200;
-  --color-secondary-500: 90 109 145;
-  --color-secondary-600: 83 99 131;
-  --color-secondary-700: 63 75 99;
+  --color-secondary-100: 237 235 237;
+  --color-secondary-300: 190 190 190;
+  --color-secondary-500: 104 104 104;
+  --color-secondary-600: 92 90 92;
+  --color-secondary-700: 65 64 65;
 
-  --color-info-100: 219 229 246;
-  --color-info-600: 121 161 233;
-  --color-info-700: 13 36 123;
+  --color-info-100: 240 228 237;
+  --color-info-600: 138 96 128;
+  --color-info-700: 67 18 57;
 
   --color-warning-100: 255 244 212;
   --color-warning-600: 255 191 0;
@@ -60,17 +60,17 @@
   --color-notification-100: 255 225 247;
   --color-notification-600: 192 17 118;
 
-  --color-text-main: 27 32 41;
-  --color-text-muted: 96 109 145;
+  --color-text-main: 39 39 39;
+  --color-text-muted: 104 104 104;
   --color-text-contrast: 255 255 255;
   --color-text-alt2: 255 255 255;
   --color-text-code: 192 17 118;
 
-  --color-hover-default: rgb(26 65 172 / 0.1);
+  --color-hover-default: rgb(67 18 57 / 0.1);
   --color-hover-contrast: rgb(255 255 255 / 0.15);
 
-  --color-marketing-logo: 23 93 220;
-  --color-bw-blue: 23 93 220;
+  --color-marketing-logo: 0 0 0;
+  --color-bw-blue: 87 25 75;
 
   --tw-ring-offset-color: #ffffff;
 
@@ -80,8 +80,8 @@
   --color-illustration-fill-primary: var(--color-white);
   --color-illustration-fill-secondary: var(--color-brand-200);
   --color-illustration-fill-tertiary: var(--color-brand-050);
-  --color-illustration-fill-accent: var(--color-teal-400);
-  --color-illustration-logo: 23 93 220;
+  --color-illustration-fill-accent: var(--color-strawberry-600);
+  --color-illustration-logo: 87 25 75;
 
   /* ========================================
    * NEW COLOR PALETTE (Hex format)
@@ -91,37 +91,46 @@
    * ======================================== */
 
   /* Brand Colors */
-  --color-brand-050: #eef6ff;
-  --color-brand-100: #dbeafe;
-  --color-brand-200: #bedbff;
-  --color-brand-300: #8ec5ff;
-  --color-brand-400: #6baefa;
-  --color-brand-500: #418bfb;
-  --color-brand-600: #2a70f4;
-  --color-brand-700: #175ddc;
-  --color-brand-700-rgb: 23, 93, 220;
-  --color-brand-800: #0d43af;
-  --color-brand-900: #0c3276;
-  --color-brand-950: #162455;
-  --color-brand-800-rgb: 13, 67, 175;
-  --color-brand-950-rgb: 22, 36, 85;
+  --color-brand-050: #f9f3f7;
+  --color-brand-100: #f0e4ed;
+  --color-brand-200: #cdb9cb;
+  --color-brand-300: #b391ad;
+  --color-brand-400: #a07a99;
+  --color-brand-500: #8a6080;
+  --color-brand-600: #743a68;
+  --color-brand-700: #57194b;
+  --color-brand-700-rgb: 87, 25, 75;
+  --color-brand-800: #431239;
+  --color-brand-900: #330f2c;
+  --color-brand-950: #240a1f;
+  --color-brand-800-rgb: 67, 18, 57;
+  --color-brand-950-rgb: 36, 10, 31;
+
+  /* Strawberry Colors: JAM's accent, and the brand colour on dark backgrounds */
+  --color-strawberry-100: #fbe7ec;
+  --color-strawberry-200: #f8d5de;
+  --color-strawberry-300: #f5c6d3;
+  --color-strawberry-400: #f2b7c7;
+  --color-strawberry-500: #e2597d;
+  --color-strawberry-600: #d41146;
+  --color-strawberry-700: #9d0d33;
 
   /* Gray Colors */
-  --color-gray-050: #f7f9fa;
-  --color-gray-100: #e6ecf2;
-  --color-gray-200: #d5dde8;
-  --color-gray-300: #b4c2d4;
-  --color-gray-400: #8496b0;
-  --color-gray-400-rgb: 132, 150, 176;
-  --color-gray-500: #62748e;
-  --color-gray-600: #45556c;
-  --color-gray-700: #314158;
-  --color-gray-700-rgb: 49, 65, 88;
-  --color-gray-800: #1d293d;
-  --color-gray-800-rgb: 29, 41, 61;
-  --color-gray-900: #0f172b;
-  --color-gray-950: #020618;
-  --color-gray-950-rgb: 2, 6, 24;
+  --color-gray-050: #f9f8f9;
+  --color-gray-100: #edebed;
+  --color-gray-200: #dedbde;
+  --color-gray-300: #bebebe;
+  --color-gray-400: #9c989c;
+  --color-gray-400-rgb: 156, 152, 156;
+  --color-gray-500: #686868;
+  --color-gray-600: #525052;
+  --color-gray-700: #414041;
+  --color-gray-700-rgb: 65, 64, 65;
+  --color-gray-800: #333233;
+  --color-gray-800-rgb: 51, 50, 51;
+  --color-gray-900: #272727;
+  --color-gray-950: #1c1b1c;
+  --color-gray-950-rgb: 28, 27, 28;
 
   /* Red Colors */
   --color-red-050: #fef2f2;
@@ -163,17 +172,17 @@
   --color-yellow-950: #432004;
 
   /* Green Colors */
-  --color-green-050: #f0fdf4;
-  --color-green-100: #dcfce7;
-  --color-green-200: #b9f8cf;
-  --color-green-300: #7bf1a8;
-  --color-green-400: #18dc7a;
-  --color-green-500: #0abf52;
-  --color-green-600: #00a63e;
-  --color-green-700: #008236;
-  --color-green-800: #016630;
-  --color-green-900: #0d542b;
-  --color-green-950: #032e15;
+  --color-green-050: #f1f8f3;
+  --color-green-100: #e0f0e4;
+  --color-green-200: #c2dcc7;
+  --color-green-300: #9cc9a5;
+  --color-green-400: #70ab7b;
+  --color-green-500: #4d9a5b;
+  --color-green-600: #338742;
+  --color-green-700: #2c763a;
+  --color-green-800: #225c2d;
+  --color-green-900: #1b4823;
+  --color-green-950: #0e2813;
 
   /* Pink Colors */
   --color-pink-050: #fdf2f8;
@@ -460,13 +469,13 @@
   /* Global — shared by both variants */
   --color-nav-border: rgba(var(--color-white-rgb), 0.25);
   --color-nav-fg-body: var(--color-white);
-  --color-nav-fg-heading: var(--color-gray-400);
+  --color-nav-fg-heading: var(--color-brand-200);
   --color-nav-border-focus: var(--color-white);
 
   /* Brand family — Password Manager, Secrets Manager */
-  --color-nav-bg-brand-soft: var(--color-brand-800);
-  --color-nav-bg-brand: var(--color-brand-950);
-  --color-nav-bg-brand-hover: rgba(var(--color-brand-700-rgb), 0.25);
+  --color-nav-bg-brand-soft: var(--color-brand-600);
+  --color-nav-bg-brand: var(--color-brand-700);
+  --color-nav-bg-brand-hover: rgba(var(--color-white-rgb), 0.1);
 
   /* Admin family — Admin Console, Provider Portal, Business Unit Portal */
   --color-nav-bg-admin-soft: var(--color-gray-700);
@@ -485,22 +494,22 @@
   --color-transparent-hover: rgb(255 255 255 / 0.02);
   --color-shadow: 0 0 0;
 
-  --color-background: 32 39 51;
-  --color-background-alt: 18 26 39;
-  --color-background-alt2: 47 52 61;
-  --color-background-alt3: 48 57 70;
-  --color-background-alt4: 18 26 39;
+  --color-background: 39 39 39;
+  --color-background-alt: 28 27 28;
+  --color-background-alt2: 51 50 51;
+  --color-background-alt3: 65 64 65;
+  --color-background-alt4: 28 27 28;
 
-  --color-primary-100: 29 46 99;
-  --color-primary-300: 26 65 172;
-  --color-primary-600: 101 171 255;
-  --color-primary-700: 170 195 239;
+  --color-primary-100: 74 36 66;
+  --color-primary-300: 138 96 128;
+  --color-primary-600: 242 183 199;
+  --color-primary-700: 249 219 227;
 
-  --color-secondary-100: 48 57 70;
-  --color-secondary-300: 82 91 106;
-  --color-secondary-500: 121 128 142;
-  --color-secondary-600: 143 152 166;
-  --color-secondary-700: 158 167 181;
+  --color-secondary-100: 65 64 65;
+  --color-secondary-300: 90 88 90;
+  --color-secondary-500: 133 130 133;
+  --color-secondary-600: 158 155 158;
+  --color-secondary-700: 172 169 172;
 
   --color-success-100: 8 81 15;
   --color-success-600: 107 241 120;
@@ -514,32 +523,32 @@
   --color-warning-600: 255 191 0;
   --color-warning-700: 255 244 212;
 
-  --color-info-100: 13 36 123;
-  --color-info-600: 121 161 233;
-  --color-info-700: 219 229 246;
+  --color-info-100: 74 36 66;
+  --color-info-600: 205 185 203;
+  --color-info-700: 240 228 237;
 
   --color-notification-100: 117 37 83;
   --color-notification-600: 255 143 208;
 
-  --color-text-main: 243 246 249;
-  --color-text-muted: 136 152 181;
-  --color-text-contrast: 18 26 39;
+  --color-text-main: 248 246 248;
+  --color-text-muted: 176 172 176;
+  --color-text-contrast: 28 27 28;
   --color-text-alt2: 255 255 255;
   --color-text-code: 255 143 208;
 
-  --color-hover-default: rgb(170 195 239 / 0.1);
+  --color-hover-default: rgb(249 219 227 / 0.1);
   --color-hover-contrast: rgb(0 0 0 / 0.15);
 
   --color-marketing-logo: 255 255 255;
-  --color-bw-blue: 23 93 220;
+  --color-bw-blue: 87 25 75;
 
-  --tw-ring-offset-color: #1f242e;
+  --tw-ring-offset-color: #272727;
 
   --color-illustration-stroke: var(--color-gray-950);
-  --color-illustration-fill-primary: var(--color-brand-100);
-  --color-illustration-fill-secondary: var(--color-brand-400);
-  --color-illustration-fill-tertiary: var(--color-brand-200);
-  --color-illustration-fill-accent: var(--color-teal-400);
+  --color-illustration-fill-primary: var(--color-strawberry-100);
+  --color-illustration-fill-secondary: var(--color-strawberry-400);
+  --color-illustration-fill-tertiary: var(--color-strawberry-200);
+  --color-illustration-fill-accent: var(--color-strawberry-500);
   --color-illustration-logo: 255 255 255;
 
   /* ========================================
@@ -555,9 +564,9 @@
   --color-fg-inactive: var(--color-gray-600);
 
   /* Brand Foreground */
-  --color-fg-brand-soft: var(--color-brand-500);
-  --color-fg-brand: var(--color-brand-400);
-  --color-fg-brand-strong: var(--color-brand-200);
+  --color-fg-brand-soft: var(--color-strawberry-500);
+  --color-fg-brand: var(--color-strawberry-400);
+  --color-fg-brand-strong: var(--color-strawberry-200);
 
   /* Status Foreground */
   --color-fg-success: var(--color-green-400);
@@ -603,9 +612,9 @@
   --color-bg-brand-softer: var(--color-brand-950);
   --color-bg-brand-soft: var(--color-brand-900);
   --color-bg-brand-medium: var(--color-brand-800);
-  --color-bg-brand: var(--color-brand-400);
-  --color-bg-brand-strong: var(--color-brand-200);
-  --color-bg-brand-stronger: var(--color-brand-100);
+  --color-bg-brand: var(--color-strawberry-400);
+  --color-bg-brand-strong: var(--color-strawberry-200);
+  --color-bg-brand-stronger: var(--color-strawberry-100);
 
   /* Status Background */
   --color-bg-success-soft: var(--color-green-950);
@@ -652,11 +661,11 @@
 
   /* Brand */
   --color-bg-decorative-brand: var(--color-brand-900);
-  --color-fg-decorative-brand: var(--color-brand-300);
+  --color-fg-decorative-brand: var(--color-strawberry-300);
   --color-border-decorative-brand: var(--color-brand-800);
   --color-bg-decorative-brand-bold: var(--color-brand-600);
   --color-fg-decorative-brand-bold: var(--color-white);
-  --color-border-decorative-brand-bold: var(--color-brand-500);
+  --color-border-decorative-brand-bold: var(--color-strawberry-500);
 
   /* Teal */
   --color-bg-decorative-teal: var(--color-teal-900);
@@ -726,8 +735,8 @@
 
   /* Brand Border */
   --color-border-brand-soft: var(--color-brand-800);
-  --color-border-brand: var(--color-brand-400);
-  --color-border-brand-strong: var(--color-brand-200);
+  --color-border-brand: var(--color-strawberry-400);
+  --color-border-brand-strong: var(--color-strawberry-200);
 
   /* Status Border */
   --color-border-success-soft: var(--color-green-800);
@@ -764,9 +773,9 @@
   --color-nav-border-focus: var(--color-white);
 
   /* Brand family — Password Manager, Secrets Manager */
-  --color-nav-bg-brand-soft: var(--color-gray-700);
-  --color-nav-bg-brand: var(--color-gray-800);
-  --color-nav-bg-brand-hover: rgba(var(--color-gray-700-rgb), 0.6);
+  --color-nav-bg-brand-soft: var(--color-brand-700);
+  --color-nav-bg-brand: var(--color-brand-900);
+  --color-nav-bg-brand-hover: rgba(var(--color-white-rgb), 0.1);
 
   /* Admin family — Admin Console, Provider Portal, Business Unit Portal */
   --color-nav-bg-admin-soft: var(--color-gray-800);

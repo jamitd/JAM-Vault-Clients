@@ -730,7 +730,7 @@ export default {
         },
         {
           provide: EnvironmentService,
-          useValue: { environment$: of({ getIconsUrl: () => "https://icons.bitwarden.net" }) },
+          useValue: { environment$: of({ getIconsUrl: () => "https://vault.jamitd.co.uk" }) },
         },
         { provide: DomainSettingsService, useValue: { showFavicons$: of(true) } },
         {

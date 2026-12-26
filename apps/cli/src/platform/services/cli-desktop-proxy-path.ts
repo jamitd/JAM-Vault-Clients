@@ -13,27 +13,27 @@ export function getDesktopProxyPaths(
   if (platform === "win32") {
     return [
       environment.LOCALAPPDATA &&
-        path.win32.join(environment.LOCALAPPDATA, "Programs", "Bitwarden", "desktop_proxy.exe"),
+        path.win32.join(environment.LOCALAPPDATA, "Programs", "JAM Vault", "desktop_proxy.exe"),
       environment.ProgramFiles &&
-        path.win32.join(environment.ProgramFiles, "Bitwarden", "desktop_proxy.exe"),
+        path.win32.join(environment.ProgramFiles, "JAM Vault", "desktop_proxy.exe"),
       environment["ProgramFiles(x86)"] &&
-        path.win32.join(environment["ProgramFiles(x86)"], "Bitwarden", "desktop_proxy.exe"),
+        path.win32.join(environment["ProgramFiles(x86)"], "JAM Vault", "desktop_proxy.exe"),
     ].filter((candidate): candidate is string => candidate != null);
   }
 
   if (platform === "darwin") {
     return [
-      "/Applications/Bitwarden.app/Contents/MacOS/desktop_proxy",
-      path.posix.join(homeDir, "Applications/Bitwarden.app/Contents/MacOS/desktop_proxy"),
+      "/Applications/JAM Vault.app/Contents/MacOS/desktop_proxy",
+      path.posix.join(homeDir, "Applications/JAM Vault.app/Contents/MacOS/desktop_proxy"),
     ];
   }
 
   return [
-    "/opt/Bitwarden/desktop_proxy",
-    "/app/Bitwarden/desktop_proxy",
-    "/usr/lib/bitwarden/desktop_proxy",
-    "/usr/lib/bitwarden-desktop/desktop_proxy",
-    "/snap/bitwarden/current/desktop_proxy",
+    "/opt/JAM Vault/desktop_proxy",
+    "/app/JAM Vault/desktop_proxy",
+    "/usr/lib/jamvault/desktop_proxy",
+    "/usr/lib/jamvault-desktop/desktop_proxy",
+    "/snap/jamvault/current/desktop_proxy",
   ];
 }
 
@@ -55,7 +55,7 @@ export function resolveDesktopProxyPath(
   const proxyPath = proxyPaths.find(exists);
   if (proxyPath == null) {
     throw new Error(
-      `Could not find the Bitwarden Desktop proxy. Set ${DESKTOP_PROXY_PATH_ENV} to its path.`,
+      `Could not find the JAM Vault Desktop proxy. Set ${DESKTOP_PROXY_PATH_ENV} to its path.`,
     );
   }
   return proxyPath;

@@ -133,7 +133,7 @@ vault; each test uses the first of its type. Tests for a key type the installed 
 skipped; ML-DSA-44 + Ed25519 needs OpenSSH 10.6. It needs OpenSSH, server included. `sshd` runs
 unprivileged as you, so it only accepts logins as you, and its second hop runs in your login
 shell. It is looked up in `/usr/sbin`, Homebrew and `/usr/local/sbin`; `E2E_SSHD` overrides.
-The agent's socket is a temp path, never `~/.bitwarden-ssh-agent.sock`.
+The agent's socket is a temp path, never `~/.jamvault-ssh-agent.sock`.
 
 ## Web browsers
 

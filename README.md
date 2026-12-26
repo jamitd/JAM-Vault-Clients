@@ -1,34 +1,31 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bitwarden/brand/main/screenshots/apps-combo-logo.png" alt="Bitwarden" />
-</p>
-<p align="center">
-  <a href="https://github.com/bitwarden/clients/actions/workflows/build-browser.yml?query=branch:main" target="_blank"><img src="https://github.com/bitwarden/clients/actions/workflows/build-browser.yml/badge.svg?branch=main" alt="GitHub Workflow browser build on main" /></a>
-  <a href="https://github.com/bitwarden/clients/actions/workflows/build-cli.yml?query=branch:main" target="_blank"><img src="https://github.com/bitwarden/clients/actions/workflows/build-cli.yml/badge.svg?branch=main" alt="GitHub Workflow CLI build on main" /></a>
-  <a href="https://github.com/bitwarden/clients/actions/workflows/build-desktop.yml?query=branch:main" target="_blank"><img src="https://github.com/bitwarden/clients/actions/workflows/build-desktop.yml/badge.svg?branch=main" alt="GitHub Workflow desktop build on main" /></a>
-  <a href="https://github.com/bitwarden/clients/actions/workflows/build-web.yml?query=branch:main" target="_blank"><img src="https://github.com/bitwarden/clients/actions/workflows/build-web.yml/badge.svg?branch=main" alt="GitHub Workflow web build on main" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="apps/web/src/images/logo-white.svg" />
+    <img src="apps/web/src/images/logo.svg" width="280" alt="JAM IT &amp; Design" />
+  </picture>
 </p>
 
 ---
 
-# Bitwarden Client Applications
+# JAM Vault client applications
 
-This repository houses all Bitwarden client applications except the mobile applications ([iOS](https://github.com/bitwarden/ios) | [android](https://github.com/bitwarden/android)).
+This repository holds the JAM Vault web app, browser extension, desktop app and command-line app. The mobile apps are in [JAM-Vault-Android](https://github.com/jamitd/JAM-Vault-Android) and [JAM-Vault-ios](https://github.com/jamitd/JAM-Vault-ios), and the server is in [JAM-Vault-Server](https://github.com/jamitd/JAM-Vault-Server).
 
-Please refer to the [Clients section](https://contributing.bitwarden.com/getting-started/clients/) of the [Contributing Documentation](https://contributing.bitwarden.com/) for build instructions, recommended tooling, code style tips, and lots of other great information to get you started.
+JAM Vault is a modified version of the open source [Bitwarden clients](https://github.com/bitwarden/clients). It is not affiliated with or endorsed by Bitwarden Inc. See [`LICENSE.txt`](LICENSE.txt).
 
-## Related projects:
+## Build
 
-- [bitwarden/server](https://github.com/bitwarden/server): The core infrastructure backend (API, database, Docker, etc).
-- [bitwarden/ios](https://github.com/bitwarden/ios): Bitwarden iOS Password Manager & Authenticator apps.
-- [bitwarden/android](https://github.com/bitwarden/android): Bitwarden Android Password Manager & Authenticator apps.
-- [bitwarden/directory-connector](https://github.com/bitwarden/directory-connector): A tool for syncing a directory (AD, LDAP, Azure, G Suite, Okta) to an organization.
+You need the Node.js and npm versions listed under `engines` in `package.json`.
 
-# We're Hiring!
+| App               | Folder         | Command                                      |
+| ----------------- | -------------- | -------------------------------------------- |
+| Web               | `apps/web`     | `npm run build:oss:selfhost:prod`            |
+| Browser extension | `apps/browser` | `npm run build:prod:chrome`                  |
+| Desktop           | `apps/desktop` | `npm run build-native`, then `npm run build` |
+| Command line      | `apps/cli`     | `npm run build:oss:prod`                     |
 
-Interested in contributing in a big way? Consider joining our team! We're hiring for many positions. Please take a look at our [Careers page](https://bitwarden.com/careers/) to see what opportunities are [currently open](https://bitwarden.com/careers/#open-positions) as well as what it's like to work at Bitwarden.
+Run `npm ci` in the top folder first. The upstream [Clients guide](https://contributing.bitwarden.com/getting-started/clients/) covers tooling and code style and still applies to this code.
 
-# Contribute
+## Contribute
 
-Code contributions are welcome! Please commit any pull requests against the `main` branch. Learn more about how to contribute by reading the [Contributing Guidelines](https://contributing.bitwarden.com/contributing/). Check out the [Contributing Documentation](https://contributing.bitwarden.com/) for how to get started with your first contribution.
-
-Security audits and feedback are welcome. Please open an issue or email us privately if the report is sensitive in nature. You can read our security policy in the [`SECURITY.md`](SECURITY.md) file.
+Please open pull requests against the `main` branch. To report a security problem, see [`SECURITY.md`](SECURITY.md).

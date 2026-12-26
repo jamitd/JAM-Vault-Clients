@@ -464,8 +464,8 @@ describe("isConfinedSnap", () => {
     readFileSync = jest.spyOn(fs, "readFileSync");
     setPlatform("linux");
     // Only the stable snap path is a valid default; each test sets what it needs.
-    setExecPath("/snap/bitwarden/x1/opt/Bitwarden/bitwarden");
-    setCgroup(confinedCgroup("bitwarden"));
+    setExecPath("/snap/jamvault/x1/opt/JAM Vault/jamvault");
+    setCgroup(confinedCgroup("jamvault"));
   });
 
   afterEach(() => {
@@ -485,34 +485,34 @@ describe("isConfinedSnap", () => {
   });
 
   it("returns true for the stable snap", () => {
-    setExecPath("/snap/bitwarden/x1/opt/Bitwarden/bitwarden");
-    setCgroup(confinedCgroup("bitwarden"));
+    setExecPath("/snap/jamvault/x1/opt/JAM Vault/jamvault");
+    setCgroup(confinedCgroup("jamvault"));
     expect(isConfinedSnap()).toBe(true);
   });
 
   it("returns true for the beta snap", () => {
-    setExecPath("/snap/bitwarden-beta/x1/opt/Bitwarden Beta/bitwarden");
-    setCgroup(confinedCgroup("bitwarden-beta"));
+    setExecPath("/snap/jamvault-beta/x1/opt/JAM Vault Beta/jamvault");
+    setCgroup(confinedCgroup("jamvault-beta"));
     expect(isConfinedSnap()).toBe(true);
   });
 
   // Fedora, Arch and openSUSE mount snaps at /var/lib/snapd/snap; execPath is canonicalized, so
   // it carries that root rather than the /snap compatibility symlink.
   it("returns true on distros that mount snaps outside /snap", () => {
-    setExecPath("/var/lib/snapd/snap/bitwarden/x1/opt/Bitwarden/bitwarden");
-    setCgroup(confinedCgroup("bitwarden"));
+    setExecPath("/var/lib/snapd/snap/jamvault/x1/opt/JAM Vault/jamvault");
+    setCgroup(confinedCgroup("jamvault"));
     expect(isConfinedSnap()).toBe(true);
   });
 
   it("returns false when execPath is outside a snap mount", () => {
-    setExecPath("/opt/Bitwarden/bitwarden");
+    setExecPath("/opt/JAM Vault/jamvault");
     expect(isConfinedSnap()).toBe(false);
   });
 
   // snapd's per-user data dir is user-writable, so a copy planted there must not pass as confined.
   it("returns false for a snap-lookalike path under the user's home", () => {
-    setExecPath("/home/user/snap/bitwarden/current/opt/Bitwarden/bitwarden");
-    setCgroup(confinedCgroup("bitwarden"));
+    setExecPath("/home/user/snap/jamvault/current/opt/JAM Vault/jamvault");
+    setCgroup(confinedCgroup("jamvault"));
     expect(isConfinedSnap()).toBe(false);
   });
 
@@ -523,12 +523,12 @@ describe("isConfinedSnap", () => {
   });
 
   it("does not read the cgroup when execPath already rules out a snap", () => {
-    setExecPath("/opt/Bitwarden/bitwarden");
+    setExecPath("/opt/JAM Vault/jamvault");
     isConfinedSnap();
     expect(readFileSync).not.toHaveBeenCalled();
   });
 
-  it("returns false when the cgroup does not name a bitwarden snap", () => {
+  it("returns false when the cgroup does not name a JAM Vault snap", () => {
     setCgroup("0::/user.slice/user-1000.slice/session-2.scope\n");
     expect(isConfinedSnap()).toBe(false);
   });
@@ -544,9 +544,9 @@ describe("isConfinedSnap", () => {
   });
 
   it("is not fooled by snap env vars alone, unlike isSnapStore", () => {
-    setExecPath("/opt/Bitwarden/bitwarden");
-    process.env.SNAP = "/snap/bitwarden/x1";
-    process.env.SNAP_NAME = "bitwarden";
+    setExecPath("/opt/JAM Vault/jamvault");
+    process.env.SNAP = "/snap/jamvault/x1";
+    process.env.SNAP_NAME = "jamvault";
 
     expect(isConfinedSnap()).toBe(false);
     expect(isSnapStore()).toBe(true);
@@ -571,7 +571,7 @@ describe("shouldBypassXdgPortalFileDialogs", () => {
   beforeEach(() => {
     readFileSync = jest.spyOn(fs, "readFileSync");
     setPlatform("linux");
-    setExecPath("/opt/Bitwarden/bitwarden");
+    setExecPath("/opt/JAM Vault/jamvault");
     delete process.env.container;
   });
 
@@ -604,9 +604,9 @@ describe("shouldBypassXdgPortalFileDialogs", () => {
 
   // Snap is never isolated, so its portal file picker keeps working.
   it("returns false in a confined snap", () => {
-    setExecPath("/snap/bitwarden/x1/opt/Bitwarden/bitwarden");
+    setExecPath("/snap/jamvault/x1/opt/JAM Vault/jamvault");
     readFileSync.mockReturnValue(
-      "0::/user.slice/user-1000.slice/user@1000.service/app.slice/snap.bitwarden.bitwarden.f0e1d2c3.scope\n",
+      "0::/user.slice/user-1000.slice/user@1000.service/app.slice/snap.jamvault.jamvault.f0e1d2c3.scope\n",
     );
     expect(shouldBypassXdgPortalFileDialogs()).toBe(false);
   });

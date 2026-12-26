@@ -66,7 +66,7 @@ describe("CliBiometricsService", () => {
       BiometricsStatus.DesktopDisconnected,
     );
     expect(logService.info).toHaveBeenCalledWith(
-      "Could not query Bitwarden Desktop biometric status",
+      "Could not query JAM Vault Desktop biometric status",
       expect.any(Error),
     );
   });

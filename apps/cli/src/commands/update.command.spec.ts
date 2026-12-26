@@ -10,7 +10,7 @@ import { UpdateCommand } from "./update.command";
 
 const CURRENT_VERSION = "2026.10.0";
 const LATEST_VERSION = "2026.11.0";
-const RELEASE_PAGE_URL = `https://github.com/bitwarden/clients/releases/tag/cli-v${LATEST_VERSION}`;
+const RELEASE_PAGE_URL = `https://github.com/jamitd/JAM-Vault-Clients/releases/tag/cli-v${LATEST_VERSION}`;
 
 const ASSET_NAMES = [
   `bw-bit-linux-${LATEST_VERSION}.zip`,
@@ -29,7 +29,7 @@ const ASSET_NAMES = [
 ];
 
 const downloadUrl = (name: string) =>
-  `https://github.com/bitwarden/clients/releases/download/cli-v${LATEST_VERSION}/${name}`;
+  `https://github.com/jamitd/JAM-Vault-Clients/releases/download/cli-v${LATEST_VERSION}/${name}`;
 
 const toAssets = (names: string[]) =>
   names.map((name) => ({ name, browser_download_url: downloadUrl(name) }));
@@ -147,7 +147,7 @@ describe("UpdateCommand", () => {
 
       const message = await runAndGetMessage(createCommand(CliLicenseType.Bit));
 
-      expect(message.raw).toBe("https://github.com/bitwarden/clients/releases");
+      expect(message.raw).toBe("https://github.com/jamitd/JAM-Vault-Clients/releases");
     });
   });
 

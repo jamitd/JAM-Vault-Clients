@@ -23,8 +23,8 @@ const paths = {
 /// its own copy, which differs only in naming beta's App Group.
 const channels = {
   stable: {
-    appId: "com.bitwarden.desktop",
-    productName: "Bitwarden",
+    appId: "uk.co.jamitd.jamvault.desktop",
+    productName: "JAM Vault",
     provisioningProfiles: {
       "mas-dev": "PM Stable Desktop-ExtAutofill Testing",
       mas: "PM Stable Desktop-ExtAutofill AppStore",
@@ -32,8 +32,8 @@ const channels = {
     },
   },
   beta: {
-    appId: "com.bitwarden.beta.desktop",
-    productName: "Bitwarden Beta",
+    appId: "uk.co.jamitd.jamvault.beta.desktop",
+    productName: "JAM Vault Beta",
     provisioningProfiles: {
       "mas-dev": "PM Beta Desktop-ExtAutofill Testing",
       mas: "PM Beta Desktop-ExtAutofill AppStore",

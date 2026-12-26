@@ -80,7 +80,7 @@ const decorators = (options: {
               getRegion: () => options.defaultRegion || Region.US,
             } as Partial<Environment>),
             availableRegions: () => [
-              { key: Region.US, domain: "bitwarden.com", urls: {} },
+              { key: Region.US, domain: "jamitd.co.uk", urls: {} },
               { key: Region.EU, domain: "bitwarden.eu", urls: {} },
             ],
             setEnvironment: (region: Region, urls?: Urls) => Promise.resolve({}),
@@ -90,7 +90,7 @@ const decorators = (options: {
           provide: AvailableRegionsService,
           useValue: {
             availableRegions$: of([
-              { key: Region.US, domain: "bitwarden.com", urls: {} },
+              { key: Region.US, domain: "jamitd.co.uk", urls: {} },
               { key: Region.EU, domain: "bitwarden.eu", urls: {} },
             ]),
           } as Partial<AvailableRegionsService>,
@@ -197,7 +197,7 @@ export const WebUSRegionQueryParamsExample: Story = {
   decorators: decorators({
     clientType: ClientType.Web,
     defaultRegion: Region.US,
-    queryParams: { email: "jaredWasHere@bitwarden.com", emailReadonly: "true" },
+    queryParams: { email: "jaredWasHere@jamitd.co.uk", emailReadonly: "true" },
   }),
 };
 
@@ -212,7 +212,7 @@ export const WebUSRegionWithInitialLoginEmailExample: Story = {
     clientType: ClientType.Web,
     queryParams: {},
     defaultRegion: Region.US,
-    initialLoginEmail: "example@bitwarden.com",
+    initialLoginEmail: "example@jamitd.co.uk",
   }),
 };
 

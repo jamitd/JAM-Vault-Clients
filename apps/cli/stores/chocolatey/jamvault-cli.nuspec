@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>jamvault-cli</id>
+    <version>0.0.0</version>
+    <packageSourceUrl>https://github.com/jamitd/JAM-Vault-Clients/tree/main/apps/cli/stores/chocolatey</packageSourceUrl>
+    <owners>jamitd</owners>
+    <title>JAM Vault CLI</title>
+    <authors>JAM IT &amp; Design</authors>
+    <projectUrl>https://jamitd.co.uk/</projectUrl>
+    <iconUrl>https://raw.githubusercontent.com/jamitd/JAM-Vault-Clients/main/apps/desktop/resources/icons/256x256.png</iconUrl>
+    <copyright>Copyright © 2015-2026 Bitwarden Inc. Modifications © 2026 JAM IT &amp; Design</copyright>
+    <projectSourceUrl>https://github.com/jamitd/JAM-Vault-Clients/</projectSourceUrl>
+    <docsUrl>https://jamitd.co.uk/help/cli/</docsUrl>
+    <bugTrackerUrl>https://github.com/jamitd/JAM-Vault-Clients/issues</bugTrackerUrl>
+    <releaseNotes>https://github.com/jamitd/JAM-Vault-Clients/releases</releaseNotes>
+    <licenseUrl>https://github.com/jamitd/JAM-Vault-Clients/blob/main/LICENSE.txt</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <tags>jamvault password manager cli</tags>
+    <summary>A secure and free password manager for all of your devices.</summary>
+    <description>
+      For CLI documentation, please visit https://jamitd.co.uk/help/cli/
+
+      JAM Vault is an open source password manager from JAM IT &amp; Design. Generate, save, and autofill strong passwords for every account on every device.
+
+      AUTOFILL EVERYWHERE
+      Autofill logins from anywhere, on any device.
+
+      GENERATE STRONG PASSWORDS
+      Protect accounts with long, complex, and unique passwords. Generate usernames and email aliases for added security.
+
+      A SECURE VAULT FOR SENSITIVE INFORMATION
+      Keep passkeys, payment cards, secure notes, identities, and more in an end-to-end encrypted vault that syncs across your devices.
+
+      SHARE PASSWORDS SAFELY
+      Share logins in a shared vault, or use a secure link to share encrypted text directly.
+
+      OPEN SOURCE
+      JAM Vault is built from the open source Bitwarden clients. Anyone can read the code at https://github.com/jamitd/JAM-Vault-Clients.
+    </description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

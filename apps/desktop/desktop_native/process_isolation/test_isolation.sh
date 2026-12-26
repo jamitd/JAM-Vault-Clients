@@ -1,15 +1,15 @@
 #!/bin/bash
 
-# This script tests the memory isolation status of bitwarden-desktop processes. The script will print "isolated"
+# This script tests the memory isolation status of jamvault-desktop processes. The script will print "isolated"
 # if the memory is not accessible by other processes.
 
 CURRENT_USER=$(whoami)
 
-# Find processes with "bitwarden" in the command
-pids=$(pgrep -f bitwarden)
+# Find processes with "jamvault" in the command
+pids=$(pgrep -f jamvault)
 
 if [[ -z "$pids" ]]; then
-    echo "No bitwarden processes found."
+    echo "No jamvault processes found."
     exit 0
 fi
 
@@ -17,8 +17,8 @@ for pid in $pids; do
     # Get process info: command, PPID, RSS memory
     read cmd ppid rss <<<$(ps -o comm=,ppid=,rss= -p "$pid")
 
-    # Explicitly skip if the command line does not contain "bitwarden"
-    if ! grep -q "bitwarden" <<<"$cmd"; then
+    # Explicitly skip if the command line does not contain "jamvault"
+    if ! grep -q "jamvault" <<<"$cmd"; then
         continue
     fi
 

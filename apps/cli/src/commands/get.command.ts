@@ -449,7 +449,7 @@ export class GetCommand extends DownloadCommand {
 
     return await this.saveAttachmentToFile(
       url,
-      path.basename(attachments[0].fileName ?? `BitwardenAttachment-${Date.now()}`),
+      path.basename(attachments[0].fileName ?? `JAMVaultAttachment-${Date.now()}`),
       decryptBufferFn,
       options.output,
     );

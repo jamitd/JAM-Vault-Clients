@@ -21,7 +21,7 @@
     "message": "Всички важни приложения"
   },
   "appLogoLabel": {
-    "message": "Лого на Битуорден"
+    "message": "Лого на JAM Vault"
   },
   "criticalApplications": {
     "message": "Важни приложения"
@@ -236,7 +236,7 @@
     "message": "Следете подобренията в целия си екип"
   },
   "membersAreAutomaticallyNotified": {
-    "message": "Членовете получават автоматични известия за паролите в риск чрез добавката на Битуорден. Няма нужда да ги гоните."
+    "message": "Членовете получават автоматични известия за паролите в риск чрез добавката на JAM Vault. Няма нужда да ги гоните."
   },
   "importYourOrgDataToGetStarted": {
     "message": "Внесете данните на организацията си, за да започнете"
@@ -399,7 +399,7 @@
     }
   },
   "membersWillReceiveSecurityTask": {
-    "message": "Членовете на организацията ще получат задача за промяна на рисковите пароли. Те ще получат известие в разширението за браузър на Битуорден."
+    "message": "Членовете на организацията ще получат задача за промяна на рисковите пароли. Те ще получат известие в разширението за браузър на JAM Vault."
   },
   "membersAtRiskCount": {
     "message": "$COUNT$ членове в риск",
@@ -634,7 +634,7 @@
     "message": "Ключ за удостоверяване"
   },
   "authenticatorKeyDescription": {
-    "message": "Битуорден съхранява удостоверителните ключове, така че те са на сигурно място дори ако загубите устройството си или то бъде откраднато. С платената версия получавате и вградено генериране на еднократни ключове."
+    "message": "JAM Vault съхранява удостоверителните ключове, така че те са на сигурно място дори ако загубите устройството си или то бъде откраднато. С платената версия получавате и вградено генериране на еднократни ключове."
   },
   "deleteAuthenticatorKey": {
     "message": "Изтриване на удостоверителния ключ"
@@ -693,7 +693,7 @@
   },
   "unsupportedAppPairing": {
     "message": "Неподдържано сдвояване с приложение",
-    "description": "Shown instead of an application name when the saved desktop app pairing uses a format version that this version of Bitwarden doesn't support."
+    "description": "Shown instead of an application name when the saved desktop app pairing uses a format version that this version of JAM Vault doesn't support."
   },
   "websiteAdded": {
     "message": "Уеб сайтът е добавен"
@@ -877,10 +877,10 @@
     "message": "Направете 2-стъпковото удостоверяване безпроблемно и незабележимо"
   },
   "totpHelper": {
-    "message": "Битуорден може да съхранява и попълва кодовете за 2-стъпково потвърждаване. Копирайте ключа в това поле."
+    "message": "JAM Vault може да съхранява и попълва кодовете за 2-стъпково потвърждаване. Копирайте ключа в това поле."
   },
   "totpHelperWithCapture": {
-    "message": "Битуорден може да съхранява и попълва кодовете за 2-стъпково потвърждаване. Изберете иконката с камера, за да направите екранна снимка на QR-кода от този уеб сайт или копирайте ключа в това поле."
+    "message": "JAM Vault може да съхранява и попълва кодовете за 2-стъпково потвърждаване. Изберете иконката с камера, за да направите екранна снимка на QR-кода от този уеб сайт или копирайте ключа в това поле."
   },
   "totpCapture": {
     "message": "Сканирайте QR-кода за удостоверяване от текущата страница"
@@ -2341,7 +2341,7 @@
     "message": "Вписване с устройство"
   },
   "loginWithDeviceEnabledNote": {
-    "message": "Вписването с устройство трябва да е включено в настройките на приложението на Битуорден. Друга настройка ли търсите?"
+    "message": "Вписването с устройство трябва да е включено в настройките на приложението на JAM Vault. Друга настройка ли търсите?"
   },
   "needAnotherOptionV1": {
     "message": "Предпочитате друг вариант?"
@@ -2458,7 +2458,7 @@
     "message": "Създаване на абонамент"
   },
   "newToBitwarden": {
-    "message": "За пръв път ли ползвате Битуорден?"
+    "message": "За пръв път ли ползвате JAM Vault?"
   },
   "setAStrongPassword": {
     "message": "Използвайте сложна парола"
@@ -2476,7 +2476,7 @@
     "message": "Вписване"
   },
   "loginPageEmailEntryScreenTitle": {
-    "message": "Впишете се в Битуорден"
+    "message": "Впишете се в JAM Vault"
   },
   "enterTheCodeSentToYourEmail": {
     "message": "Въведете кода изпратен на е-пощата Ви"
@@ -2506,7 +2506,7 @@
     "message": "Какво представлява едно устройство?"
   },
   "aDeviceIs": {
-    "message": "Едно устройство наричаме инсталацията на приложението Битуорден, където сте се вписали. Ако преинсталирате приложението, изчистите данните му или изтриете бисквитките си, това устройство може да се появи няколко пъти в списъка."
+    "message": "Едно устройство наричаме инсталацията на приложението JAM Vault, където сте се вписали. Ако преинсталирате приложението, изчистите данните му или изтриете бисквитките си, това устройство може да се появи няколко пъти в списъка."
   },
   "logInInitiated": {
     "message": "Вписването е стартирано"
@@ -2648,7 +2648,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
@@ -2660,7 +2660,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.jamitd.co.uk"
       }
     }
   },
@@ -2856,7 +2856,7 @@
     "message": "Към устройството Ви е изпратено известие."
   },
   "notificationSentDevicePart1": {
-    "message": "Отключете Битоурден на устройството си или в "
+    "message": "Отключете JAM Vault на устройството си или в "
   },
   "accessAttemptBy": {
     "message": "Опит за достъп от $EMAIL$",
@@ -2880,7 +2880,7 @@
     "message": "Уверете се, че уникалната фраза съвпада с тази по-долу, преди да одобрите."
   },
   "notificationSentDeviceComplete": {
-    "message": "Отключете Битоурден на устройството си. Уверете се, че уникалната фраза съвпада с тази по-долу, преди да одобрите."
+    "message": "Отключете JAM Vault на устройството си. Уверете се, че уникалната фраза съвпада с тази по-долу, преди да одобрите."
   },
   "aNotificationWasSentToYourDevice": {
     "message": "Към устройството Ви е изпратено известие"
@@ -2941,8 +2941,8 @@
     "message": "Приложение за удостоверяване"
   },
   "authenticatorAppDescV2": {
-    "message": "Въведете код създаден чрез приложение за удостоверяване, като например това на Битуорден.",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "Въведете код създаден чрез приложение за удостоверяване, като например това на JAM Vault.",
+    "description": "'JAM Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Ключ за сигурност YubiKey OTP"
@@ -3257,7 +3257,7 @@
     "message": "Тази база данни на KeePass е твърде голяма за внасяне."
   },
   "accountRestrictedOptionDescription": {
-    "message": "Използвайте ключа си за шифриране, който се получава чрез комбиниране на потребителското име на регистрацията Ви и главната парола. С него изнасянето ще се шифрира и внасянето ще бъда възможно само в текущата регистрация в Битуорден."
+    "message": "Използвайте ключа си за шифриране, който се получава чрез комбиниране на потребителското име на регистрацията Ви и главната парола. С него изнасянето ще се шифрира и внасянето ще бъда възможно само в текущата регистрация в JAM Vault."
   },
   "passwordProtectedOptionDescription": {
     "message": "Създайте потребителска парола за защита на изнесения файл. Използвайте тази възможност, за да изнесете информацията във файл, който да може да се ползва и в други регистрации."
@@ -3443,7 +3443,7 @@
     "message": "Чакаща заявка"
   },
   "logBackInOthersToo": {
-    "message": "Впишете се отново. Ако използвате и други приложения на Битуорден, впишете се отново и в тях."
+    "message": "Впишете се отново. Ако използвате и други приложения на JAM Vault, впишете се отново и в тях."
   },
   "changeMasterPassword": {
     "message": "Промяна на главната парола"
@@ -3476,7 +3476,7 @@
     }
   },
   "kdfIterationsWarning": {
-    "message": "Задаването на прекалено голяма стойност на повторенията на KDF може да доведе до бавно вписване и отключване на трезора на Битуорден при работа от устройства с бавни процесори. Препоръчваме ви да увеличавате стойността на стъпки по $INCREMENT$ и да тествате на всичките си устройства.",
+    "message": "Задаването на прекалено голяма стойност на повторенията на KDF може да доведе до бавно вписване и отключване на трезора на JAM Vault при работа от устройства с бавни процесори. Препоръчваме ви да увеличавате стойността на стъпки по $INCREMENT$ и да тествате на всичките си устройства.",
     "placeholders": {
       "increment": {
         "content": "$1",
@@ -3489,7 +3489,7 @@
     "description": "Memory refers to computer memory (RAM). MB is short for megabytes."
   },
   "argon2Warning": {
-    "message": "Ако зададете твърде високи стойности за броя на повторения, паметта или степента на успоредно изпълнение на KDF, това може да влоши производителността при вписване (и отключване) в Битуорден при използване на по-бавно или старо устройство. Препоръчва се промяната на тези стойности да става на малки стъпки, при което да тествате всички свои устройства."
+    "message": "Ако зададете твърде високи стойности за броя на повторения, паметта или степента на успоредно изпълнение на KDF, това може да влоши производителността при вписване (и отключване) в JAM Vault при използване на по-бавно или старо устройство. Препоръчва се промяната на тези стойности да става на малки стъпки, при което да тествате всички свои устройства."
   },
   "kdfParallelism": {
     "message": "Степен на успоредно изпълнение на KDF"
@@ -3522,10 +3522,10 @@
     "message": "Включване на защитата за вписване от ново устройство"
   },
   "turnOffNewDeviceLoginProtectionModalDesc": {
-    "message": "Продължете по-долу, за да изключите е-писмата за потвърждение, които Битуорден изпраща, когато се вписвате от ново устройство."
+    "message": "Продължете по-долу, за да изключите е-писмата за потвърждение, които JAM Vault изпраща, когато се вписвате от ново устройство."
   },
   "turnOnNewDeviceLoginProtectionModalDesc": {
-    "message": "Продължете по-долу, за да посочите, че искате Биуорден да изпраща е-писма за потвърждение, когато се вписвате от ново устройство."
+    "message": "Продължете по-долу, за да посочите, че искате JAM Vault да изпраща е-писма за потвърждение, когато се вписвате от ново устройство."
   },
   "turnOffNewDeviceLoginProtectionWarning": {
     "message": "Ако защитата за вписване от ново устройство е изключена, всеки, който знае главната Ви парола, ще може да получи достъп до акаунта Ви от всяко устройство. Ако искате да защитите акаунта си без потвърждение чрез е-поща, настройте двустепенното удостоверяване."
@@ -3644,7 +3644,7 @@
     "message": "Внасянето е успешно"
   },
   "importConfirmationBody": {
-    "message": "Внесохте успешно $AMOUNT$ елемента в Битуорден.",
+    "message": "Внесохте успешно $AMOUNT$ елемента в JAM Vault.",
     "placeholders": {
       "amount": {
         "content": "$1",
@@ -3653,7 +3653,7 @@
     }
   },
   "importConfirmationBodySingular": {
-    "message": "Внесохте успешно 1 елемент в Битуорден."
+    "message": "Внесохте успешно 1 елемент в JAM Vault."
   },
   "importConfirmationTipLabel": {
     "message": "Съвет:"
@@ -3663,7 +3663,7 @@
     "placeholders": {
       "filename": {
         "content": "$1",
-        "example": "bitwarden_export.json"
+        "example": "jamvault_export.json"
       }
     }
   },
@@ -4183,7 +4183,7 @@
     "message": "Защита по презумпция"
   },
   "importDataSecureByDesignBody": {
-    "message": "Шифроване от край до край. Битуорден няма достъп до Вашите данни за вписване в $VENDOR$.",
+    "message": "Шифроване от край до край. JAM Vault няма достъп до Вашите данни за вписване в $VENDOR$.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -4358,7 +4358,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "тук в Битуорден.",
+    "message": "тук в JAM Vault.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -4491,7 +4491,7 @@
     "message": "Правила за домейни"
   },
   "domainRulesDesc": {
-    "message": "Ако ползвате същите регистрации с много домейни, може да обявите домейните като еквиваленти. Глобалните еквиваленти са зададени от Битуорден."
+    "message": "Ако ползвате същите регистрации с много домейни, може да обявите домейните като еквиваленти. Глобалните еквиваленти са зададени от JAM Vault."
   },
   "globalEqDomains": {
     "message": "Глобални домейни-еквиваленти"
@@ -4545,8 +4545,8 @@
     "message": "Включете двустепенното удостоверяване за организацията си."
   },
   "twoStepLoginEnterpriseDescStart": {
-    "message": "Задължете членовете да използват вариантите за двустепенно удостоверяване в Битуорден, като използвате ",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Enforce Bitwarden Two-step Login options for members by using the Two-step Login Policy.'"
+    "message": "Задължете членовете да използват вариантите за двустепенно удостоверяване в JAM Vault, като използвате ",
+    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Enforce JAM Vault Two-step Login options for members by using the Two-step Login Policy.'"
   },
   "twoStepLoginPolicy": {
     "message": "Политика за двустепенно удостоверяване"
@@ -4558,7 +4558,7 @@
     "message": "Ако сте настроили еднократната идентификация, двустепенното удостоверяване може вече да е зададено като задължително от Вашия доставчик на удостоверителни данни."
   },
   "twoStepLoginRecoveryWarning": {
-    "message": "Включването на двустепенна идентификация може завинаги да предотврати вписването ви в абонамента към Битуорден. Кодът за възстановяване ще ви позволи да достъпите абонамента дори и да имате проблем с доставчика на двустепенна идентификация (напр. ако изгубите устройството си). Дори и екипът по поддръжката към няма да ви помогне в такъв случай. Силно препоръчваме да отпечатате или запишете кодовете и да ги пазете на надеждно място."
+    "message": "Включването на двустепенна идентификация може завинаги да предотврати вписването ви в абонамента към JAM Vault. Кодът за възстановяване ще ви позволи да достъпите абонамента дори и да имате проблем с доставчика на двустепенна идентификация (напр. ако изгубите устройството си). Дори и екипът по поддръжката към няма да ви помогне в такъв случай. Силно препоръчваме да отпечатате или запишете кодовете и да ги пазете на надеждно място."
   },
   "restrictedItemTypePolicy": {
     "message": "Премахване на елемента за карти"
@@ -4577,7 +4577,7 @@
     "message": "Политика, зададена от 1 или повече организации, не позволява да внасяте карти в трезорите си."
   },
   "yourSingleUseRecoveryCode": {
-    "message": "Вашият еднократен код за възстановяване може да бъде използван, за да изключите двустепенното удостоверяване, в случай че нямате достъп до доставчика си за двустепенно вписване. Битуорден препоръчва да запишете кода си за възстановяване и да го пазите на сигурно място."
+    "message": "Вашият еднократен код за възстановяване може да бъде използван, за да изключите двустепенното удостоверяване, в случай че нямате достъп до доставчика си за двустепенно вписване. JAM Vault препоръчва да запишете кода си за възстановяване и да го пазите на сигурно място."
   },
   "viewRecoveryCode": {
     "message": "Извеждане на кодовете за възстановяване"
@@ -4670,18 +4670,18 @@
     "placeholders": {
       "url": {
         "content": "$1",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
   "continueToExternalUrlDesc": {
-    "message": "Напускате Битуорден. Външният уеб сайт ще бъде зареден в нов прозорец."
+    "message": "Напускате JAM Vault. Външният уеб сайт ще бъде зареден в нов прозорец."
   },
   "twoStepContinueToBitwardenUrlTitle": {
-    "message": "Продължаване към bitwarden.com?"
+    "message": "Продължаване към jamitd.co.uk?"
   },
   "twoStepContinueToBitwardenUrlDesc": {
-    "message": "Приложението за удостоверяване на Битуорден позволява да запазвате ключове за удостоверяване, както и да създавате еднократни кодове за достъп за местата, където се изисква удостоверяване в 2 стъпки. Научете повече в уеб сайта bitwarden.com"
+    "message": "Приложението за удостоверяване на JAM Vault позволява да запазвате ключове за удостоверяване, както и да създавате еднократни кодове за достъп за местата, където се изисква удостоверяване в 2 стъпки. Научете повече в уеб сайта jamitd.co.uk"
   },
   "twoStepAuthenticatorScanCodeV2": {
     "message": "Сканирайте QR-кода по-долу с приложението за удостоверяване, или въведете ключа."
@@ -4723,7 +4723,7 @@
     "message": "Запазване на формуляра."
   },
   "twoFactorYubikeyWarning": {
-    "message": "Поради платформени ограничения устройствата на YubiKey не могат да се използват с всички приложения на Битуорден. В такъв случай ще трябва да добавите друг доставчик на двустепенно удостоверяване, за да имате достъп до абонамента си, дори когато YubiKey не работи. Поддържани платформи:"
+    "message": "Поради платформени ограничения устройствата на YubiKey не могат да се използват с всички приложения на JAM Vault. В такъв случай ще трябва да добавите друг доставчик на двустепенно удостоверяване, за да имате достъп до абонамента си, дори когато YubiKey не работи. Поддържани платформи:"
   },
   "twoFactorYubikeySupportUsb": {
     "message": "Трезорът по уеб, самостоятелното приложение, командата за командния ред както и разширенията за браузърите за всички устройства с USB порт могат да работят с устройства на YubiKey."
@@ -4774,7 +4774,7 @@
     "message": "Изключване на всички ключове"
   },
   "twoFactorDuoDesc": {
-    "message": "Въведете информацията за приложението на Битуорден от административния панел на Duo."
+    "message": "Въведете информацията за приложението на JAM Vault от административния панел на Duo."
   },
   "twoFactorDuoClientId": {
     "message": "Клиентски идентификатор"
@@ -4825,7 +4825,7 @@
     "message": "Запазване на формуляра."
   },
   "twoFactorU2fWarning": {
-    "message": "Поради платформени ограничения устройствата FIDO U2F не могат да се използват със всички приложения на Битуорден. В такъв случай ще трябва да добавите друг доставчик на двустепенно удостоверяване, за да имате достъп до абонамента си, дори когато FIDO U2F не работи. Поддържани платформи:"
+    "message": "Поради платформени ограничения устройствата FIDO U2F не могат да се използват със всички приложения на JAM Vault. В такъв случай ще трябва да добавите друг доставчик на двустепенно удостоверяване, за да имате достъп до абонамента си, дори когато FIDO U2F не работи. Поддържани платформи:"
   },
   "twoFactorU2fSupportWeb": {
     "message": "Трезорът по уеб както и разширенията за браузърите с поддръжка на U2F (Chrome, Opera, Vivaldi и Firefox с поддръжка на FIDO U2F)."
@@ -4840,7 +4840,7 @@
     "message": "Проблем при изчитането на ключа за сигурност. Пробвайте отново."
   },
   "twoFactorRecoveryYourCode": {
-    "message": "Код за възстановяване на достъпа до Битуорден при двустепенна идентификация"
+    "message": "Код за възстановяване на достъпа до JAM Vault при двустепенна идентификация"
   },
   "twoFactorRecoveryNoCode": {
     "message": "Не сте включили никой доставчик на двустепенна идентификация. След като направите това, може да проверите тук за код за възстановяване на достъпа."
@@ -4854,7 +4854,7 @@
   },
   "reportsDesc": {
     "message": "Открийте и отстранете проблемите със защитата на профилите си като щракнете върху докладите по-долу.",
-    "description": "Vault health reports can be used to evaluate the security of your Bitwarden individual or organization vault."
+    "description": "Vault health reports can be used to evaluate the security of your JAM Vault individual or organization vault."
   },
   "reportsUpgradeTitle": {
     "message": "Откривайте и отстранявайте проблеми по сигурността чрез докладите"
@@ -4876,7 +4876,7 @@
   },
   "orgsReportsDescV2": {
     "message": "Открийте и отстранете проблемите със защитата на трезора на организацията си като щракнете върху докладите по-долу.",
-    "description": "Vault health reports can be used to evaluate the security of your Bitwarden individual or organization vault."
+    "description": "Vault health reports can be used to evaluate the security of your JAM Vault individual or organization vault."
   },
   "unsecuredWebsitesReport": {
     "message": "Доклад за сайтове без защита"
@@ -4944,7 +4944,7 @@
     "message": "и "
   },
   "passkeyLoginReportHowToUse": {
-    "message": "как да ги ползвате в Битуорден."
+    "message": "как да ги ползвате в JAM Vault."
   },
   "passkeyLoginFound": {
     "message": "Акаунти, които поддържат секретни ключове"
@@ -5017,7 +5017,7 @@
     "message": "Доклад за слаби пароли"
   },
   "weakPasswordsReportDesc": {
-    "message": "Слабите пароли лесно биват разкрити. Злоумишлени лица могат да ги отгатнат, а автоматични инструменти могат да ги налучкат. Генераторът на пароли на Битуорден може да ви помогне да създадете надеждни пароли."
+    "message": "Слабите пароли лесно биват разкрити. Злоумишлени лица могат да ги отгатнат, а автоматични инструменти могат да ги налучкат. Генераторът на пароли на JAM Vault може да ви помогне да създадете надеждни пароли."
   },
   "weakPasswordsFound": {
     "message": "Открити са слаби пароли"
@@ -5148,7 +5148,7 @@
   },
   "accountCredit": {
     "message": "Кредит по абонамента",
-    "description": "Financial term. In the case of Bitwarden, a positive balance means that you owe money, while a negative balance means that you have a credit (Bitwarden owes you money)."
+    "description": "Financial term. In the case of JAM Vault, a positive balance means that you owe money, while a negative balance means that you have a credit (JAM Vault owes you money)."
   },
   "appliedBalance": {
     "message": "Приложен баланс",
@@ -5160,7 +5160,7 @@
   },
   "accountBalance": {
     "message": "Баланс по абонамента",
-    "description": "Financial term. In the case of Bitwarden, a positive balance means that you owe money, while a negative balance means that you have a credit (Bitwarden owes you money)."
+    "description": "Financial term. In the case of JAM Vault, a positive balance means that you owe money, while a negative balance means that you have a credit (JAM Vault owes you money)."
   },
   "addCredit": {
     "message": "Добавяне на кредит",
@@ -5215,7 +5215,7 @@
     }
   },
   "bitwardenFamiliesPlan": {
-    "message": "Семейния план на Битуорден."
+    "message": "Семейния план на JAM Vault."
   },
   "addons": {
     "message": "Добавки"
@@ -5418,7 +5418,7 @@
     }
   },
   "churnOfferDiscountBody": {
-    "message": "Като благодарност за това, че сте клиент на Битуорден от много време, бихме искали да Ви предложим $DISCOUNT$ отстъпка от за следващия период от $DURATION$, при който ползвате услугата.",
+    "message": "Като благодарност за това, че сте клиент на JAM Vault от много време, бихме искали да Ви предложим $DISCOUNT$ отстъпка от за следващия период от $DURATION$, при който ползвате услугата.",
     "description": "Body copy on the churn-mitigation offer card. DISCOUNT = discount amount; DURATION = service duration (e.g. 'year' or '6 months')",
     "placeholders": {
       "discount": {
@@ -5480,7 +5480,7 @@
     }
   },
   "churnOfferDiscountBodyRecurringAmount": {
-    "message": "Като благодарност за това, че сте клиент на Битуорден от много време, бихме искали да Ви предложим $AMOUNT$ отстъпка от всеки $INTERVAL$ в продължение на $DURATION$.",
+    "message": "Като благодарност за това, че сте клиент на JAM Vault от много време, бихме искали да Ви предложим $AMOUNT$ отстъпка от всеки $INTERVAL$ в продължение на $DURATION$.",
     "description": "Body copy on the churn-mitigation offer card for a fixed-amount discount that repeats each billing period. AMOUNT = discount amount (e.g. '$15.00'); INTERVAL = billing interval unit (e.g. 'month'); DURATION = discount duration (e.g. 'year' or '6 months')",
     "placeholders": {
       "amount": {
@@ -5664,7 +5664,7 @@
     "placeholders": {
       "statement_name": {
         "content": "$1",
-        "example": "BITWARDEN"
+        "example": "JAM VAULT"
       }
     }
   },
@@ -5712,7 +5712,7 @@
     "placeholders": {
       "file_name": {
         "content": "$1",
-        "example": "bitwarden_premium_license.json"
+        "example": "jamvault_premium_license.json"
       }
     }
   },
@@ -5902,7 +5902,7 @@
     }
   },
   "trialSecretsManagerThankYou": {
-    "message": "Благодарим Ви, че се регистрирахте в Управителя на пароли на Битуорден и избрахте плана $PLAN$!",
+    "message": "Благодарим Ви, че се регистрирахте в Управителя на пароли на JAM Vault и избрахте плана $PLAN$!",
     "placeholders": {
       "plan": {
         "content": "$1",
@@ -5914,13 +5914,13 @@
     "message": "Вашият пробен период включва Разширеното управление."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "За Разширеното управление трябва де се свържете с търговския отдел на Битуорден — то не е включено в тази организация."
+    "message": "За Разширеното управление трябва де се свържете с търговския отдел на JAM IT & Design — то не е включено в тази организация."
   },
   "contactSales": {
     "message": "Връзка с търговския отдел"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "За Разширеното управление трябва де се свържете с търговския отдел на Битуорден. Свържете се с него, за да добавите това към организацията си."
+    "message": "За Разширеното управление трябва де се свържете с търговския отдел на JAM IT & Design. Свържете се с него, за да добавите това към организацията си."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "За са промените броя на местата си за Разширено управление, свържете се с търговския отдел."
@@ -6110,7 +6110,7 @@
     "message": "Външен ИД за еднократно удостоверяване"
   },
   "ssoExternalIdDesc": {
-    "message": "Външният ИД за еднократно удостоверяване е нешифрована връзка между Битуорден и настроеният доставчик на еднократно удостоверяване."
+    "message": "Външният ИД за еднократно удостоверяване е нешифрована връзка между JAM Vault и настроеният доставчик на еднократно удостоверяване."
   },
   "nestSharedFolderUnder": {
     "message": "Нова споделена папка под",
@@ -6161,7 +6161,7 @@
     "message": "Поканете нови потребители в организацията си като въведете е-пощите им по-долу."
   },
   "inviteUserDescSharedFolders": {
-    "message": "Може да поканите нов потребител в трезора на организацията като попълните адреса му за електронна поща, с който е регистриран в Битуорден, по-долу. В случай, че потребителят не е регистриран, той автоматично ще получи покана и да се регистрира.",
+    "message": "Може да поканите нов потребител в трезора на организацията като попълните адреса му за електронна поща, с който е регистриран в JAM Vault, по-долу. В случай, че потребителят не е регистриран, той автоматично ще получи покана и да се регистрира.",
     "description": "VFO1 (shared folder terminology) variant of inviteUserDesc, shown when the vfo1-foundation flag is enabled."
   },
   "inviteMultipleEmailDesc": {
@@ -6384,7 +6384,7 @@
   },
   "createdTextSendV2": {
     "message": "Създадено е текстово изпращане $SENDID$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6394,7 +6394,7 @@
   },
   "createdTextSendWithEmailVerificationV2": {
     "message": "Създадено е текстово изпращане $SENDID$ с потвърждение на е-пощата",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6404,7 +6404,7 @@
   },
   "createdTextSendWithPasswordProtectionV2": {
     "message": "Създадено е текстово изпращане $SENDID$ с парола",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6414,7 +6414,7 @@
   },
   "createdFileSendV2": {
     "message": "Създадено е файлово изпращане $SENDID$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6424,7 +6424,7 @@
   },
   "createdFileSendWithEmailVerificationV2": {
     "message": "Създадено е файлово изпращане $SENDID$ с потвърждение на е-пощата",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6434,7 +6434,7 @@
   },
   "createdFileSendWithPasswordProtectionV2": {
     "message": "Създадено е файлово изпращане $SENDID$ с парола",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6444,7 +6444,7 @@
   },
   "editedTextSendV2": {
     "message": "Редактирано е текстово изпращане $SENDID$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6454,7 +6454,7 @@
   },
   "editedFileSendV2": {
     "message": "Редактирано е файлово изпращане $SENDID$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6464,7 +6464,7 @@
   },
   "deletedTextSendV2": {
     "message": "Изтрито е текстово изпращане $SENDID$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6474,7 +6474,7 @@
   },
   "deletedFileSendV2": {
     "message": "Изтрито е файлово изпращане $SENDID$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6484,7 +6484,7 @@
   },
   "accessedTextSendV3": {
     "message": "Осъществен е достъп до текстово изпращане $SENDID$ създадено чрез $ID$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6498,7 +6498,7 @@
   },
   "accessedFileSendV3": {
     "message": "Осъществен е достъп до файлово изпращане $SENDID$ създадено чрез $ID$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6512,7 +6512,7 @@
   },
   "sendDisabledByPolicy": {
     "message": "Изпращане $SENDID$ е изключено заради политика",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6522,7 +6522,7 @@
   },
   "sendEnabledByPolicy": {
     "message": "Изпращане $SENDID$ е включено заради политика",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6532,7 +6532,7 @@
   },
   "createdItemSend": {
     "message": "Създадено е изпращане на елемент $SENDID$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6542,7 +6542,7 @@
   },
   "editedItemSend": {
     "message": "Редактирано е изпращане на елемент $SENDID$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6552,7 +6552,7 @@
   },
   "deletedItemSend": {
     "message": "Изтрито е изпращане на елемент $SENDID$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6562,7 +6562,7 @@
   },
   "accessedItemSend": {
     "message": "Осъществен е достъп до изпращане на елемент $SENDID$ създадено чрез $ID$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "sendid": {
         "content": "$1",
@@ -6588,7 +6588,7 @@
   },
   "viewSendEvents": {
     "message": "Преглед на изпращане $ID$",
-    "description": "Accessible label for a clickable Send id in the event log. 'Send' is the name of the 'Bitwarden Send' feature and should not be translated.",
+    "description": "Accessible label for a clickable Send id in the event log. 'Send' is the name of the 'JAM Vault Send' feature and should not be translated.",
     "placeholders": {
       "id": {
         "content": "$1",
@@ -7709,7 +7709,7 @@
     "message": "Натиснете тук, за да добавите средство за разплащане."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Свържете се с представителите за продажби на Битуорден, за да настроите разплащанията."
+    "message": "Свържете се с представителите за продажби на JAM IT & Design, за да настроите разплащанията."
   },
   "joinOrganization": {
     "message": "Присъединяване към организация"
@@ -7742,7 +7742,7 @@
     "message": "Обратно към регистрирането"
   },
   "joinOrganizationDesc": {
-    "message": "Поканени сте да се присъедините към посочената по-горе организация. За да приемете, ще трябва да се впишете в абонамента си към Битуорден. Ако нямате такъв, ще трябва да създадете безплатен абонамент и след това да се впишете в него."
+    "message": "Поканени сте да се присъедините към посочената по-горе организация. За да приемете, ще трябва да се впишете в абонамента си към JAM Vault. Ако нямате такъв, ще трябва да създадете безплатен абонамент и след това да се впишете в него."
   },
   "finishJoiningThisOrganizationBySettingAMasterPassword": {
     "message": "Завършете присъединяването си към тази организация като зададете главна парола."
@@ -7895,10 +7895,10 @@
     "message": "Ако има такъв абонамент, трябва да получите писмо с последващи инструкции."
   },
   "deleteRecoverConfirmDesc": {
-    "message": "Заявили сте, че искате да изтриете абонамента си към Битуорден. Натиснете бутона по-долу, за да потвърдите това решение."
+    "message": "Заявили сте, че искате да изтриете абонамента си към JAM Vault. Натиснете бутона по-долу, за да потвърдите това решение."
   },
   "deleteRecoverOrgConfirmDesc": {
-    "message": "Вие поискахте изтриване на Вашата организация в Битуорден."
+    "message": "Вие поискахте изтриване на Вашата организация в JAM Vault."
   },
   "myOrganization": {
     "message": "Моята организация"
@@ -8252,7 +8252,7 @@
     }
   },
   "updateEncryptionKeyWarning": {
-    "message": "След смяната на ключа за шифриране ще трябва да се отпишете и след това да се впишете в регистрацията си във всички приложения на Битуорден, които ползвате (като мобилното приложение и разширенията за браузъри). Ако не се отпишете и впишете повторно (за да получите достъп до новия ключ), рискувате да повредите записите си. Сега ще се пробва да бъдете отписани автоматично, това обаче може да се забави."
+    "message": "След смяната на ключа за шифриране ще трябва да се отпишете и след това да се впишете в регистрацията си във всички приложения на JAM Vault, които ползвате (като мобилното приложение и разширенията за браузъри). Ако не се отпишете и впишете повторно (за да получите достъп до новия ключ), рискувате да повредите записите си. Сега ще се пробва да бъдете отписани автоматично, това обаче може да се забави."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "Всички изнасяния ограничени от акаунта, които сте запазили, ще станат невалидни."
@@ -8288,7 +8288,7 @@
     "message": "Не сте избрали нищо."
   },
   "receiveMarketingEmails": {
-    "message": "Получавайте актуализации от Битуорден в пощата си."
+    "message": "Получавайте актуализации от JAM IT & Design в пощата си."
   },
   "subscribe": {
     "message": "Абониране"
@@ -8389,7 +8389,7 @@
     "message": "Копирайте връзката на местата, където екипът Ви ще я намери — в документът с първи стъпки, в канал в Slack за нови попълнения, документи в Notion или шаблон за е-поща."
   },
   "viewBitwardenOnboardingGuide": {
-    "message": "Преглед на ръководството за първи стъпки с Битуорден"
+    "message": "Преглед на ръководството за първи стъпки с JAM Vault"
   },
   "coachMarkStepOfTotal": {
     "message": "$CURRENT$ от $TOTAL$",
@@ -8434,7 +8434,7 @@
     "message": "Вписването не може да бъде завършено"
   },
   "ssoOrgInviteRequiredContactAdmin": {
-    "message": "Трябва да получите покана за $ORGANIZATION_NAME$, за да може да се присъедините и да виждате трезора на организацията в Битуорден. Свържете се с администратора си за помощ.",
+    "message": "Трябва да получите покана за $ORGANIZATION_NAME$, за да може да се присъедините и да виждате трезора на организацията в JAM Vault. Свържете се с администратора си за помощ.",
     "placeholders": {
       "organization_name": {
         "content": "$1",
@@ -8605,7 +8605,7 @@
     "message": "Слаба главна парола"
   },
   "weakMasterPasswordDesc": {
-    "message": "Зададената главна парола е твърде слаба. Главната парола трябва да е силна. Добре е да ползвате цяла фраза за парола, за да защитите данните в трезора на Битуорден. Уверени ли сте, че искате да ползвате слаба парола?"
+    "message": "Зададената главна парола е твърде слаба. Главната парола трябва да е силна. Добре е да ползвате цяла фраза за парола, за да защитите данните в трезора на JAM Vault. Уверени ли сте, че искате да ползвате слаба парола?"
   },
   "rotateAccountEncKey": {
     "message": "Ключът за шифриране също да се смени"
@@ -8670,7 +8670,7 @@
     "message": "Ключ за API"
   },
   "apiKeyDesc": {
-    "message": "Ключът позволява да се идентифицирате към публичното API на Битуорден."
+    "message": "Ключът позволява да се идентифицирате към публичното API на JAM Vault."
   },
   "apiKeyRotateDesc": {
     "message": "Смяната на ключа ще направи предния ключ неизползваем. Можете да смените ключа си, ако считате, че текущият не е надежден повече."
@@ -8679,7 +8679,7 @@
     "message": "Ключът за API дава пълен достъп до организацията. Трябва да го пазите в тайна."
   },
   "userApiKeyDesc": {
-    "message": "Ключът позволява да се идентифицирате към инструментите на командния ред на Битуорден."
+    "message": "Ключът позволява да се идентифицирате към инструментите на командния ред на JAM Vault."
   },
   "userApiKeyWarning": {
     "message": "Вашият API ключ е алтернативен механизъм автентикация. Той трябва да се пази в тайна."
@@ -9029,7 +9029,7 @@
     "description": "VFO1 terminology variant of 'singleOrgPolicyDescV2'"
   },
   "singleOrgBlockCreateMessage": {
-    "message": "Вашата настояща организация има политика, която не позволява да участвате в повече от една организация. Моля свържете се с администратора на организацията или се впишете с друг Bitwarden потребител."
+    "message": "Вашата настояща организация има политика, която не позволява да участвате в повече от една организация. Моля свържете се с администратора на организацията или се впишете с друг JAM Vault потребител."
   },
   "requireSso": {
     "message": "Еднократна идентификация"
@@ -9084,7 +9084,7 @@
   },
   "sendDetails": {
     "message": "Подробности за Изпращането",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendTypeTextToShare": {
     "message": "Текст за споделяне"
@@ -9097,27 +9097,27 @@
   },
   "createSend": {
     "message": "Създаване на изпращане",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Създаване на изпращане",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "editSend": {
     "message": "Редактиране на изпращане",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Създадено изпращане",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendCreatedSuccessfully": {
     "message": "Изпращането е създадено успешно!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendCreatedDescriptionV2": {
     "message": "Копирайте и споделете връзката към Изпращането. То ще бъде достъпно за всеки с връзката в рамките на следващите $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -9127,7 +9127,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "Копирайте и споделете връзката към Изпращането. То ще бъде достъпно за всеки с връзката и паролата, която зададете, в рамките на следващите $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -9137,7 +9137,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "Копирайте и споделете връзка към това Изпращане. То ще може да бъде видяно само от хората, които сте посочили, в рамките на следващите $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -9156,37 +9156,37 @@
   },
   "editedSend": {
     "message": "Редактирано изпращане",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deletedSend": {
     "message": "Изтрито изпращане",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSend": {
     "message": "Изтриване на изпращане",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "Наистина ли искате да изтриете завинаги това Изпращане?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "Наистина ли искате да изтриете това Изпращане?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "Дата на изтриване"
   },
   "deletionDateDescV2": {
     "message": "Изпращането ще бъде окончателно изтрито на тази дата.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "Срок на валидност"
   },
   "expirationDateDesc": {
     "message": "При задаване — това изпращане ще се изключи на зададената дата и време.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "maxAccessCount": {
     "message": "Максимален брой достъпвания"
@@ -9208,14 +9208,14 @@
   },
   "sendLink": {
     "message": "Изпращане на връзката",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "copyLink": {
     "message": "Копиране на връзката"
   },
   "copySendLink": {
     "message": "Копиране на връзката към изпратеното",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "removeAuth": {
     "message": "Премахване на паролата или проверката на е-пощата"
@@ -9240,11 +9240,11 @@
   },
   "removeSendPasswordConfirmation": {
     "message": "Наистина ли искате да премахнете изискването за парола от това Изпращане?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "removeSendEmailVerificationConfirmation": {
     "message": "Наистина ли искате да премахнете изискването за проверка на е-пощата от това Изпращане?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "allSends": {
     "message": "Всички изпращания"
@@ -9275,15 +9275,15 @@
   },
   "searchSends": {
     "message": "Търсене в изпратените",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendProtectedPassword": {
     "message": "Изпратеното е защитено с парола. За да продължите, въведете паролата по-долу,.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendProtectedPasswordDontKnow": {
     "message": "Ако не знаете паролата, поискайте от изпращача да ви я даде.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "downloadAttachments": {
     "message": "Сваляне на прикачените файлове"
@@ -9295,8 +9295,8 @@
     "message": "Имате проблем? Свалете и после споделете доклада от диагностиката чрез"
   },
   "bitwardenSupport": {
-    "message": "поддръжката на Битуорден",
-    "description": "Link text that follows the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "поддръжката на JAM Vault",
+    "description": "Link text that follows the troubleshooting description sentence. 'JAM Vault' should not be translated."
   },
   "download": {
     "message": "Сваляне"
@@ -9311,19 +9311,19 @@
   },
   "sendAccessUnavailable": {
     "message": "Изпращането, което се опитвате да достъпите, е изтрито или вече не е налично.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "missingSendFile": {
     "message": "Файлът за това изпращане липсва.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDownloadBlocked": {
     "message": "Този файл не може да бъде свален, тъй като връзката за сваляне не преминава някои проверки за сигурност.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. Displayed when a Send's file download url fails to use https or targets a local/private network address."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. Displayed when a Send's file download url fails to use https or targets a local/private network address."
   },
   "noSendsInList": {
     "message": "Няма изпращания за показване.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "emergencyAccess": {
     "message": "Авариен достъп"
@@ -9362,7 +9362,7 @@
     "message": "Редактиране на извънреден контакт"
   },
   "inviteEmergencyContactDesc": {
-    "message": "Може да поканите потребител да стане извънреден контакт като попълните адреса му за електронна поща, с който е регистриран в Битуорден, по-долу. В случай, че потребителят не е регистриран, той автоматично ще получи покана и да се регистрира."
+    "message": "Може да поканите потребител да стане извънреден контакт като попълните адреса му за електронна поща, с който е регистриран в JAM Vault, по-долу. В случай, че потребителят не е регистриран, той автоматично ще получи покана и да се регистрира."
   },
   "emergencyAccessRecoveryInitiated": {
     "message": "Начало на извънреден достъп"
@@ -9401,7 +9401,7 @@
     "message": "Поканен потребител."
   },
   "acceptEmergencyAccess": {
-    "message": "Поканени сте да бъдете извънреден контакт за потребителя по-горе. За да приемете, ще трябва да се впишете в абонамента си към Битуорден. Ако нямате такъв, ще трябва да създадете безплатен абонамент и след това да се впишете в него."
+    "message": "Поканени сте да бъдете извънреден контакт за потребителя по-горе. За да приемете, ще трябва да се впишете в абонамента си към JAM Vault. Ако нямате такъв, ще трябва да създадете безплатен абонамент и след това да се впишете в него."
   },
   "emergencyInviteAcceptFailed": {
     "message": "Поканата не може да бъде приета. Помолете потребителя да ви прати нова."
@@ -9571,7 +9571,7 @@
     "message": "Как се включва автоматичното потвърждаване на потребителите"
   },
   "autoConfirmExtension1": {
-    "message": "Отворете добавката на Битуорден"
+    "message": "Отворете добавката на JAM Vault"
   },
   "autoConfirmExtension2": {
     "message": "Изберете",
@@ -9582,7 +9582,7 @@
     "description": "This is a fragment of a larger sencence. The whole sentence will read: 'Select Turn on'"
   },
   "autoConfirmExtensionOpened": {
-    "message": "Добавката за браузър на Битуорден е отворена. Сега можете да включите настройката за автоматично потвърждаване на потребителите."
+    "message": "Добавката за браузър на JAM Vault е отворена. Сега можете да включите настройката за автоматично потвърждаване на потребителите."
   },
   "autoConfirmPolicyEditDescriptionVfo1": {
     "message": "Новите потребители, поканени в трезора на организацията, ще бъдат потвърждавани автоматично, когато се отключи устройство на администратор. Преди да включите тази настройка, трябва да прегледате и да се съгласите със следното: ",
@@ -9736,7 +9736,7 @@
     "message": "Членовете могат да променят тази клавишна комбинация по всяко време."
   },
   "autotypeDefaultShortcutDesc": {
-    "message": "Използвайте стандартната клавишна комбинация на Битуорден: $SHORTCUT$.",
+    "message": "Използвайте стандартната клавишна комбинация на JAM Vault: $SHORTCUT$.",
     "placeholders": {
       "shortcut": {
         "content": "$1",
@@ -9763,39 +9763,39 @@
     "message": "Без изпращане"
   },
   "disableSendPolicyDesc": {
-    "message": "Потребителите да не могат да създават ново или да изтриват съществуващо изпращане по Битуорден. Изтриването на съществуващо изпращане продължава да е възможно.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "message": "Потребителите да не могат да създават ново или да изтриват съществуващо изпращане по JAM Vault. Изтриването на съществуващо изпращане продължава да е възможно.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "disableSendExemption": {
     "message": "Потребителите в организацията, които имат права да управляват политиките ѝ, не са ограничени от тази политика."
   },
   "sendDisabled": {
     "message": "Изпращането е изключено",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "Поради политика на организация, може само да изтривате съществуващи изпращания.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "Не отговаря на политиката за Изпращания на Вашата организация",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "orgDoesNotAllowTextSends": {
     "message": "Текстовите Изпращания не са разрешени за Вашата организация",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "Файловите Изпращания не са разрешени за Вашата организация",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "Давността на това Изпращане ще изтече на зададената дата за изтриване",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "За да редактирате това Изпращане, първо му направете копие.Ако давността на това Изпращане може да изтече на зададена дата за изтриване, не са необходими допълнителни действия.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "Създаване на копие"
@@ -9805,34 +9805,34 @@
   },
   "manageSendV2": {
     "message": "Управление на Изпращанията и споделянето",
-    "description": "'Send' is the name of a Bitwarden feature (used in the plural here) and should not be translated."
+    "description": "'Send' is the name of a JAM Vault feature (used in the plural here) and should not be translated."
   },
   "sendControlsPolicyDesc": {
     "message": "Управлявайте настройките си за създаване и редактиране на Изпращания, включително и възможността да ги премахвате.",
-    "description": "'Send' is the name of a Bitwarden feature (used in the plural here) and should not be translated."
+    "description": "'Send' is the name of a JAM Vault feature (used in the plural here) and should not be translated."
   },
   "sendControlsPolicyDescV5": {
     "message": "Управляване на това как членовете използват Изпращания и как споделят данните от трезорите си. Тази политика няма да бъде прилагана към собствениците и администраторите.",
-    "description": "'Send' is the name of a Bitwarden feature (used in the plural here) and should not be translated."
+    "description": "'Send' is the name of a JAM Vault feature (used in the plural here) and should not be translated."
   },
   "sendControlsPolicyDescListVfo1": {
     "message": "Управлявайте как членовете използват Изпращанията.",
-    "description": "'Send' is the name of a Bitwarden feature and should not be translated."
+    "description": "'Send' is the name of a JAM Vault feature and should not be translated."
   },
   "sendOptions": {
     "message": "Настройки за изпращането",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendOptionsPolicyDesc": {
     "message": "Настройки за създаване и редактиране на изпращания.",
-    "description": "'Sends' is a plural noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Sends' is a plural noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendOptionsExemption": {
     "message": "Потребителите в организацията, които имат права да управляват политиките ѝ, не са ограничени от тази политика."
   },
   "disableHideEmail": {
     "message": "Потребителите да не могат да скриват адреса на е-пощата си от получателите, когато създават или редактират изпращания.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "uriMatchDetectionPolicy": {
     "message": "Стандартно засичане на съвпадения на адреси"
@@ -9842,7 +9842,7 @@
     "description": "VFO1 terminology variant of 'uriMatchDetectionPolicyDesc', shown in the policies list"
   },
   "uriMatchDetectionPolicyDescV2": {
-    "message": "Задаване на стандарт за това кои части от адреса (URI) на уеб сайт трябва да съвпадат, за да предложи Битуорден данни за автоматично попълване. Тази политика няма да бъде прилагана към собствениците и администраторите."
+    "message": "Задаване на стандарт за това кои части от адреса (URI) на уеб сайт трябва да съвпадат, за да предложи JAM Vault данни за автоматично попълване. Тази политика няма да бъде прилагана към собствениците и администраторите."
   },
   "uriMatchDetectionOptionsLabel": {
     "message": "Стандартно засичане на съвпадения на адреси"
@@ -9853,11 +9853,11 @@
   },
   "fillAssistPolicy": {
     "message": "Включване на асистираното попълване",
-    "description": "'Fill assist' is a Bitwarden feature name; do not translate."
+    "description": "'Fill assist' is a JAM Vault feature name; do not translate."
   },
   "fillAssistPolicyV2": {
     "message": "Включване на асистираното попълване",
-    "description": "'Fill assist' is a Bitwarden feature name; do not translate."
+    "description": "'Fill assist' is a JAM Vault feature name; do not translate."
   },
   "fillAssistPolicyDesc": {
     "message": "Включване на асистирането попълване за всички членове. Тази функционалност използва предварително подготвени, конкретни инструкции за определени уеб сайтове, за да подобри точността на автоматичното попълване за уеб сайтове, за които е известно, че това е по-трудно."
@@ -9869,7 +9869,7 @@
     "message": "По подразбиране"
   },
   "fillAssistRuleSourceDefaultDesc": {
-    "message": "Използване на набора правила за авт. попълване одобрен от Битоурден."
+    "message": "Използване на набора правила за авт. попълване одобрен от JAM Vault."
   },
   "fillAssistRuleSourceCustom": {
     "message": "Персонализирано"
@@ -10007,15 +10007,15 @@
   },
   "send": {
     "message": "Изпращане",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendAccessTaglineProductDesc": {
-    "message": "С изпращането през Битуорден може лесно и защитено да споделяте, включително и временно, информация с други потребители.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "message": "С изпращането през JAM Vault може лесно и защитено да споделяте, включително и временно, информация с други потребители.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendAccessTaglineLearnMore": {
     "message": "Още за",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read '**Learn more about** Bitwarden Send or sign up to try it today.'"
+    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read '**Learn more about** JAM Vault Send or sign up to try it today.'"
   },
   "sendVaultCardProductDesc": {
     "message": "Директно споделяне на текст и файлове с който и да е."
@@ -10037,7 +10037,7 @@
     "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Learn more, see how it works, **or** try it now.'"
   },
   "developmentDevOpsAndITTeamsChooseBWSecret": {
-    "message": "Екипите по разработка, софтуерни операции и инфраструктура избират Управлението на тайни на Битуорден, за да управляват и внедряват по сигурен начин своите тайни данни свързани с инфраструктурата и конкретни машини."
+    "message": "Екипите по разработка, софтуерни операции и инфраструктура избират Управлението на тайни на JAM Vault, за да управляват и внедряват по сигурен начин своите тайни данни свързани с инфраструктурата и конкретни машини."
   },
   "centralizeSecretsManagement": {
     "message": "Централизирайте управлението на тайни."
@@ -10073,10 +10073,10 @@
     "message": "Добавете бележка"
   },
   "bitwardenSecretsManager": {
-    "message": "Управление на тайни от Битуорден"
+    "message": "Управление на тайни от JAM Vault"
   },
   "moreProductsFromBitwarden": {
-    "message": "Още продукти от Битуорден"
+    "message": "Още продукти от JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Заявете достъп до Управлението на тайни"
@@ -10088,7 +10088,7 @@
     "message": "Заявката за достъп до Управлението на данни е изпратена по е-поща до администраторите."
   },
   "requestAccessSMDefaultEmailContent": {
-    "message": "Здравейте!\n\nИмам нужда от абонамент за Управлението на тайни на Битуорден за нашия екип. Подкрепата Ви ще означава много за нас!\n\nУправлението на тайни на Битуорден е решение за управлението на тайни данни с шифроване от край до край, чрез което могат да се съхраняват, споделят и внедряват данни за удостоверяване на различни машини, като ключове за ППИ, пароли за бази данни и сертификати.\n\nУправлението на тайни ще ни помогне да:\n – подобрим сигурността си;\n – уеднаквим операционните си процеси;\n – предотвратим потенциални изтичания на тайни данни.\n\nМоля, свържете се с Битуорден, за да направите заявка за безплатен пробен период.\n\nБлагодаря предварително за помощта!"
+    "message": "Здравейте!\n\nИмам нужда от абонамент за Управлението на тайни на JAM Vault за нашия екип. Подкрепата Ви ще означава много за нас!\n\nУправлението на тайни на JAM Vault е решение за управлението на тайни данни с шифроване от край до край, чрез което могат да се съхраняват, споделят и внедряват данни за удостоверяване на различни машини, като ключове за ППИ, пароли за бази данни и сертификати.\n\nУправлението на тайни ще ни помогне да:\n – подобрим сигурността си;\n – уеднаквим операционните си процеси;\n – предотвратим потенциални изтичания на тайни данни.\n\nМоля, свържете се с JAM Vault, за да направите заявка за безплатен пробен период.\n\nБлагодаря предварително за помощта!"
   },
   "giveMembersAccess": {
     "message": "Даване на достъп за членовете:"
@@ -10111,18 +10111,18 @@
   },
   "sendAccessTaglineOr": {
     "message": "или",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Learn more about Bitwarden Send **or** sign up to try it today.'"
+    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Learn more about JAM Vault Send **or** sign up to try it today.'"
   },
   "sendAccessTaglineSignUp": {
     "message": "се регистрирайте,",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Learn more about Bitwarden Send or **sign up** to try it today.'"
+    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Learn more about JAM Vault Send or **sign up** to try it today.'"
   },
   "sendAccessTaglineTryToday": {
     "message": "за да го пробвате още днес.",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Learn more about Bitwarden Send or sign up to **try it today.**'"
+    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Learn more about JAM Vault Send or sign up to **try it today.**'"
   },
   "sendAccessCreatorIdentifier": {
-    "message": "Членът на Битуорден — $USER_IDENTIFIER$, сподели следното с вас",
+    "message": "Членът на JAM Vault — $USER_IDENTIFIER$, сподели следното с вас",
     "placeholders": {
       "user_identifier": {
         "content": "$1",
@@ -10132,23 +10132,23 @@
   },
   "viewSend": {
     "message": "Преглед на изпращането",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "verifyYourEmailToViewThisSend": {
     "message": "Потвърдете е-пощата си, за да видите това Изпращане",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "didNotReceiveCodeContactSenderOr": {
     "message": "Не получихте код? Свържете се с подателя, за да потвърдите адреса на е-пощата си или ",
-    "description": "Hint text shown below the verification code input on the Send access page. Followed by a 'Resend code' link. 'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "Hint text shown below the verification code input on the Send access page. Followed by a 'Resend code' link. 'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "codeResent": {
     "message": "Повторно пращане на кода за потвърждаване",
-    "description": "Toast message shown when a user clicks the resend code link on the Send access page. 'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "Toast message shown when a user clicks the resend code link on the Send access page. 'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "viewSendHiddenEmailWarning": {
     "message": "Потребителят, който е създал това изпращане, е избрал да скрие адреса на своята е-поща. Уверете се, че източникът на тази връзка е достоверен, преди да я последвате или да свалите съдържание чрез нея.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "expirationDateIsInvalid": {
     "message": "Неправилна дата на валидност."
@@ -10516,10 +10516,10 @@
     "message": "Грешка при дешифриране"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Битуорден не може да дешифрова посочения по-долу запис от трезора. Свържете се с поддръжката на Битуорден и дайте идентификатора на записа по-долу, за да проверите дали може да бъде възстановен."
+    "message": "JAM Vault не може да дешифрова посочения по-долу запис от трезора. Свържете се с поддръжката на JAM Vault и дайте идентификатора на записа по-долу, за да проверите дали може да бъде възстановен."
   },
   "couldNotDecryptVaultItems": {
-    "message": "Битуорден не може да дешифрова посочените по-долу записи от трезора. Свържете се с поддръжката на Битуорден и дайте идентификаторите на записите по-долу, за да проверите дали могат да бъдат възстановени."
+    "message": "JAM Vault не може да дешифрова посочените по-долу записи от трезора. Свържете се с поддръжката на JAM Vault и дайте идентификаторите на записите по-долу, за да проверите дали могат да бъдат възстановени."
   },
   "itemId": {
     "message": "Идентификатор на запис",
@@ -10542,7 +10542,7 @@
     "message": "Настройка на доставчика"
   },
   "setupProviderLoginDesc": {
-    "message": "Получихте покана да настроите нов доставчик. За да продължите, трябва да се впишете или да си направите нова регистрация в Битуорден."
+    "message": "Получихте покана да настроите нов доставчик. За да продължите, трябва да се впишете или да си направите нова регистрация в JAM Vault."
   },
   "setupProviderDesc": {
     "message": "Попълнете информацията по-долу, за да завършите настройката на доставчика. Ако имате въпроси, свържете се с поддръжката."
@@ -10573,13 +10573,13 @@
     "message": "Сервизните потребители имат достъп до всички клиентски организации и могат да ги управляват."
   },
   "providerInviteUserDesc": {
-    "message": "Може да поканите потребител към доставчика си, като попълните адреса му за електронна поща, с който е регистриран в Битуорден, по-долу. В случай, че потребителят не е регистриран, той автоматично ще получи покана и да се регистрира."
+    "message": "Може да поканите потребител към доставчика си, като попълните адреса му за електронна поща, с който е регистриран в JAM Vault, по-долу. В случай, че потребителят не е регистриран, той автоматично ще получи покана и да се регистрира."
   },
   "joinProvider": {
     "message": "Присъединяване към доставчика"
   },
   "joinProviderDesc": {
-    "message": "Получихте покана да се присъедините към посочения по-горе доставчик. За да приемете, ще трябва да се впишете в абонамента си към Битуорден. Ако нямате такъв, ще трябва да създадете безплатен абонамент и след това да се впишете в него."
+    "message": "Получихте покана да се присъедините към посочения по-горе доставчик. За да приемете, ще трябва да се впишете в абонамента си към JAM Vault. Ако нямате такъв, ще трябва да създадете безплатен абонамент и след това да се впишете в него."
   },
   "providerInviteAcceptFailed": {
     "message": "Поканата не може да бъде приета. Помолете администратора на доставчика да ви прати нова."
@@ -10731,7 +10731,7 @@
     "message": "Действие при изтичане на времето за сесията"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "Управлява се от добавката за браузър на Битуорден. Отворете нея, ако искате да правите промени."
+    "message": "Управлява се от добавката за браузър на JAM Vault. Отворете нея, ако искате да правите промени."
   },
   "immediately": {
     "message": "Незабавно"
@@ -10983,7 +10983,7 @@
     "message": "Настройката на еднократната идентификация е запазена."
   },
   "sponsoredFamilies": {
-    "message": "Free Bitwarden Families"
+    "message": "Free JAM Vault Families"
   },
   "sponsoredBitwardenFamiliesV2": {
     "message": "Заявки от нечленуващи"
@@ -10995,19 +10995,19 @@
     "message": "Няма заявки от нечленуващи за спонсориран Семеен план."
   },
   "sponsorshipFreeBitwardenFamiliesV2": {
-    "message": "Вашите членове могат да се възползват от спонсориран Семеен план. Можете да спонсорирате Семеен план за служителите си, които не са членове на Вашата организация в Битуорден, но това ще изисква да има свободни места в организацията."
+    "message": "Вашите членове могат да се възползват от спонсориран Семеен план. Можете да спонсорирате Семеен план за служителите си, които не са членове на Вашата организация в JAM Vault, но това ще изисква да има свободни места в организацията."
   },
   "sponsoredFamiliesRemoveActiveSponsorship": {
     "message": "When you remove an active sponsorship, a seat within your organization will be available after the renewal date of the sponsored organization."
   },
   "sponsoredFamiliesEligibleV2": {
-    "message": "Вие и Вашето семейство може да се възползвате от спонсориран Семеен план, който няма да Ви струва нищо. Заявете този план с личната си е-поща, за да запазите данните си на сигурно място и отделно от своя служебен акаунт в Битуорден."
+    "message": "Вие и Вашето семейство може да се възползвате от спонсориран Семеен план, който няма да Ви струва нищо. Заявете този план с личната си е-поща, за да запазите данните си на сигурно място и отделно от своя служебен акаунт в JAM Vault."
   },
   "sponsoredFamiliesEligibleCard": {
-    "message": "Redeem your Free Bitwarden for Families plan today to keep your data secure even when you are not at work."
+    "message": "Redeem your Free JAM Vault for Families plan today to keep your data secure even when you are not at work."
   },
   "sponsoredFamiliesIncludeMessageV2": {
-    "message": "Семейният план на Битуорден включва"
+    "message": "Семейният план на JAM Vault включва"
   },
   "sponsoredFamiliesPremiumAccess": {
     "message": "Premium access for up to 6 users"
@@ -11025,7 +11025,7 @@
     "message": "Members who have redeemed family plans will display here"
   },
   "membersWithSponsoredFamilies": {
-    "message": "Members of your organization are eligible for Free Bitwarden Families. Here you can see members who have sponsored a Families organization."
+    "message": "Members of your organization are eligible for Free JAM Vault Families. Here you can see members who have sponsored a Families organization."
   },
   "organizationHasMemberMessage": {
     "message": "Не можете да приложите спонсориране към $EMAIL$, тъй като този потребител е член на организацията Ви.",
@@ -11052,13 +11052,13 @@
     "message": "От кое предложение за безплатен семеен план искате да се възползвате?"
   },
   "sponsoredFamiliesEmail": {
-    "message": "Enter your personal email to redeem Bitwarden Families"
+    "message": "Enter your personal email to redeem JAM Vault Families"
   },
   "sponsoredFamiliesLeaveCopy": {
     "message": "If you remove an offer or are removed from the sponsoring organization, your Families sponsorship will expire at the next renewal date."
   },
   "acceptSponsoredFamiliesPlanHelp": {
-    "message": "$ORGANIZATION$ спонсорира безплатен Семеен план за Битуорден за Вас! Може да приложите този план към вече съществуващ семеен трезор или да създадете нов.",
+    "message": "$ORGANIZATION$ спонсорира безплатен Семеен план за JAM Vault за Вас! Може да приложите този план към вече съществуващ семеен трезор или да създадете нов.",
     "description": "Sponsored Families redemption page. The single 'or' is the approved copy.",
     "placeholders": {
       "organization": {
@@ -11068,11 +11068,11 @@
     }
   },
   "acceptSponsoredFamiliesPlanHelpNoOrg": {
-    "message": "Получихте спонсориран безплатен Семеен план за Битуорден! Може да приложите този план към вече съществуващ семеен трезор или да създадете нов.",
+    "message": "Получихте спонсориран безплатен Семеен план за JAM Vault! Може да приложите този план към вече съществуващ семеен трезор или да създадете нов.",
     "description": "Fallback for the redemption page when the sponsoring organization name is unavailable. The single 'or' is the approved copy."
   },
   "setupSponsoredFamiliesLoginDesc": {
-    "message": "You've been offered a free Bitwarden Families plan organization. To continue, you need to log in to the account that received the offer."
+    "message": "You've been offered a free JAM Vault Families plan organization. To continue, you need to log in to the account that received the offer."
   },
   "sponsoredFamiliesAcceptFailed": {
     "message": "Unable to accept offer. Please resend the offer email from your Enterprise account and try again."
@@ -11093,7 +11093,7 @@
     "message": "Подробности за спонсорирания план"
   },
   "sponsoredFamiliesOfferRedeemed": {
-    "message": "Free Bitwarden Families offer successfully redeemed"
+    "message": "Free JAM Vault Families offer successfully redeemed"
   },
   "redeemed": {
     "message": "Използван"
@@ -11217,15 +11217,15 @@
   },
   "memberDecryptionKeyConnectorDescStart": {
     "message": "Свържете вписването чрез еднократно удостоверяване със своя собствен сървър за ключове за дешифриране. Така няма да има нужда членовете да използват главната си парола, за да дешифрират данните от трезора си.",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Connect login with SSO to your self-hosted decryption key server. Using this option, members won’t need to use their master passwords to decrypt vault data. The require SSO authentication and single organization policies are required to set up Key Connector decryption. Contact Bitwarden Support for set up assistance.'"
+    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Connect login with SSO to your self-hosted decryption key server. Using this option, members won’t need to use their master passwords to decrypt vault data. The require SSO authentication and single organization policies are required to set up Key Connector decryption. Contact JAM Vault Support for set up assistance.'"
   },
   "memberDecryptionKeyConnectorDescLink": {
     "message": "Политиките за еднократно удостоверяване и една организация",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Connect login with SSO to your self-hosted decryption key server. Using this option, members won’t need to use their master passwords to decrypt vault data. The require SSO authentication and single organization policies are required to set up Key Connector decryption. Contact Bitwarden Support for set up assistance.'"
+    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Connect login with SSO to your self-hosted decryption key server. Using this option, members won’t need to use their master passwords to decrypt vault data. The require SSO authentication and single organization policies are required to set up Key Connector decryption. Contact JAM Vault Support for set up assistance.'"
   },
   "memberDecryptionKeyConnectorDescEnd": {
-    "message": "са необходими, за да бъде настроено шифроването чрез конектор за ключове. Свържете се с поддръжката на Битуорден, ако имате нужда от помощ с настройката.",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Connect login with SSO to your self-hosted decryption key server. Using this option, members won’t need to use their master passwords to decrypt vault data. The require SSO authentication and single organization policies are required to set up Key Connector decryption. Contact Bitwarden Support for set up assistance.'"
+    "message": "са необходими, за да бъде настроено шифроването чрез конектор за ключове. Свържете се с поддръжката на JAM Vault, ако имате нужда от помощ с настройката.",
+    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Connect login with SSO to your self-hosted decryption key server. Using this option, members won’t need to use their master passwords to decrypt vault data. The require SSO authentication and single organization policies are required to set up Key Connector decryption. Contact JAM Vault Support for set up assistance.'"
   },
   "keyConnectorPolicyRestriction": {
     "message": "\"Login with SSO and Key Connector Decryption\" is activated. This policy will only apply to owners and admins."
@@ -11327,7 +11327,7 @@
     "message": "Специална среда"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Посочете базовия адрес на Вашата собствена инсталация на Битуорден. Пример: https://bitwarden.company.com"
+    "message": "Посочете базовия адрес на Вашата собствена инсталация на JAM Vault. Пример: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "За по-детайлна настройка, може да укажете основния адрес на всяка услуга поотделно."
@@ -11375,7 +11375,7 @@
     "message": "Идентификатор за синхронизиране на плащанията"
   },
   "automaticBillingSyncDesc": {
-    "message": "Автоматичното синхронизиране отключва спонсорирането на Семейния план и позволява да синхронизирате лиценза си без да качвате файл. След като направите промени по облачния сървър на Битуорден, изберете „Синхронизиране на лиценза“, за да приложите промените."
+    "message": "Автоматичното синхронизиране отключва спонсорирането на Семейния план и позволява да синхронизирате лиценза си без да качвате файл. След като направите промени по облачния сървър на JAM Vault, изберете „Синхронизиране на лиценза“, за да приложите промените."
   },
   "active": {
     "message": "Активно"
@@ -11741,11 +11741,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Създадено от Битуорден.",
+    "message": "Създадено от JAM Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "Уебсайт: $WEBSITE$. Създадено от Битуорден.",
+    "message": "Уебсайт: $WEBSITE$. Създадено от JAM Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -12853,7 +12853,7 @@
     "placeholders": {
       "DOMAIN": {
         "content": "$1",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
@@ -12877,7 +12877,7 @@
     "placeholders": {
       "DOMAIN": {
         "content": "$1",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
@@ -12886,7 +12886,7 @@
     "placeholders": {
       "DOMAIN": {
         "content": "$1",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
@@ -13014,7 +13014,7 @@
     "message": "Още настройки"
   },
   "moreFromBitwarden": {
-    "message": "Още от Битуорден"
+    "message": "Още от JAM IT & Design"
   },
   "switchProducts": {
     "message": "Превключване на продуктите"
@@ -13216,8 +13216,8 @@
     "description": "'Privileged Controls' is a product name and should not be translated."
   },
   "privilegedControlsPurchaseDesc": {
-    "message": "Защитете бързо и лесно привилегированите и критичните за бизнеса Ви акаунти с тази добавка за управителя на пароли Битуорден.",
-    "description": "'Bitwarden Password Manager' is a product name and should not be translated."
+    "message": "Защитете бързо и лесно привилегированите и критичните за бизнеса Ви акаунти с тази добавка за управителя на пароли JAM Vault.",
+    "description": "'JAM Vault Password Manager' is a product name and should not be translated."
   },
   "privilegedControlsFeatureCredentialLeasing": {
     "message": "Заемане на удостоверителни данни"
@@ -13988,7 +13988,7 @@
     "message": "Потребителят е задал главна парола в следствие на деактивирането на шифроването чрез доверени устройства."
   },
   "startYour7DayFreeTrialOfBitwardenFor": {
-    "message": "Започнете свой безплатен 7-дневен пробен период на Битуорден за $ORG$",
+    "message": "Започнете свой безплатен 7-дневен пробен период на JAM Vault за $ORG$",
     "placeholders": {
       "org": {
         "content": "$1",
@@ -13997,7 +13997,7 @@
     }
   },
   "startYour7DayFreeTrialOfBitwardenSecretsManagerFor": {
-    "message": "Започнете безплатен 7-дневен пробен период на Управителя на пароли на Битуорден за $ORG$",
+    "message": "Започнете безплатен 7-дневен пробен период на Управителя на пароли на JAM Vault за $ORG$",
     "placeholders": {
       "org": {
         "content": "$1",
@@ -14302,7 +14302,7 @@
     "message": "Първи стъпки с трезора"
   },
   "onboardingChecklistSubtitle": {
-    "message": "Изпълнете тези стъпки, за да защитите личните си данни и да извлечете най-голяма полза от Битуорден"
+    "message": "Изпълнете тези стъпки, за да защитите личните си данни и да извлечете най-голяма полза от JAM Vault"
   },
   "dismissThisChecklist": {
     "message": "Отхвърляне на този списък"
@@ -14381,8 +14381,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "Разпознаването на съвпадения чрез адреса е начинът, по който Битуорден определя кои елементи да предложи за автоматично попълване.",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "Разпознаването на съвпадения чрез адреса е начинът, по който JAM Vault определя кои елементи да предложи за автоматично попълване.",
+    "description": "Explains to the user that URI match detection determines how JAM Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "„Регулярен израз“ е по-сложен метод, който е и по-рисков, тъй като може да застраши сигурността на данните за вписване.",
@@ -14428,7 +14428,7 @@
     "message": "Изпратихме Ви е-писмо за потвърждение до е-пощата Ви, на адрес: "
   },
   "sorryToSeeYouGo": {
-    "message": "Съжаляваме, че ни напускате! Помогнете ни да подобрим Битуорден, като споделите с нас защо прекратявате абонамента си.",
+    "message": "Съжаляваме, че ни напускате! Помогнете ни да подобрим JAM Vault, като споделите с нас защо прекратявате абонамента си.",
     "description": "A message shown to users as part of an offboarding survey asking them to provide more information on their subscription cancelation."
   },
   "selectCancellationReason": {
@@ -14950,21 +14950,21 @@
     "message": "Интеграции"
   },
   "integrationsDesc": {
-    "message": "Автоматично синхронизиране на тайните от „Управлението на тайни“ на Битуорден към външна услуга."
+    "message": "Автоматично синхронизиране на тайните от „Управлението на тайни“ на JAM Vault към външна услуга."
   },
   "sdks": {
     "message": "Набори за разработка (SDK)"
   },
   "sdksDesc": {
-    "message": "Използвайте набора за разработка (SDK) за Управлението на тайни на Битуорден със следните програмни езици, за да създадете свои собствени приложения."
+    "message": "Използвайте набора за разработка (SDK) за Управлението на тайни на JAM Vault със следните програмни езици, за да създадете свои собствени приложения."
   },
   "ssoDescStart": {
     "message": "Настройте",
-    "description": "This represents the beginning of a sentence, broken up to include links. The full sentence will be 'Configure single sign-on for Bitwarden using the implementation guide for your Identity Provider."
+    "description": "This represents the beginning of a sentence, broken up to include links. The full sentence will be 'Configure single sign-on for JAM Vault using the implementation guide for your Identity Provider."
   },
   "ssoDescEnd": {
-    "message": "за Битуорден, използвайки ръководството за внедряване на своя доставчик на удостоверителни данни.",
-    "description": "This represents the end of a sentence, broken up to include links. The full sentence will be 'Configure single sign-on for Bitwarden using the implementation guide for your Identity Provider."
+    "message": "за JAM Vault, използвайки ръководството за внедряване на своя доставчик на удостоверителни данни.",
+    "description": "This represents the end of a sentence, broken up to include links. The full sentence will be 'Configure single sign-on for JAM Vault using the implementation guide for your Identity Provider."
   },
   "userProvisioning": {
     "message": "Удостоверяване на потребителите"
@@ -14974,29 +14974,29 @@
   },
   "scimIntegrationDescStart": {
     "message": "Настройте ",
-    "description": "This represents the beginning of a sentence, broken up to include links. The full sentence will be 'Configure SCIM (System for Cross-domain Identity Management) to automatically provision users and groups to Bitwarden using the implementation guide for your Identity Provider"
+    "description": "This represents the beginning of a sentence, broken up to include links. The full sentence will be 'Configure SCIM (System for Cross-domain Identity Management) to automatically provision users and groups to JAM Vault using the implementation guide for your Identity Provider"
   },
   "scimIntegrationDescEnd": {
-    "message": "(система за управление на идентичностите между различни домейни), за да удостоверявате автоматично потребителите и групите в Битуорден чрез ръководството за внедряване на Вашия доставчик на удостоверителни данни.",
-    "description": "This represents the end of a sentence, broken up to include links. The full sentence will be 'Configure SCIM (System for Cross-domain Identity Management) to automatically provision users and groups to Bitwarden using the implementation guide for your Identity Provider"
+    "message": "(система за управление на идентичностите между различни домейни), за да удостоверявате автоматично потребителите и групите в JAM Vault чрез ръководството за внедряване на Вашия доставчик на удостоверителни данни.",
+    "description": "This represents the end of a sentence, broken up to include links. The full sentence will be 'Configure SCIM (System for Cross-domain Identity Management) to automatically provision users and groups to JAM Vault using the implementation guide for your Identity Provider"
   },
   "bwdc": {
-    "message": "Свързване на директории в Битуорден"
+    "message": "Свързване на директории в JAM Vault"
   },
   "bwdcDesc": {
-    "message": "Настройте Свързването на директории в Битуорден, за да удостоверявате автоматично потребителите и групите в Битуорден чрез ръководството за внедряване на Вашия доставчик на удостоверителни данни."
+    "message": "Настройте Свързването на директории в JAM Vault, за да удостоверявате автоматично потребителите и групите в JAM Vault чрез ръководството за внедряване на Вашия доставчик на удостоверителни данни."
   },
   "eventManagement": {
     "message": "Управление на събития"
   },
   "eventManagementDesc": {
-    "message": "Внедрете журналите на събитията на Битуорден в своята система SIEM (за управление на системна информация и събития), като използвате ръководството за внедряване за платформата си."
+    "message": "Внедрете журналите на събитията на JAM Vault в своята система SIEM (за управление на системна информация и събития), като използвате ръководството за внедряване за платформата си."
   },
   "deviceManagement": {
     "message": "Управление на устройства"
   },
   "deviceManagementDesc": {
-    "message": "Настройте управлението на устройства в Битуорден, като използвате ръководството за внедряване за платформата си."
+    "message": "Настройте управлението на устройства в JAM Vault, като използвате ръководството за внедряване за платформата си."
   },
   "crowdstrikeEventIntegrationDesc": {
     "message": "Изпращане на данни за събитията до Вашата инстанция на Logscale"
@@ -15191,22 +15191,22 @@
     "message": "Управление на плащанията от Портала за доставчици"
   },
   "continueSettingUp": {
-    "message": "Продължете настройването на Битуорден"
+    "message": "Продължете настройването на JAM Vault"
   },
   "continueSettingUpFreeTrial": {
-    "message": "Продължете настройването на безплатния пробен период на Буторден"
+    "message": "Продължете настройването на безплатния пробен период на JAM Vault"
   },
   "continueSettingUpPasswordManager": {
-    "message": "Продължете настройването на Управителя на пароли Битуорден"
+    "message": "Продължете настройването на Управителя на пароли JAM Vault"
   },
   "continueSettingUpFreeTrialPasswordManager": {
-    "message": "Продължете настройването на безплатния пробен период на Управлението на пароли на Буторден"
+    "message": "Продължете настройването на безплатния пробен период на Управлението на пароли на JAM Vault"
   },
   "continueSettingUpSecretsManager": {
-    "message": "Продължете настройването на Управлелието на тайни в Битуорден"
+    "message": "Продължете настройването на Управлелието на тайни в JAM Vault"
   },
   "continueSettingUpFreeTrialSecretsManager": {
-    "message": "Продължете настройването на безплатния пробен период на Управлението на тайни на Буторден"
+    "message": "Продължете настройването на безплатния пробен период на Управлението на тайни на JAM Vault"
   },
   "enterTeamsOrgInfo": {
     "message": "Въведете информацията относно своята екипна организация"
@@ -15498,14 +15498,14 @@
   },
   "providerClientVaultPrivacyNotification": {
     "message": "Обявление: По-късно този месец поверителността на клиентския трезор ще бъде подобрена и членовете на доставчик вече няма да имат директен достъп до елементите в клиентския трезор. Ако имате въпроси,",
-    "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'Notice: Later this month, client vault privacy will be improved and provider members will no longer have direct access to client vault items. For questions, please contact Bitwarden support'."
+    "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'Notice: Later this month, client vault privacy will be improved and provider members will no longer have direct access to client vault items. For questions, please contact JAM Vault support'."
   },
   "contactBitwardenSupport": {
-    "message": "свържете се с поддръжката на Битуорден.",
-    "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'Notice: Later this month, client vault privacy will be improved and provider members will no longer have direct access to client vault items. For questions, please contact Bitwarden support'. 'Bitwarden' should not be translated"
+    "message": "свържете се с поддръжката на JAM Vault.",
+    "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'Notice: Later this month, client vault privacy will be improved and provider members will no longer have direct access to client vault items. For questions, please contact JAM Vault support'. 'JAM Vault' should not be translated"
   },
   "licenseAndBillingManagementDesc": {
-    "message": "След като направите промени в облачния сървър на Битуорден, качете файла с лиценза си, за да приложите последните промени."
+    "message": "След като направите промени в облачния сървър на JAM Vault, качете файла с лиценза си, за да приложите последните промени."
   },
   "addToFolder": {
     "message": "Добавяне в папка"
@@ -15611,7 +15611,7 @@
     "message": "Какво представлява номерът CVV?"
   },
   "learnMoreAboutApi": {
-    "message": "Научете повече относно ППИ на Биуорден"
+    "message": "Научете повече относно ППИ на JAM Vault"
   },
   "fileSends": {
     "message": "Файлови изпращания"
@@ -15773,7 +15773,7 @@
     "message": "Вашият абонамент за Управлението на тайни ще бъде надграден според избрания план"
   },
   "bitwardenPasswordManager": {
-    "message": "Bitwarden — управител на пароли"
+    "message": "JAM Vault — управител на пароли"
   },
   "secretsManagerComplimentaryPasswordManager": {
     "message": "Вашият безплатен едногодишен абонамент за Управлението на пароли ще бъде надграден до избрания план. Няма да бъдете таксуван(а), докато не изтече безплатния период."
@@ -15851,7 +15851,7 @@
     "description": "This represents the beginning of a sentence. The full sentence will be 'Manage subscription from the Provider Portal', but 'Provider Portal' will be a link and thus cannot be included in the translation file."
   },
   "toHostBitwardenOnYourOwnServer": {
-    "message": "За да използвате Битуорден на собствен сървър, трябва да качите своя файл с лиценз. Ако искате да поддържате безплатни Семейни планове и разширени опции за таксуване в своята организация със собствен хостинг, ще трябва да настроите автоматичното синхронизиране в организацията си."
+    "message": "За да използвате JAM Vault на собствен сървър, трябва да качите своя файл с лиценз. Ако искате да поддържате безплатни Семейни планове и разширени опции за таксуване в своята организация със собствен хостинг, ще трябва да настроите автоматичното синхронизиране в организацията си."
   },
   "selfHostingTitleProper": {
     "message": "Собствен хостинг"
@@ -15961,7 +15961,7 @@
     "message": "Успешно изтриване"
   },
   "freeFamiliesSponsorship": {
-    "message": "Премахване на безплатното спонсориране на Битуорден за семейства"
+    "message": "Премахване на безплатното спонсориране на JAM Vault за семейства"
   },
   "freeFamiliesSponsorshipPolicyTitleV2": {
     "message": "Премахване на спонсорирания Семеен план"
@@ -16039,10 +16039,10 @@
     "message": "Автоматично присвоени домейни"
   },
   "automaticDomainClaimProcess": {
-    "message": "Битуорден ще се опита да присвои домейна 3 пъти през първите 72 часа. Ако той не може да бъде присвоен, проверете записа за DNS в сървъра си и направете присвояването ръчно. Домейнът ще бъде премахнат от организацията Ви след 7 дни, ако не бъде присвоен."
+    "message": "JAM Vault ще се опита да присвои домейна 3 пъти през първите 72 часа. Ако той не може да бъде присвоен, проверете записа за DNS в сървъра си и направете присвояването ръчно. Домейнът ще бъде премахнат от организацията Ви след 7 дни, ако не бъде присвоен."
   },
   "automaticDomainClaimProcess1": {
-    "message": "Битуорден ще се опита да присвои домейна в рамките на 72 часа. Ако той не може да бъде присвоен, проверете записа си в DNS и направете присвояването ръчно. Неприсвоените домейни се премахват след 7 дни."
+    "message": "JAM Vault ще се опита да присвои домейна в рамките на 72 часа. Ако той не може да бъде присвоен, проверете записа си в DNS и направете присвояването ръчно. Неприсвоените домейни се премахват след 7 дни."
   },
   "automaticDomainClaimProcess2": {
     "message": "След присвояването, текущите членове с присвоени домейни ще получат е-писмо относно "
@@ -16058,7 +16058,7 @@
     "placeholders": {
       "DOMAIN": {
         "content": "$1",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
@@ -16079,7 +16079,7 @@
     "placeholders": {
       "DOMAIN": {
         "content": "$1",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
@@ -16088,7 +16088,7 @@
     "placeholders": {
       "DOMAIN": {
         "content": "$1",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
@@ -16210,19 +16210,19 @@
     "message": "Копиране на частния ключ"
   },
   "openingExtension": {
-    "message": "Отваряне на добавката за браузър на Битуорден"
+    "message": "Отваряне на добавката за браузър на JAM Vault"
   },
   "somethingWentWrong": {
     "message": "Нещо се обърка…"
   },
   "openingExtensionError": {
-    "message": "Добавката за браузър на Биуторден не успя да се отвори. Натиснете бутона, за да я отворите сега."
+    "message": "Добавката за браузър на JAM Vault не успя да се отвори. Натиснете бутона, за да я отворите сега."
   },
   "openExtension": {
     "message": "Отваряне на добавката"
   },
   "doNotHaveExtension": {
-    "message": "Нямате ли добавката за браузър на Битуорден?"
+    "message": "Нямате ли добавката за браузър на JAM Vault?"
   },
   "installExtension": {
     "message": "Инсталиране на добавката"
@@ -16231,7 +16231,7 @@
     "message": "Добавката за браузъра е отворена"
   },
   "openedExtensionViewAtRiskPasswords": {
-    "message": "Добавката за браузър на Биуторден се отвори. Сега може да прегледате паролите си в риск."
+    "message": "Добавката за браузър на JAM Vault се отвори. Сега може да прегледате паролите си в риск."
   },
   "resellerRenewalWarningMsg": {
     "message": "Вашият абонамент ще бъде подновен скоро. За да подсигурите, че услугата няма да има прекъсвания, свържете се с $RESELLER$ и потвърдете подновяването преди $RENEWAL_DATE$.",
@@ -16247,7 +16247,7 @@
     }
   },
   "resellerRenewalWarningMsgV2": {
-    "message": "Вашият абонамент ще бъде подновен скоро. За да подсигурите, че услугата няма да има прекъсвания, свържете се със своя доставчик за Битуорден и потвърдете подновяването преди $RENEWAL_DATE$.",
+    "message": "Вашият абонамент ще бъде подновен скоро. За да подсигурите, че услугата няма да има прекъсвания, свържете се със своя доставчик за JAM Vault и потвърдете подновяването преди $RENEWAL_DATE$.",
     "placeholders": {
       "renewal_date": {
         "content": "$1",
@@ -16286,7 +16286,7 @@
     }
   },
   "resellerPastDueWarningMsgV2": {
-    "message": "Фактурата за абонамента Ви не е била платена. За да подсигурите, че услугата няма да има прекъсвания, свържете се със своя доставчик за Битуорден преди $GRACE_PERIOD_END$.",
+    "message": "Фактурата за абонамента Ви не е била платена. За да подсигурите, че услугата няма да има прекъсвания, свържете се със своя доставчик за JAM Vault преди $GRACE_PERIOD_END$.",
     "placeholders": {
       "grace_period_end": {
         "content": "$1",
@@ -16548,15 +16548,15 @@
   },
   "sendsTitleNoItems": {
     "message": "Изпращайте чувствителна информация сигурно",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsTitleNoItemsV2": {
     "message": "Нямате никакви Изпращания",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "Споделяйте сигурно файлове и данни с всекиго, през всяка система. Информацията Ви ще бъде защитена с шифроване от край до край, а видимостта ѝ ще бъде ограничена.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsBodyNoItemsV2": {
     "message": "Споделяйте текстове или файлове сигурно с всеки. Вашата информация ще бъде шифрована от край до край."
@@ -16631,7 +16631,7 @@
     "message": "Попълвайте автоматично и сигурно паролите си с едно щракване на мишката"
   },
   "setupExtensionPageDescription": {
-    "message": "Вземете добавката за браузър на Битуорден и се възползвайте от автоматичното попълване още днес"
+    "message": "Вземете добавката за браузър на JAM Vault и се възползвайте от автоматичното попълване още днес"
   },
   "getTheExtension": {
     "message": "Вземете добавката"
@@ -16649,39 +16649,39 @@
     "message": "Пропускане и преминаване към приложението по уеб"
   },
   "bitwardenExtensionInstalled": {
-    "message": "Добавката на Битуорден е инсталирана!"
+    "message": "Добавката на JAM Vault е инсталирана!"
   },
   "bitwardenExtensionIsInstalled": {
-    "message": "Добавката на Битуорден е инсталирана!"
+    "message": "Добавката на JAM Vault е инсталирана!"
   },
   "openExtensionToAutofill": {
     "message": "Отворете добавката, за да се впишете и да можете да използвате автоматичното попълване."
   },
   "openBitwardenExtension": {
-    "message": "Отваряне на добавката на Битуорден"
+    "message": "Отваряне на добавката на JAM Vault"
   },
   "gettingStartedWithBitwardenPart1": {
-    "message": "За съвети как да се възползвате от Битуорден, посетете",
-    "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with Bitwarden visit the Learning Center and Help Center'"
+    "message": "За съвети как да се възползвате от JAM Vault, посетете",
+    "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with JAM Vault visit the Learning Center and Help Center'"
   },
   "gettingStartedWithBitwardenPart2": {
     "message": "Центъра за обучения",
-    "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with Bitwarden visit the Learning Center and Help Center'"
+    "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with JAM Vault visit the Learning Center and Help Center'"
   },
   "openExtensionFromToolbarPart1": {
-    "message": "Ако добавката на Битуорден не се е отворила, може да трябва да отворите Битуорден от иконката ",
-    "description": "This will be used as part of a larger sentence, broken up to include the Bitwarden icon. The full sentence will read 'If the extension didn't open, you may need to open Bitwarden from the icon [Bitwarden Icon] on the toolbar.'"
+    "message": "Ако добавката на JAM Vault не се е отворила, може да трябва да отворите JAM Vault от иконката ",
+    "description": "This will be used as part of a larger sentence, broken up to include the JAM Vault icon. The full sentence will read 'If the extension didn't open, you may need to open JAM Vault from the icon [JAM Vault Icon] on the toolbar.'"
   },
   "openExtensionFromToolbarPart2": {
     "message": " в лентата с инструменти.",
-    "description": "This will be used as part of a larger sentence, broken up to include the Bitwarden icon. The full sentence will read 'If the extension didn't open, you may need to open Bitwarden from the icon [Bitwarden Icon] on the toolbar.'"
+    "description": "This will be used as part of a larger sentence, broken up to include the JAM Vault icon. The full sentence will read 'If the extension didn't open, you may need to open JAM Vault from the icon [JAM Vault Icon] on the toolbar.'"
   },
   "gettingStartedWithBitwardenPart3": {
     "message": "Помощния център",
-    "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with Bitwarden visit the Learning Center and Help Center'"
+    "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with JAM Vault visit the Learning Center and Help Center'"
   },
   "setupExtensionContentAlt": {
-    "message": "С добавката за браузър на Битуорден можете лесно да създавате нови елементи за вписване, както и да имате достъп до тях направо от лентата с инструменти на браузъра си. Също така, можете да се вписвате лесно и бързо, чрез функцията за автоматично попълване."
+    "message": "С добавката за браузър на JAM Vault можете лесно да създавате нови елементи за вписване, както и да имате достъп до тях направо от лентата с инструменти на браузъра си. Също така, можете да се вписвате лесно и бързо, чрез функцията за автоматично попълване."
   },
   "restart": {
     "message": "Повторно пускане"
@@ -16713,7 +16713,7 @@
     "message": "Относно тази настройка"
   },
   "permitCipherDetailsDescription": {
-    "message": "Битуорден ще използва запазените адреси за вписване, за да определи коя иконка или адрес за смяна на паролата да се ползва, за да улесни работата Ви. Никакви данни не се събират или съхраняват, когато използвате тази услуга."
+    "message": "JAM Vault ще използва запазените адреси за вписване, за да определи коя иконка или адрес за смяна на паролата да се ползва, за да улесни работата Ви. Никакви данни не се събират или съхраняват, когато използвате тази услуга."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "Добавяне на 3 бутона за бързо копиране до елементите, с които могат да се копират потребителското име, паролата и кода за потвърждаване."
@@ -16783,7 +16783,7 @@
     }
   },
   "restoreProviderPortalAccessViaCustomerSupport": {
-    "message": "За да възстановите достъпа до портала на доставчика си, свържете се с поддръжката на Битуорден, за да подновите абонамента си.",
+    "message": "За да възстановите достъпа до портала на доставчика си, свържете се с поддръжката на JAM Vault, за да подновите абонамента си.",
     "description": "A message shown in a non-dismissible dialog to any user of a suspended providers."
   },
   "restoreProviderPortalAccessViaPaymentMethod": {
@@ -16825,7 +16825,7 @@
     "message": "Абонаментът е преустановен"
   },
   "providersubCanceledmessage": {
-    "message": "Ако искате да се абонирате отново, свържете се с поддръжката на Битуорден."
+    "message": "Ако искате да се абонирате отново, свържете се с поддръжката на JAM Vault."
   },
   "showAll": {
     "message": "Показване на всички"
@@ -16968,7 +16968,7 @@
     "message": "Персонализиран план"
   },
   "planDescCustom": {
-    "message": "Битуорден работи за компании от всякакви размери, когато става въпрос за пароли и поверителна информация. Ако сте част от голяма компания, свържете се с отдела по продажби, за да попитате за цена."
+    "message": "JAM Vault работи за компании от всякакви размери, когато става въпрос за пароли и поверителна информация. Ако сте част от голяма компания, свържете се с отдела по продажби, за да попитате за цена."
   },
   "builtInAuthenticator": {
     "message": "Вграден удостоверител"
@@ -17091,7 +17091,7 @@
     "message": "Вече ползвате Семейния абонамент!"
   },
   "individualUpgradeWelcomeMessage": {
-    "message": "Добре дошли в Битуорден"
+    "message": "Добре дошли в JAM Vault"
   },
   "individualUpgradeDescriptionMessage": {
     "message": "Отключете още функционалности свързани със сигурността, с Платения план; или започнете да споделяте данните в трезора си със Семейния план"
@@ -17115,7 +17115,7 @@
     "message": "Надграждане сега"
   },
   "getAdvancedOnlineSecurityWithBitwardenPremiumCapitalized": {
-    "message": "Възползвайте се от допълнителна сигурност в Интернет чрез платената версия на Битуорден."
+    "message": "Възползвайте се от допълнителна сигурност в Интернет чрез платената версия на JAM Vault."
   },
   "formWillCreateNewFamiliesOrgMessage": {
     "message": "Чрез попълването на този формуляр ще създадете нова Семейна организация. Можете да надградите безплатната си организация от Администраторската конзола."
@@ -17124,7 +17124,7 @@
     "message": "Възникна грешка при надграждането. Моля, опитайте отново."
   },
   "bitwardenFreeplanMessage": {
-    "message": "Имате безплатния план на Битуорден"
+    "message": "Имате безплатния план на JAM Vault"
   },
   "upgradeCompleteSecurity": {
     "message": "Надградете, за да се възползвате от пълна защита"
@@ -17142,7 +17142,7 @@
     "message": "Алгоритъм"
   },
   "encryptionKeySettingsHowShouldWeEncryptYourData": {
-    "message": "Изберете как да шифрова Битуорден данните в трезора Ви. Всички варианти са сигурни, но по-сложните методи дават по-добра защита – особено срещу атаки от вида „груба сила“. За повечето потребители, Битуорден препоръчва стандартната настройка."
+    "message": "Изберете как да шифрова JAM Vault данните в трезора Ви. Всички варианти са сигурни, но по-сложните методи дават по-добра защита – особено срещу атаки от вида „груба сила“. За повечето потребители, JAM Vault препоръчва стандартната настройка."
   },
   "encryptionKeySettingsIncreaseImproveSecurity": {
     "message": "Увеличаването на стойностите над стандартните ще подобри сигурността, но може да направи отключването на трезора по-бавно."
@@ -17173,7 +17173,7 @@
     "description": "VFO1 terminology variant of 'blockClaimedDomainAccountCreationDesc', shown in the policies list"
   },
   "blockClaimedDomainAccountCreationDescV2Vfo1": {
-    "message": "Да не се позволява на членовете да използват Вашия присвоен домейн, за да създават акаунти за Битуорден извън трезора на Вашата организация.",
+    "message": "Да не се позволява на членовете да използват Вашия присвоен домейн, за да създават акаунти за JAM Vault извън трезора на Вашата организация.",
     "description": "VFO1 terminology variant of 'blockClaimedDomainAccountCreationDescV2'"
   },
   "blockClaimedDomainAccountCreationPrerequisiteV2": {
@@ -17211,7 +17211,7 @@
     }
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "Вашата организация вече не използва главни пароли за вписване в Битуорден. За да продължите, потвърдете организацията и домейна."
+    "message": "Вашата организация вече не използва главни пароли за вписване в JAM Vault. За да продължите, потвърдете организацията и домейна."
   },
   "continueWithLogIn": {
     "message": "Продължаване с вписването"
@@ -17411,7 +17411,7 @@
     "message": "Отказване и напускане"
   },
   "youHaveBitwardenPremium": {
-    "message": "Вие имате платен абонамент за Битуорден"
+    "message": "Вие имате платен абонамент за JAM Vault"
   },
   "viewAndManagePremiumSubscription": {
     "message": "Прегледайте и управлявайте своя платен абонамент"
@@ -17442,7 +17442,7 @@
     "placeholders": {
       "file_name": {
         "content": "$1",
-        "example": "bitwarden_license.json"
+        "example": "jamvault_license.json"
       }
     }
   },
@@ -17450,10 +17450,10 @@
     "message": "Имате ли вече абонамент?"
   },
   "alreadyHaveSubscriptionSelfHostedMessageV2": {
-    "message": "Отворете страницата за абонаменти в акаунта си за Битуорден и свалете лицензния си файл. След това се върнете на този екран и го качете по-долу."
+    "message": "Отворете страницата за абонаменти в акаунта си за JAM Vault и свалете лицензния си файл. След това се върнете на този екран и го качете по-долу."
   },
   "alreadyHaveSubscriptionSelfHostedMessageV3": {
-    "message": "В своята облачна среда, се впишете в акаунта си в Битуорден, отворете страницата за абонамента и свалете файла с лиценза. След това се върнете на този екран и го качете."
+    "message": "В своята облачна среда, се впишете в акаунта си в JAM Vault, отворете страницата за абонамента и свалете файла с лиценза. След това се върнете на този екран и го качете."
   },
   "viewAllPlans": {
     "message": "Преглед на всички планове"
@@ -17539,10 +17539,10 @@
     "message": "Инсталирайте добавката за по-лесен достъп до трезора си"
   },
   "extensionPromptBody": {
-    "message": "Когато добавката е инсталирана, Битуорден ще бъде винаги лесно достъпен във всички уеб сайтове. С нея можете да попълвате паролите автоматично и да се вписвате с едно щракване на мишката."
+    "message": "Когато добавката е инсталирана, JAM Vault ще бъде винаги лесно достъпен във всички уеб сайтове. С нея можете да попълвате паролите автоматично и да се вписвате с едно щракване на мишката."
   },
   "extensionPromptImageAlt": {
-    "message": "Уеб браузър показващ добавката на Битуорден с елементи за автоматично попълване за текущата уеб страница."
+    "message": "Уеб браузър показващ добавката на JAM Vault с елементи за автоматично попълване за текущата уеб страница."
   },
   "skip": {
     "message": "Пропускане"
@@ -17563,10 +17563,10 @@
     "message": "Можете да въведете повече е-пощи, като ги разделите със запетая."
   },
   "emailPlaceholder": {
-    "message": "потребител@bitwarden.com , потребител@acme.com"
+    "message": "потребител@jamitd.co.uk , потребител@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "потребител@bitwarden.com, потребител@acme.com"
+    "message": "потребител@jamitd.co.uk, потребител@acme.com"
   },
   "whenYouRemoveStorage": {
     "message": "Когато премахнете съхранението, ще получите пропорционално задължение към акаунта си, което ще бъде включено автоматично в следващата Ви сметка."
@@ -17590,10 +17590,10 @@
     "message": "Неправилна парола за Изпращане"
   },
   "vaultWelcomeDialogTitle": {
-    "message": "Влязохте! Добре дошли в Битуорден!"
+    "message": "Влязохте! Добре дошли в JAM Vault!"
   },
   "vaultWelcomeDialogDescription": {
-    "message": "Съхранявайте всичките си пароли и лични данни в трезора си в Битуорден. Нека Ви разведем!"
+    "message": "Съхранявайте всичките си пароли и лични данни в трезора си в JAM Vault. Нека Ви разведем!"
   },
   "vaultWelcomeDialogPrimaryCta": {
     "message": "Начало на обиколката"
@@ -17603,7 +17603,7 @@
   },
   "sendPasswordHelperText": {
     "message": "Хората ще трябва да въведат паролата, за да видят това Изпращане",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "perUser": {
     "message": "per user"
@@ -17662,11 +17662,11 @@
   },
   "sendPasswordInvalidAskOwner": {
     "message": "Неправилна парола. Попитайте изпращача за паролата за достъп до това Изпращане.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresOn": {
     "message": "Това Изпращане изтича в $TIME$ на $DATE$",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -17812,7 +17812,7 @@
     "message": "Превключване между продукти"
   },
   "coachmarkSwitchProductsDescription": {
-    "message": "Щракнете, за да видите други продукти на Битуорден, до които имате достъп, или за да откриете нови продукти и планове."
+    "message": "Щракнете, за да видите други продукти на JAM Vault, до които имате достъп, или за да откриете нови продукти и планове."
   },
   "coachmarkVaultListTitle": {
     "message": "Всички Ваши трезори на едно място"
@@ -17848,7 +17848,7 @@
     "message": "Помогнете на членовете да подобрят сигурността си"
   },
   "aiCoachmarkHelpMembersDescription": {
-    "message": "След като сте избрали важните приложения, изискайте от членовете да променят паролите си в риск. Те ще получат съобщение в добавката на Битуорден."
+    "message": "След като сте избрали важните приложения, изискайте от членовете да променят паролите си в риск. Те ще получат съобщение в добавката на JAM Vault."
   },
   "aiCoachmarkRunReportTitle": {
     "message": "Бъдете в крак с новите рискове"
@@ -17964,7 +17964,7 @@
     "message": "Вписване с еднократно удостоверяване"
   },
   "onePasswordSsoSwitchToSignInPage": {
-    "message": "Превключете към страницата за еднократно удостоверяване, за да завършите внасянето в Битуорден."
+    "message": "Превключете към страницата за еднократно удостоверяване, за да завършите внасянето в JAM Vault."
   },
   "onePasswordSsoEncryptionKeyTransfer": {
     "message": "Прехвърляне на ключа за шифроване"
@@ -18258,11 +18258,11 @@
   },
   "sendControlsEnableDescription": {
     "message": "Управлявайте дали членовете могат да използват Изпращания",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendTypes": {
     "message": "Видове Изпращания",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "any": {
     "message": "Всеки"
@@ -18352,11 +18352,11 @@
   },
   "sendHasUnsavedEdits": {
     "message": "Изпращането има незапазени промени. Наистина ли искате да напуснете?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendControlsPolicySwitchLabelV2": {
     "message": "Включване на Изпращането",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "allow": {
     "message": "Разрешаване"
@@ -18393,7 +18393,7 @@
   },
   "sendCreated": {
     "message": "Изпращането е създадено",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "Въведеното трябва да е число"
@@ -19780,7 +19780,7 @@
     "message": "Нещо се обърка. Правилото не беше запазено, но информацията Ви все още е тук."
   },
   "pamAccessRuleUnsupportedConditions": {
-    "message": "Това правило има условие, което тази версия на Битуорден не може да редактира, така че не може да бъде запазено тук."
+    "message": "Това правило има условие, което тази версия на JAM Vault не може да редактира, така че не може да бъде запазено тук."
   },
   "pamAccessRuleNameRequired": {
     "message": "Въведете име."
@@ -19963,7 +19963,7 @@
     "message": "Плащането е успешно"
   },
   "paymentSuccessfulProcessingMessage": {
-    "message": "Надграждането се обработва. Може да отнеме няколко минути, преди да почнете да виждате платените функционалности в Битуорден."
+    "message": "Надграждането се обработва. Може да отнеме няколко минути, преди да почнете да виждате платените функционалности в JAM Vault."
   },
   "planPurchased": {
     "message": "Планът е закупен"
@@ -20181,15 +20181,15 @@
     "message": "Идентификаторът на елемента не може да бъде определен"
   },
   "newExperienceDialogTitle": {
-    "message": "Биуорден има нов облик",
+    "message": "JAM Vault има нов облик",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Повече удобство със същата защита, на която можете да разчитате. Трезорът на Битуорден е с нов дизайн отразяващ Вашите коментари, така че нещата са по-лесни за намиране и работят така, както очаквате.",
+    "message": "Повече удобство със същата защита, на която можете да разчитате. Трезорът на JAM Vault е с нов дизайн отразяващ Вашите коментари, така че нещата са по-лесни за намиране и работят така, както очаквате.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "Преглед на новия облик на трезора в Битуорден.",
+    "message": "Преглед на новия облик на трезора в JAM Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {
@@ -20438,7 +20438,7 @@
     "message": "Все още няма целеви системи"
   },
   "pamNoTargetSystemsYetDescription": {
-    "message": "Добавете системата, чиито удостоверителни данни Битуорден трябва да подновява."
+    "message": "Добавете системата, чиито удостоверителни данни JAM Vault трябва да подновява."
   },
   "pamTargetSystemsStartFromTemplate": {
     "message": "Започнете от шаблон"
@@ -20447,16 +20447,16 @@
     "message": "Използване на шаблон"
   },
   "pamTargetSystemTemplateManualSummary": {
-    "message": "Вие подновявате удостоверителните данни ръчно. Битуорден следи графика и записва всяко подновяване в журнала."
+    "message": "Вие подновявате удостоверителните данни ръчно. JAM Vault следи графика и записва всяко подновяване в журнала."
   },
   "pamTargetSystemTemplateEntraSummary": {
-    "message": "Битоурден автоматично подновява тайни на приложения с Microsoft Entra ID."
+    "message": "JAM Vault автоматично подновява тайни на приложения с Microsoft Entra ID."
   },
   "pamTargetSystemTemplateActiveDirectorySummary": {
-    "message": "Битуорден автоматично подновява паролата за акаунт към домейн за сървъра на Активна директория, с който работите."
+    "message": "JAM Vault автоматично подновява паролата за акаунт към домейн за сървъра на Активна директория, с който работите."
   },
   "pamTargetSystemTemplateCustomScriptSummaryConnector": {
-    "message": "Битоурден автоматично подновява удостоверителните данни като изпълнява Вашия скрипт в регистриран конектор за достъп."
+    "message": "JAM Vault автоматично подновява удостоверителните данни като изпълнява Вашия скрипт в регистриран конектор за достъп."
   },
   "pamTargetSystemEditTarget": {
     "message": "Редактиране на целевата система"
@@ -20832,7 +20832,7 @@
     "message": "Изберете на целеви системи"
   },
   "pamAccessConnectorDisconnectedCallout": {
-    "message": "Този конектор за достъп не е свързан, така че не може да подновява пароли. Проверете дали работи на машината си и дали може да осъществи връзка с Битуорден."
+    "message": "Този конектор за достъп не е свързан, така че не може да подновява пароли. Проверете дали работи на машината си и дали може да осъществи връзка с JAM Vault."
   },
   "pamAccessConnectorNeverConnectedCallout": {
     "message": "Завършете настройката. Добавете идентификатора и всички подробности за връзките на целевите системи към конфигурацията на този конектор за достъп, след което го стартирайте."
@@ -21024,7 +21024,7 @@
     "message": "Подновяването е временно преустановено, така че тези удостоверителни данни няма да се подновя според графика, нито когато нечий достъп приключи."
   },
   "pamRotationDetailCalloutRetrying": {
-    "message": "Първият опит беше неуспешен, така че Битуорден опитва отново. Няма нужда да предприемате действия, освен ако всички опити не се провалят."
+    "message": "Първият опит беше неуспешен, така че JAM Vault опитва отново. Няма нужда да предприемате действия, освен ако всички опити не се провалят."
   },
   "pamRotationDetailCalloutNoConnector": {
     "message": "Тази целева система няма активен конектор за достъп, така че тези удостоверителни данни не могат да бъдат подновени."
@@ -21066,7 +21066,7 @@
     "message": "Стойността, която скриптът Ви ползва за определяне на акаунта — например потребителското му име."
   },
   "pamRotationDetailUsernameHintManual": {
-    "message": "Потребителското име на акаунта за целевата система, за записките. Битуорден не го използва за подновяване."
+    "message": "Потребителското име на акаунта за целевата система, за записките. JAM Vault не го използва за подновяване."
   },
   "pamRotationDetailUsernameHintDefault": {
     "message": "Потребителското име на акаунта за целевата система, въведено точно както тази система го очаква."
@@ -21932,7 +21932,7 @@
   },
   "itemSendDeletedItemCalloutBody": {
     "message": "Елементът в това Изпращане е бил изтрит, така че връзката за споделяне вече не работи. Това Изпращане ще бъде премахнато автоматично след няколко минути.",
-    "description": "The body of the callout shown when an item-type Send's item has been deleted. 'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "The body of the callout shown when an item-type Send's item has been deleted. 'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "cancelAnytime": {
     "message": "Можете да се откажете по всяко време",
@@ -22128,10 +22128,10 @@
     }
   },
   "deleteMemberAccountConfirmBody": {
-    "message": "Изтривате акаунта в Битуорден на този член, включително всичките му данни в личния му трезор. Това е необратимо."
+    "message": "Изтривате акаунта в JAM Vault на този член, включително всичките му данни в личния му трезор. Това е необратимо."
   },
   "deleteMemberAccountsConfirmBody": {
-    "message": "Изтривате акаунтите в Битуорден на тези $COUNT$ членове, включително всичките им данни в личните им трезори. Това е необратимо.",
+    "message": "Изтривате акаунтите в JAM Vault на тези $COUNT$ членове, включително всичките им данни в личните им трезори. Това е необратимо.",
     "placeholders": {
       "count": {
         "content": "$1",
@@ -22140,10 +22140,10 @@
     }
   },
   "revokeMemberNoMasterPasswordWarning": {
-    "message": "1 член няма главна парола. След като достъпът му бъде отнет, той няма да може да влиза в акаунта си в Битуорден освен ако не е задал главна парола предварително."
+    "message": "1 член няма главна парола. След като достъпът му бъде отнет, той няма да може да влиза в акаунта си в JAM Vault освен ако не е задал главна парола предварително."
   },
   "revokeMembersNoMasterPasswordWarning": {
-    "message": "$COUNT$ членове нямат главни пароли. След като достъпът им бъде отнет, те няма да могат да влизат в акаунтате си в Битуорден освен ако не са задали главна парола предварително.",
+    "message": "$COUNT$ членове нямат главни пароли. След като достъпът им бъде отнет, те няма да могат да влизат в акаунтате си в JAM Vault освен ако не са задали главна парола предварително.",
     "placeholders": {
       "count": {
         "content": "$1",
@@ -22152,10 +22152,10 @@
     }
   },
   "removeMemberNoMasterPasswordWarning": {
-    "message": "1 член няма главна парола. След като бъде премахнат, той няма да може да влиза в акаунта си в Битуорден освен ако не е задал главна парола предварително."
+    "message": "1 член няма главна парола. След като бъде премахнат, той няма да може да влиза в акаунта си в JAM Vault освен ако не е задал главна парола предварително."
   },
   "removeMembersNoMasterPasswordWarning": {
-    "message": "$COUNT$ членове нямат главни пароли. След като бъдат премахнати, те няма да могат да влизат в акаунтате си в Битуорден освен ако не са задали главна парола предварително.",
+    "message": "$COUNT$ членове нямат главни пароли. След като бъдат премахнати, те няма да могат да влизат в акаунтате си в JAM Vault освен ако не са задали главна парола предварително.",
     "placeholders": {
       "count": {
         "content": "$1",
@@ -22167,10 +22167,10 @@
     "message": "Отнемане на достъп на този член"
   },
   "revokeThisMemberNoMasterPasswordWarning": {
-    "message": "Този член няма главна парола. След като достъпът му бъде отнет, той няма да може да влиза в акаунта си в Битуорден освен ако не е задал главна парола предварително."
+    "message": "Този член няма главна парола. След като достъпът му бъде отнет, той няма да може да влиза в акаунта си в JAM Vault освен ако не е задал главна парола предварително."
   },
   "removeThisMemberNoMasterPasswordWarning": {
-    "message": "Този член няма главна парола. След като бъде премахнат, той няма да може да влиза в акаунта си в Битуорден освен ако не е задал главна парола предварително."
+    "message": "Този член няма главна парола. След като бъде премахнат, той няма да може да влиза в акаунта си в JAM Vault освен ако не е задал главна парола предварително."
   },
   "deleteMemberAccountTitle": {
     "message": "Изтриване на членския акаунт"

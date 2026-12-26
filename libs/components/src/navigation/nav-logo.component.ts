@@ -29,7 +29,7 @@ export class NavLogoComponent {
   readonly closedIcon = input(BitwardenShield);
 
   /**
-   * @deprecated No longer rendered — the open side nav always shows the Bitwarden logo. Kept until
+   * @deprecated No longer rendered — the open side nav always shows the JAM logo. Kept until
    * consumers stop binding it.
    */
   readonly openIcon = input.required<BitSvg>();

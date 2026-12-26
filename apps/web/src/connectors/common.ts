@@ -1,15 +1,10 @@
 /**
- * Returns true when the connector page is served from a Bitwarden-managed domain.
+ * Returns true when the connector page is served from a JAM Vault-managed domain.
  * Determined by window.location.hostname, which reflects the actual serving domain.
  */
 export function isKnownCloudOrigin(): boolean {
   // https://bitwarden.atlassian.net/browse/PM-32091
-  const managedSuffixes = [
-    ".bitwarden.com",
-    ".bitwarden.eu",
-    ".bitwarden.pw",
-    ".bitwarden-gov.com",
-  ];
+  const managedSuffixes = [".jamitd.co.uk"];
   const hostname = window.location.hostname || "";
   return managedSuffixes.some((suffix) => hostname.endsWith(suffix));
 }
@@ -72,25 +67,11 @@ export function navigateToUrl(uri: string) {
   document.location.replace(uri);
 }
 
-function appLinkHost(): string {
-  const hostName = window.location.hostname || "";
-  if (hostName.endsWith("bitwarden.eu")) {
-    return "bitwarden.eu";
-  }
-  if (hostName.endsWith("bitwarden-gov.com")) {
-    return "bitwarden-gov.com";
-  }
-  if (hostName.endsWith("bitwarden.pw")) {
-    return "bitwarden.pw";
-  }
-  return "bitwarden.com";
-}
-
 export function buildMobileDeeplinkUriFromParam(kind: "duo" | "webauthn"): string {
   const scheme = (getQsParam("deeplinkScheme") || "").toLowerCase();
   const path = `${kind}-callback`;
   if (scheme === "https") {
-    return `https://${appLinkHost()}/${path}`;
+    return `https://jamitd.co.uk/${path}`;
   }
-  return `bitwarden://${path}`;
+  return `jamvault://${path}`;
 }

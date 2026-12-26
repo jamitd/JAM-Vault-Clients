@@ -3,7 +3,7 @@ import { firstValueFrom } from "rxjs";
 import { FakeStateProvider, awaitAsync, mockAccountInfoWith } from "../../../spec";
 import { FakeAccountService } from "../../../spec/fake-account-service";
 import { UserId } from "../../types/guid";
-import { CloudRegion, Region } from "../abstractions/environment.service";
+import { CloudRegion, Region, RegionConfig } from "../abstractions/environment.service";
 
 import {
   GLOBAL_ENVIRONMENT_KEY,
@@ -11,6 +11,23 @@ import {
   EnvironmentUrls,
   USER_ENVIRONMENT_KEY,
 } from "./default-environment.service";
+
+// JAM Vault ships one region. A second one keeps the region switching covered.
+const OTHER_REGION: RegionConfig = {
+  key: Region.EU,
+  domain: "example.org",
+  urls: {
+    base: null,
+    api: "https://api.example.org",
+    identity: "https://identity.example.org",
+    icons: "https://icons.example.org",
+    webVault: "https://vault.example.org",
+    notifications: "https://notifications.example.org",
+    events: "https://events.example.org",
+    scim: "https://scim.example.org",
+    send: "https://vault.example.org",
+  },
+};
 
 // There are a few main states EnvironmentService could be in when first used
 // 1. Not initialized, no active user. Hopefully not to likely but possible
@@ -39,7 +56,7 @@ describe("EnvironmentService", () => {
     });
     stateProvider = new FakeStateProvider(accountService);
 
-    sut = new DefaultEnvironmentService(stateProvider, accountService);
+    sut = new DefaultEnvironmentService(stateProvider, accountService, [OTHER_REGION]);
   });
 
   const switchUser = async (userId: UserId) => {
@@ -75,40 +92,27 @@ describe("EnvironmentService", () => {
     {
       region: Region.US,
       expectedUrls: {
-        webVault: "https://vault.bitwarden.com",
-        identity: "https://identity.bitwarden.com",
-        api: "https://api.bitwarden.com",
-        icons: "https://icons.bitwarden.net",
-        notifications: "https://notifications.bitwarden.com",
-        events: "https://events.bitwarden.com",
-        scim: "https://scim.bitwarden.com/v2",
-        send: "https://send.bitwarden.com",
+        webVault: "https://vault.jamitd.co.uk",
+        identity: "https://vault.jamitd.co.uk/identity",
+        api: "https://vault.jamitd.co.uk/api",
+        icons: "https://vault.jamitd.co.uk/icons",
+        notifications: "https://vault.jamitd.co.uk/notifications",
+        events: "https://vault.jamitd.co.uk/events",
+        scim: "https://vault.jamitd.co.uk/scim/v2",
+        send: "https://vault.jamitd.co.uk",
       },
     },
     {
       region: Region.EU,
       expectedUrls: {
-        webVault: "https://vault.bitwarden.eu",
-        identity: "https://identity.bitwarden.eu",
-        api: "https://api.bitwarden.eu",
-        icons: "https://icons.bitwarden.eu",
-        notifications: "https://notifications.bitwarden.eu",
-        events: "https://events.bitwarden.eu",
-        scim: "https://scim.bitwarden.eu/v2",
-        send: "https://vault.bitwarden.eu",
-      },
-    },
-    {
-      region: Region.Gov,
-      expectedUrls: {
-        webVault: "https://vault.bitwarden-gov.com",
-        identity: "https://identity.bitwarden-gov.com",
-        api: "https://api.bitwarden-gov.com",
-        icons: "https://icons.bitwarden-gov.com",
-        notifications: "https://notifications.bitwarden-gov.com",
-        events: "https://events.bitwarden-gov.com",
-        scim: "https://scim.bitwarden-gov.com/v2",
-        send: "https://vault.bitwarden-gov.com",
+        webVault: "https://vault.example.org",
+        identity: "https://identity.example.org",
+        api: "https://api.example.org",
+        icons: "https://icons.example.org",
+        notifications: "https://notifications.example.org",
+        events: "https://events.example.org",
+        scim: "https://scim.example.org/v2",
+        send: "https://vault.example.org",
       },
     },
   ];
@@ -130,11 +134,7 @@ describe("EnvironmentService", () => {
         expect(env.getNotificationsUrl()).toBe(expectedUrls.notifications);
         expect(env.getEventsUrl()).toBe(expectedUrls.events);
         expect(env.getScimUrl()).toBe(expectedUrls.scim);
-        if (region === "US") {
-          expect(env.getSendUrl()).toBe(expectedUrls.send + "/#");
-        } else {
-          expect(env.getSendUrl()).toBe(expectedUrls.send + "/#/send/");
-        }
+        expect(env.getSendUrl()).toBe(expectedUrls.send + "/#/send/");
         expect(env.getKeyConnectorUrl()).toBe(undefined);
         expect(env.isCloud()).toBe(true);
         expect(env.getUrls()).toEqual({
@@ -246,20 +246,20 @@ describe("EnvironmentService", () => {
       const env = await firstValueFrom(sut.environment$);
 
       expect(env.getWebVaultUrl()).toBe("https://vault.myserver.com");
-      // Must NOT return "https://send.bitwarden.com/#/" (cloud fallback)
+      // Must NOT return "https://vault.jamitd.co.uk/#/" (cloud fallback)
       expect(env.getSendUrl()).toBe("https://vault.myserver.com/#/send/");
     });
 
     it("getScimUrl falls back to webVault when only webVault is configured (regression)", async () => {
       // Regression: self-hosted user sets only webVault (no base, no scim).
-      // getScimUrl() must use the self-hosted webVault, not the Bitwarden cloud scim URL.
+      // getScimUrl() must use the self-hosted webVault, not the JAM Vault cloud scim URL.
       const userEnvironmentUrls = new EnvironmentUrls();
       userEnvironmentUrls.webVault = "https://vault.myserver.com";
       setUserData(Region.SelfHosted, userEnvironmentUrls);
       await switchUser(testUser);
       const env = await firstValueFrom(sut.environment$);
       expect(env.getWebVaultUrl()).toBe("https://vault.myserver.com");
-      // Must NOT return "https://scim.bitwarden.com/v2" (cloud fallback)
+      // Must NOT return "https://vault.jamitd.co.uk/scim/v2" (cloud fallback)
       expect(env.getScimUrl()).toBe("https://vault.myserver.com/scim/v2");
     });
 
@@ -297,11 +297,7 @@ describe("EnvironmentService", () => {
       expect(env.getNotificationsUrl()).toBe(expectedUrls.notifications);
       expect(env.getEventsUrl()).toBe(expectedUrls.events);
       expect(env.getScimUrl()).toBe(expectedUrls.scim);
-      if (region === "US") {
-        expect(env.getSendUrl()).toBe(expectedUrls.send + "/#");
-      } else {
-        expect(env.getSendUrl()).toBe(expectedUrls.send + "/#/send/");
-      }
+      expect(env.getSendUrl()).toBe(expectedUrls.send + "/#/send/");
       expect(env.getKeyConnectorUrl()).toBe(undefined);
       expect(env.isCloud()).toBe(true);
       expect(env.getUrls()).toEqual({
@@ -384,7 +380,7 @@ describe("EnvironmentService", () => {
 
     it("self-hosted and sets all urls", async () => {
       let env = await firstValueFrom(sut.environment$);
-      expect(env.getScimUrl()).toBe("https://scim.bitwarden.com/v2");
+      expect(env.getScimUrl()).toBe("https://vault.jamitd.co.uk/scim/v2");
 
       await sut.setEnvironment(Region.SelfHosted, {
         base: "base.example.com",
@@ -438,8 +434,8 @@ describe("EnvironmentService", () => {
 
   describe("getEnvironment$", () => {
     it.each([
-      { region: Region.US, expectedHost: "bitwarden.com" },
-      { region: Region.EU, expectedHost: "bitwarden.eu" },
+      { region: Region.US, expectedHost: "vault.jamitd.co.uk" },
+      { region: Region.EU, expectedHost: "example.org" },
     ])("gets it from the passed in userId: %s", async ({ region, expectedHost }) => {
       setUserData(Region.US, new EnvironmentUrls());
       setUserData(region, new EnvironmentUrls(), alternateTestUser);
@@ -490,13 +486,13 @@ describe("EnvironmentService", () => {
 
   describe("cloudWebVaultUrl$", () => {
     it("no extra initialization, returns US vault", async () => {
-      expect(await firstValueFrom(sut.cloudWebVaultUrl$)).toBe("https://vault.bitwarden.com");
+      expect(await firstValueFrom(sut.cloudWebVaultUrl$)).toBe("https://vault.jamitd.co.uk");
     });
 
     it.each([
-      { region: Region.US, expectedVault: "https://vault.bitwarden.com" },
-      { region: Region.EU, expectedVault: "https://vault.bitwarden.eu" },
-      { region: Region.SelfHosted, expectedVault: "https://vault.bitwarden.com" },
+      { region: Region.US, expectedVault: "https://vault.jamitd.co.uk" },
+      { region: Region.EU, expectedVault: "https://vault.example.org" },
+      { region: Region.SelfHosted, expectedVault: "https://vault.jamitd.co.uk" },
     ])(
       "no extra initialization, returns expected host for each region %s",
       async ({ region, expectedVault }) => {

@@ -24,7 +24,7 @@ const mockBillingAccountProfileStateService = {
 };
 
 const mockEnvironmentService = {
-  cloudWebVaultUrl$: of("https://vault.bitwarden.com"),
+  cloudWebVaultUrl$: of("https://vault.jamitd.co.uk"),
 };
 
 const mockDialogService: Partial<DialogService> = {};

@@ -14,8 +14,8 @@ const IS_GITHUB_ACTIONS = process.env.GITHUB_ACTIONS == "true";
 /// than the app, so it inherits nothing and has to name the App Group itself -- and the group is
 /// named after the app, so each channel needs its own.
 const PROXY_ENTITLEMENTS = {
-  "com.bitwarden.desktop": "entitlements.desktop_proxy.plist",
-  "com.bitwarden.beta.desktop": "entitlements.desktop_proxy.beta.plist",
+  "uk.co.jamitd.jamvault.desktop": "entitlements.desktop_proxy.plist",
+  "uk.co.jamitd.jamvault.beta.desktop": "entitlements.desktop_proxy.beta.plist",
 };
 
 /**
@@ -67,9 +67,9 @@ async function doBuild(context) {
     console.log("Creating memory-protection wrapper script");
     const appOutDir = context.appOutDir;
     const oldBin = path.join(appOutDir, context.packager.executableName);
-    const newBin = path.join(appOutDir, "bitwarden-app");
+    const newBin = path.join(appOutDir, "jamvault-app");
     fse.moveSync(oldBin, newBin);
-    console.log("Moved binary to bitwarden-app");
+    console.log("Moved binary to jamvault-app");
 
     const wrapperScript = path.join(__dirname, "../resources/linux-wrapper.sh");
     const wrapperBin = path.join(appOutDir, context.packager.executableName);
@@ -79,7 +79,7 @@ async function doBuild(context) {
 
     // The deb, rpm and tar.gz targets keep file modes from appOutDir as-is, so a group- or
     // world-writable file in the upstream Electron archive would end up writable under
-    // /opt/Bitwarden after install. Normalize the modes before packaging.
+    // /opt/JAM Vault after install. Normalize the modes before packaging.
     const fixedCount = stripGroupAndWorldWrite(appOutDir);
     console.log(`Removed group/world write permission from ${fixedCount} packaged paths`);
   }
@@ -97,9 +97,9 @@ async function doBuild(context) {
     // Only use the Bitwarden Identities on CI
     if (process.env.GITHUB_ACTIONS === "true") {
       if (is_mas) {
-        id = "3rd Party Mac Developer Application: Bitwarden Inc";
+        id = "3rd Party Mac Developer Application: JAM IT & Design";
       } else {
-        id = "Developer ID Application: Bitwarden Inc";
+        id = "Developer ID Application: JAM IT & Design";
       }
       // Locally, use the first valid code signing identity, unless CSC_NAME is set
     } else if (process.env.CSC_NAME) {

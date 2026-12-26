@@ -6,18 +6,17 @@ import "../libs/storybook/src/addons/feature-flags/panel";
 const lightTheme = create({
   base: "light",
   //logo and Title
-  brandTitle: "Bitwarden Component Library",
+  brandTitle: "JAM Vault Component Library",
   brandUrl: "/",
-  brandImage:
-    "https://github.com/bitwarden/brand/blob/51942f8d6e55e96a078a524e0f739efbf1997bcf/logos/logo-horizontal-blue.png?raw=true",
+  brandImage: "images/logo.svg",
   brandTarget: "_self",
 
   //Colors
-  colorPrimary: "#6D757E",
-  colorSecondary: "#175DDC",
+  colorPrimary: "#686868",
+  colorSecondary: "#57194B",
 
   // UI
-  appBg: "#f9fBff",
+  appBg: "#F9F8F9",
   appContentBg: "#ffffff",
   appBorderColor: "#CED4DC",
 
@@ -26,24 +25,23 @@ const lightTheme = create({
   textInverseColor: "#ffffff",
 
   // Toolbar default and active colors
-  barTextColor: "#6D757E",
-  barSelectedColor: "#175DDC",
+  barTextColor: "#686868",
+  barSelectedColor: "#57194B",
   barBg: "#ffffff",
 
   // Form colors
   inputBg: "#ffffff",
-  inputBorder: "#6D757E",
-  inputTextColor: "#6D757E",
+  inputBorder: "#686868",
+  inputTextColor: "#686868",
 });
 
 const darkTheme = create({
   base: "dark",
 
   //logo and Title
-  brandTitle: "Bitwarden Component Library",
+  brandTitle: "JAM Vault Component Library",
   brandUrl: "/",
-  brandImage:
-    "https://github.com/bitwarden/brand/blob/51942f8d6e55e96a078a524e0f739efbf1997bcf/logos/logo-horizontal-white.png?raw=true",
+  brandImage: "images/logo.svg",
   brandTarget: "_self",
 
   //Colors

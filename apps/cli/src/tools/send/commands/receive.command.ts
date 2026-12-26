@@ -627,7 +627,7 @@ export class SendReceiveCommand extends DownloadCommand {
 
           return await this.saveAttachmentToFile(
             downloadUrl,
-            path.basename(decryptedView?.file?.fileName ?? `BitwardenSendFile-${Date.now()}`),
+            path.basename(decryptedView?.file?.fileName ?? `JAMVaultSendFile-${Date.now()}`),
             (resp) => receiver.decryptFile(resp),
             options.output,
           );

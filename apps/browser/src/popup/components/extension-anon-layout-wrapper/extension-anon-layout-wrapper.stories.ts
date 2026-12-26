@@ -116,7 +116,7 @@ const decorators = (options: {
           provide: EnvironmentService,
           useValue: {
             environment$: of({
-              getHostname: () => options.hostName || "storybook.bitwarden.com",
+              getHostname: () => options.hostName || "storybook.jamitd.co.uk",
             } as Partial<Environment>),
           } as Partial<EnvironmentService>,
         },
@@ -143,7 +143,7 @@ const decorators = (options: {
               back: "Back",
               activeAccount: "Active account",
               appLogoLabel: "app logo label",
-              bitwardenAccount: "Bitwarden Account",
+              bitwardenAccount: "JAM Vault Account",
             });
           },
         },
@@ -377,9 +377,9 @@ export const HasLoggedInAccountExample: Story = {
     accounts: [
       {
         name: "Test User",
-        email: "testuser@bitwarden.com",
+        email: "testuser@jamitd.co.uk",
         id: "123e4567-e89b-12d3-a456-426614174000",
-        server: "bitwarden.com",
+        server: "jamitd.co.uk",
         status: 2,
         isActive: false,
       },

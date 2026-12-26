@@ -33,7 +33,7 @@ export default {
           provide: EnvironmentService,
           useValue: {
             environment$: of({
-              getWebVaultUrl: () => "https://vault.bitwarden.com",
+              getWebVaultUrl: () => "https://vault.jamitd.co.uk",
             } as Partial<Environment>),
           },
         },

@@ -11,7 +11,7 @@ import {
   LinkComponent,
 } from "@bitwarden/components";
 
-const HTTP_AUTHENTICATION_HELP_ARTICLE_URL = "https://bitwarden.com/help/basic-auth-autofill/";
+const HTTP_AUTHENTICATION_HELP_ARTICLE_URL = "https://jamitd.co.uk/help/basic-auth-autofill/";
 
 /**
  * Warns about malicious sites before the browser login pop-up prompt setting is turned on.

@@ -116,7 +116,7 @@ export class DesktopIpcTransport {
 
     let activePort: NativePort | undefined;
     try {
-      const port = BrowserApi.connectNative("com.8bit.bitwarden");
+      const port = BrowserApi.connectNative("uk.co.jamitd.jamvault");
       activePort = port;
 
       let settle!: () => void;
@@ -128,7 +128,7 @@ export class DesktopIpcTransport {
       port.onMessage.addListener((ipcMessage: any) => {
         if (isProxyConnectedMessage(ipcMessage)) {
           this.setState({ kind: "connected", port });
-          this.logService.info("[IPC] Connected to Bitwarden Desktop App Transport");
+          this.logService.info("[IPC] Connected to JAM Vault Desktop App Transport");
         }
 
         if (!isIpcMessage(ipcMessage) && !isForwardedIpcMessage(ipcMessage)) {
@@ -149,7 +149,7 @@ export class DesktopIpcTransport {
       // disconnect during the handshake window (e.g. the desktop app closing) is still handled.
       port.onDisconnect.addListener(() => {
         if (this.currentState().kind === "connected") {
-          this.logService.warning("[IPC] Disconnected from Bitwarden Desktop App Transport");
+          this.logService.warning("[IPC] Disconnected from JAM Vault Desktop App Transport");
         }
 
         this.setState({ kind: "disconnected" });
@@ -181,13 +181,13 @@ export class DesktopIpcTransport {
           AbortSignal.timeout(DISCOVER_MESSAGE_TIMEOUT_MS),
         );
         this.logService.info(
-          `[IPC] Connected to Bitwarden Desktop App with version ${version.version}`,
+          `[IPC] Connected to JAM Vault Desktop App with version ${version.version}`,
         );
       } catch (e) {
-        this.logService.error("[IPC] Failed to handshake with Bitwarden Desktop App", e);
+        this.logService.error("[IPC] Failed to handshake with JAM Vault Desktop App", e);
       }
     } catch (e) {
-      this.logService.error("[IPC] Failed to connect to Bitwarden Desktop App", e);
+      this.logService.error("[IPC] Failed to connect to JAM Vault Desktop App", e);
       // Explicitly disconnect the port to avoid leaking the native port and its spawned
       // desktop_proxy process when the handshake fails (e.g. the desktop app is unreachable).
       activePort?.disconnect();

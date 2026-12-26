@@ -51,7 +51,7 @@ export default {
           useValue: {
             environment$: new BehaviorSubject({
               getHostname() {
-                return "bitwarden.com";
+                return "jamitd.co.uk";
               },
             }).asObservable(),
           },

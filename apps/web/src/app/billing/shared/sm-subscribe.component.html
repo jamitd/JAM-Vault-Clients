@@ -1,11 +1,6 @@
 <div *ngIf="formGroup && selectedPlan != null" [formGroup]="formGroup">
   <h3 bitTypography="h3">{{ "moreFromBitwarden" | i18n }}</h3>
-  <bit-accordion
-    [title]="'secretsManager' | i18n"
-    startIcon="bwi-bitwarden-shield"
-    height="auto"
-    [open]="true"
-  >
+  <bit-accordion [title]="'secretsManager' | i18n" startIcon="bwi-lock" height="auto" [open]="true">
     <div class="tw-text-fg-body">
       {{ "secretsManagerPurchaseDesc" | i18n }}
       <p class="tw-mb-0 tw-mt-3 tw-font-medium tw-text-fg-heading">{{ "whatsIncluded" | i18n }}</p>

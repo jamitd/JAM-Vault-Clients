@@ -1,16 +1,16 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "JAM Vault"
   },
   "appLogoLabel": {
-    "message": "Bitwarden လိုဂို"
+    "message": "JAM Vault လိုဂို"
   },
   "extName": {
-    "message": "Bitwarden စကားဝှက် မန်နေဂျာ",
+    "message": "JAM Vault စကားဝှက် မန်နေဂျာ",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Bitwarden စကားဝှက် မန်နေဂျာ ဘီတာ",
+    "message": "JAM Vault စကားဝှက် မန်နေဂျာ ဘီတာ",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDescV2": {
@@ -27,13 +27,13 @@
     "message": "အကောင့်ဖန်တီးရန်"
   },
   "welcomeToBitwarden": {
-    "message": "Welcome to Bitwarden"
+    "message": "Welcome to JAM Vault"
   },
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
   "newToBitwarden": {
-    "message": "Bitwarden တွင် အသစ်လား?"
+    "message": "JAM Vault တွင် အသစ်လား?"
   },
   "logInWithPasskey": {
     "message": "ပါ့စ်ကီးဖြင့် လော့ဂ်အင်ဝင်ရန်"
@@ -330,19 +330,19 @@
     "message": "ဝဘ်အက်ပ်သို့ ဆက်သွားမလား?"
   },
   "continueToWebAppDesc": {
-    "message": "ဝဘ်အက်ပ်တွင် သင့် Bitwarden အကောင့်၏ နောက်ထပ်လုပ်ဆောင်ချက်များကို လေ့လာပါ။"
+    "message": "ဝဘ်အက်ပ်တွင် သင့် JAM Vault အကောင့်၏ နောက်ထပ်လုပ်ဆောင်ချက်များကို လေ့လာပါ။"
   },
   "continueToHelpCenter": {
     "message": "အကူအညီစင်တာသို့ ဆက်သွားမလား?"
   },
   "continueToHelpCenterDesc": {
-    "message": "Bitwarden အသုံးပြုနည်းအကြောင်း အကူအညီစင်တာတွင် ပိုမိုလေ့လာပါ။"
+    "message": "JAM Vault အသုံးပြုနည်းအကြောင်း အကူအညီစင်တာတွင် ပိုမိုလေ့လာပါ။"
   },
   "continueToBrowserExtensionStore": {
     "message": "ဘရောက်ဇာတိုးချဲ့မှုစတိုးသို့ ဆက်သွားမလား?"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "Bitwarden သည် အခြားသူများအတွက် သင့်လျော်မှုရှိမရှိ ရှာဖွေတွေ့ရှိရန် ကူညီပါ။ သင့်ဘရောက်ဇာ၏ တိုးချဲ့မှုစတိုးသို့ သွားပြီး အဆင့်သတ်မှတ်ချက် ပေးပါ။"
+    "message": "JAM Vault သည် အခြားသူများအတွက် သင့်လျော်မှုရှိမရှိ ရှာဖွေတွေ့ရှိရန် ကူညီပါ။ သင့်ဘရောက်ဇာ၏ တိုးချဲ့မှုစတိုးသို့ သွားပြီး အဆင့်သတ်မှတ်ချက် ပေးပါ။"
   },
   "fingerprintPhrase": {
     "message": "လက်ဗွေစကားစု",
@@ -359,43 +359,43 @@
     "message": "လော့ဂ်အင်ထွက်ရန်"
   },
   "aboutBitwarden": {
-    "message": "Bitwarden အကြောင်း"
+    "message": "JAM Vault အကြောင်း"
   },
   "about": {
     "message": "အကြောင်း"
   },
   "moreFromBitwarden": {
-    "message": "Bitwarden မှ နောက်ထပ်"
+    "message": "JAM IT & Design မှ နောက်ထပ်"
   },
   "continueToBitwardenDotCom": {
-    "message": "bitwarden.com သို့ ဆက်သွားမလား?"
+    "message": "jamitd.co.uk သို့ ဆက်သွားမလား?"
   },
   "bitwardenForBusiness": {
-    "message": "စီးပွားရေးအတွက် Bitwarden"
+    "message": "စီးပွားရေးအတွက် JAM Vault"
   },
   "bitwardenAuthenticator": {
-    "message": "Bitwarden အတည်ပြုကိရိယာ"
+    "message": "JAM Vault အတည်ပြုကိရိယာ"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "Bitwarden အတည်ပြုကိရိယာသည် အတည်ပြုကိရိယာသော့များ သိမ်းဆည်းရန်နှင့် နှစ်ဆင့်အတည်ပြုလုပ်ငန်းစဉ်များအတွက် TOTP ကုဒ်များ ဖန်တီးရန် ခွင့်ပြုပါသည်။ bitwarden.com ဝဘ်ဆိုက်တွင် ပိုမိုလေ့လာပါ"
+    "message": "JAM Vault အတည်ပြုကိရိယာသည် အတည်ပြုကိရိယာသော့များ သိမ်းဆည်းရန်နှင့် နှစ်ဆင့်အတည်ပြုလုပ်ငန်းစဉ်များအတွက် TOTP ကုဒ်များ ဖန်တီးရန် ခွင့်ပြုပါသည်။ jamitd.co.uk ဝဘ်ဆိုက်တွင် ပိုမိုလေ့လာပါ"
   },
   "bitwardenSecretsManager": {
-    "message": "Bitwarden လျှို့ဝှက်ချက်များ မန်နေဂျာ"
+    "message": "JAM Vault လျှို့ဝှက်ချက်များ မန်နေဂျာ"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "Bitwarden လျှို့ဝှက်ချက်များ မန်နေဂျာဖြင့် ဆော့ဖ်ဝဲရေးသားသူ၏ လျှို့ဝှက်ချက်များကို လုံခြုံစွာ သိမ်းဆည်းပါ၊ စီမံပါနှင့် မျှဝေပါ။ bitwarden.com ဝဘ်ဆိုက်တွင် ပိုမိုလေ့လာပါ။"
+    "message": "JAM Vault လျှို့ဝှက်ချက်များ မန်နေဂျာဖြင့် ဆော့ဖ်ဝဲရေးသားသူ၏ လျှို့ဝှက်ချက်များကို လုံခြုံစွာ သိမ်းဆည်းပါ၊ စီမံပါနှင့် မျှဝေပါ။ jamitd.co.uk ဝဘ်ဆိုက်တွင် ပိုမိုလေ့လာပါ။"
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev ဖြင့် ရိုးရာစကားဝှက်များမလိုဘဲ ချောမွေ့လုံခြုံသော လော့ဂ်အင်အတွေ့အကြုံများ ဖန်တီးပါ။ bitwarden.com ဝဘ်ဆိုက်တွင် ပိုမိုလေ့လာပါ။"
+    "message": "Passwordless.dev ဖြင့် ရိုးရာစကားဝှက်များမလိုဘဲ ချောမွေ့လုံခြုံသော လော့ဂ်အင်အတွေ့အကြုံများ ဖန်တီးပါ။ jamitd.co.uk ဝဘ်ဆိုက်တွင် ပိုမိုလေ့လာပါ။"
   },
   "freeBitwardenFamilies": {
-    "message": "အခမဲ့ Bitwarden မိသားစုများ"
+    "message": "အခမဲ့ JAM Vault မိသားစုများ"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "သင်သည် အခမဲ့ Bitwarden မိသားစုများအတွက် အရည်အချင်းပြည့်မီပါသည်။ ယနေ့ ဝဘ်အက်ပ်တွင် ဤကမ်းလှမ်းချက်ကို အသုံးပြုပါ။"
+    "message": "သင်သည် အခမဲ့ JAM Vault မိသားစုများအတွက် အရည်အချင်းပြည့်မီပါသည်။ ယနေ့ ဝဘ်အက်ပ်တွင် ဤကမ်းလှမ်းချက်ကို အသုံးပြုပါ။"
   },
   "version": {
     "message": "ဗားရှင်း"
@@ -475,13 +475,13 @@
     "message": "အကူအညီနှင့် တုံ့ပြန်ချက်"
   },
   "helpCenter": {
-    "message": "Bitwarden အကူအညီစင်တာ"
+    "message": "JAM Vault အကူအညီစင်တာ"
   },
   "communityForums": {
-    "message": "Bitwarden အသိုင်းအဝိုင်းဖိုရမ်များကို လေ့လာပါ"
+    "message": "JAM Vault အသိုင်းအဝိုင်းဖိုရမ်များကို လေ့လာပါ"
   },
   "contactSupport": {
-    "message": "Bitwarden ပံ့ပိုးမှုကို ဆက်သွယ်ပါ"
+    "message": "JAM Vault ပံ့ပိုးမှုကို ဆက်သွယ်ပါ"
   },
   "sync": {
     "message": "စင့်ခ်လုပ်ရန်"
@@ -503,7 +503,7 @@
     "message": "သင့်လော့ဂ်အင်များအတွက် ခိုင်မာပြီး ထူးခြားသောစကားဝှက်များကို အလိုအလျောက် ဖန်တီးပါ။"
   },
   "bitWebVaultApp": {
-    "message": "Bitwarden ဝဘ်အက်ပ်"
+    "message": "JAM Vault ဝဘ်အက်ပ်"
   },
   "select": {
     "message": "ရွေးချယ်ရန်"
@@ -899,8 +899,8 @@
     "message": "ရောဂါရှာဖွေရေးအစီရင်ခံစာကို ဒေါင်းလုဒ်လုပ်ပြီး မျှဝေပါ"
   },
   "bitwardenSupport": {
-    "message": "Bitwarden ပံ့ပိုးမှု",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "JAM Vault ပံ့ပိုးမှု",
+    "description": "Link text following the troubleshooting description sentence. 'JAM Vault' should not be translated."
   },
   "download": {
     "message": "ဒေါင်းလုဒ်လုပ်ရန်"
@@ -941,7 +941,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
@@ -953,7 +953,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.jamitd.co.uk"
       }
     }
   },
@@ -1116,10 +1116,10 @@
     "message": "နှစ်ဆင့်အတည်ပြုခြင်းကို ချောမွေ့စေပါ"
   },
   "totpHelper": {
-    "message": "Bitwarden သည် နှစ်ဆင့်အတည်ပြုကုဒ်များကို သိမ်းဆည်းပြီး ဖြည့်နိုင်ပါသည်။ သော့ကို ကူးယူပြီး ဤအကွက်ထဲ ကပ်ပါ။"
+    "message": "JAM Vault သည် နှစ်ဆင့်အတည်ပြုကုဒ်များကို သိမ်းဆည်းပြီး ဖြည့်နိုင်ပါသည်။ သော့ကို ကူးယူပြီး ဤအကွက်ထဲ ကပ်ပါ။"
   },
   "totpHelperWithCapture": {
-    "message": "Bitwarden သည် နှစ်ဆင့်အတည်ပြုကုဒ်များကို သိမ်းဆည်းပြီး ဖြည့်နိုင်ပါသည်။ ဤဝဘ်ဆိုက်၏ အတည်ပြုကိရိယာ QR ကုဒ်ကို ဓာတ်ပုံရိုက်ရန် ကင်မရာအိုင်ကွန်ကို ရွေးပါ၊ သို့မဟုတ် သော့ကို ကူးယူပြီး ဤအကွက်ထဲ ကပ်ပါ။"
+    "message": "JAM Vault သည် နှစ်ဆင့်အတည်ပြုကုဒ်များကို သိမ်းဆည်းပြီး ဖြည့်နိုင်ပါသည်။ ဤဝဘ်ဆိုက်၏ အတည်ပြုကိရိယာ QR ကုဒ်ကို ဓာတ်ပုံရိုက်ရန် ကင်မရာအိုင်ကွန်ကို ရွေးပါ၊ သို့မဟုတ် သော့ကို ကူးယူပြီး ဤအကွက်ထဲ ကပ်ပါ။"
   },
   "learnMoreAboutAuthenticators": {
     "message": "အတည်ပြုကိရိယာများအကြောင်း ပိုမိုလေ့လာပါ"
@@ -1206,10 +1206,10 @@
     "message": "အမည် ထည့်ပါ။"
   },
   "twoStepLoginConfirmation": {
-    "message": "နှစ်ဆင့်လော့ဂ်အင်သည် လုံခြုံရေးသော့၊ အတည်ပြုကိရိယာအက်ပ်၊ SMS၊ ဖုန်းခေါ်ဆိုမှု သို့မဟုတ် အီးမေးလ်ကဲ့သို့သော အခြားစက်ပစ္စည်းဖြင့် သင့်လော့ဂ်အင်ကို အတည်ပြုရန် လိုအပ်ခြင်းဖြင့် သင့်အကောင့်ကို ပိုမိုလုံခြုံစေပါသည်။ နှစ်ဆင့်လော့ဂ်အင်ကို bitwarden.com ဝဘ်သေတ္တာတွင် သတ်မှတ်နိုင်ပါသည်။ ယခု ဝဘ်ဆိုက်သို့ သွားလိုပါသလား?"
+    "message": "နှစ်ဆင့်လော့ဂ်အင်သည် လုံခြုံရေးသော့၊ အတည်ပြုကိရိယာအက်ပ်၊ SMS၊ ဖုန်းခေါ်ဆိုမှု သို့မဟုတ် အီးမေးလ်ကဲ့သို့သော အခြားစက်ပစ္စည်းဖြင့် သင့်လော့ဂ်အင်ကို အတည်ပြုရန် လိုအပ်ခြင်းဖြင့် သင့်အကောင့်ကို ပိုမိုလုံခြုံစေပါသည်။ နှစ်ဆင့်လော့ဂ်အင်ကို jamitd.co.uk ဝဘ်သေတ္တာတွင် သတ်မှတ်နိုင်ပါသည်။ ယခု ဝဘ်ဆိုက်သို့ သွားလိုပါသလား?"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "Bitwarden ဝဘ်အက်ပ်တွင် နှစ်ဆင့်လော့ဂ်အင်သတ်မှတ်ခြင်းဖြင့် သင့်အကောင့်ကို ပိုမိုလုံခြုံစေပါ။"
+    "message": "JAM Vault ဝဘ်အက်ပ်တွင် နှစ်ဆင့်လော့ဂ်အင်သတ်မှတ်ခြင်းဖြင့် သင့်အကောင့်ကို ပိုမိုလုံခြုံစေပါ။"
   },
   "twoStepLoginConfirmationTitle": {
     "message": "ဝဘ်အက်ပ်သို့ ဆက်သွားမလား?"
@@ -1260,7 +1260,7 @@
   },
   "addDomain": {
     "message": "ဒိုမိန်း ထည့်ရန်",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'jamitd.co.uk') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "အရာ ထည့်ပြီးပါပြီ"
@@ -1368,7 +1368,7 @@
     "message": "ဆက်တင်သို့ ခုန်ရန်"
   },
   "notificationAddDesc": {
-    "message": "Bitwarden သည် ဤစကားဝှက်ကို သင့်အတွက် မှတ်ထားပေးသင့်ပါသလား?"
+    "message": "JAM Vault သည် ဤစကားဝှက်ကို သင့်အတွက် မှတ်ထားပေးသင့်ပါသလား?"
   },
   "notificationAddSave": {
     "message": "သိမ်းဆည်းရန်"
@@ -1404,11 +1404,11 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "Bitwarden သို့ သိမ်းဆည်းပြီးပါပြီ။",
+    "message": "JAM Vault သို့ သိမ်းဆည်းပြီးပါပြီ။",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "Bitwarden တွင် မွမ်းမံပြီးပါပြီ။",
+    "message": "JAM Vault တွင် မွမ်းမံပြီးပါပြီ။",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -1506,13 +1506,13 @@
     "message": "ပါ့စ်ကီးအသစ်များ သိမ်းဆည်းရန် သို့မဟုတ် သင့်သေတ္တာတွင် သိမ်းထားသောပါ့စ်ကီးများဖြင့် လော့ဂ်အင်ဝင်ရန် မေးပါ။ လော့ဂ်အင်ဝင်ထားသောအကောင့်အားလုံးအတွက် သက်ရောက်ပါသည်။"
   },
   "notificationChangeDesc": {
-    "message": "Bitwarden တွင် ဤစကားဝှက်ကို မွမ်းမံလိုပါသလား?"
+    "message": "JAM Vault တွင် ဤစကားဝှက်ကို မွမ်းမံလိုပါသလား?"
   },
   "notificationChangeSave": {
     "message": "မွမ်းမံရန်"
   },
   "notificationUnlockDesc": {
-    "message": "အလိုအလျောက်ဖြည့်တောင်းဆိုမှု ပြီးမြောက်ရန် သင့် Bitwarden သေတ္တာကို သော့ဖွင့်ပါ။"
+    "message": "အလိုအလျောက်ဖြည့်တောင်းဆိုမှု ပြီးမြောက်ရန် သင့် JAM Vault သေတ္တာကို သော့ဖွင့်ပါ။"
   },
   "notificationUnlock": {
     "message": "သော့ဖွင့်ရန်"
@@ -1536,7 +1536,7 @@
     "message": "Autofill now works on more sites"
   },
   "fillAssistDefaultOnDialogBody": {
-    "message": "Fill assist is now on. It uses rules built for popular sites' login pages to help Bitwarden autofill more reliably. You can turn it off anytime in Settings."
+    "message": "Fill assist is now on. It uses rules built for popular sites' login pages to help JAM Vault autofill more reliably. You can turn it off anytime in Settings."
   },
   "goToSettings": {
     "message": "Go to Settings"
@@ -1813,10 +1813,10 @@
     "message": "ဤစကားဝှက်ကို ဤဖိုင်ကို တင်ပို့ရန်နှင့် တင်သွင်းရန် အသုံးပြုမည်"
   },
   "accountRestrictedOptionDescription": {
-    "message": "သင့်အကောင့်၏ အသုံးပြုသူအမည်နှင့် မာစတာစကားဝှက်မှ ဆင်းသက်လာသော သင့်အကောင့်စာဝှက်သော့ကို အသုံးပြု၍ တင်ပို့မှုကို စာဝှက်ပြီး လက်ရှိ Bitwarden အကောင့်သို့သာ တင်သွင်းမှုကို ကန့်သတ်ပါ။"
+    "message": "သင့်အကောင့်၏ အသုံးပြုသူအမည်နှင့် မာစတာစကားဝှက်မှ ဆင်းသက်လာသော သင့်အကောင့်စာဝှက်သော့ကို အသုံးပြု၍ တင်ပို့မှုကို စာဝှက်ပြီး လက်ရှိ JAM Vault အကောင့်သို့သာ တင်သွင်းမှုကို ကန့်သတ်ပါ။"
   },
   "passwordProtectedOptionDescription": {
-    "message": "တင်ပို့မှုကို စာဝှက်ရန် ဖိုင်စကားဝှက်သတ်မှတ်ပြီး ဖွင့်ရန် စကားဝှက်ကို အသုံးပြု၍ မည်သည့် Bitwarden အကောင့်သို့မဆို တင်သွင်းပါ။"
+    "message": "တင်ပို့မှုကို စာဝှက်ရန် ဖိုင်စကားဝှက်သတ်မှတ်ပြီး ဖွင့်ရန် စကားဝှက်ကို အသုံးပြု၍ မည်သည့် JAM Vault အကောင့်သို့မဆို တင်သွင်းပါ။"
   },
   "exportTypeHeading": {
     "message": "တင်ပို့မှုအမျိုးအစား"
@@ -1849,7 +1849,7 @@
     "message": "ဤတင်ပို့မှုသည် သင့်အကောင့်၏ စာဝှက်သော့ကို အသုံးပြု၍ သင့်ဒေတာကို စာဝှက်ပါသည်။ သင့်အကောင့်၏ စာဝှက်သော့ကို လှည့်ပါက ဤတင်ပို့ဖိုင်ကို ဖွင့်၍မရနိုင်တော့သောကြောင့် ထပ်မံတင်ပို့သင့်ပါသည်။"
   },
   "encExportAccountWarningDesc": {
-    "message": "အကောင့်စာဝှက်သော့များသည် Bitwarden အသုံးပြုသူအကောင့်တစ်ခုစီအတွက် ထူးခြားသောကြောင့် စာဝှက်ထားသောတင်ပို့မှုကို အခြားအကောင့်သို့ တင်သွင်း၍ မရပါ။"
+    "message": "အကောင့်စာဝှက်သော့များသည် JAM Vault အသုံးပြုသူအကောင့်တစ်ခုစီအတွက် ထူးခြားသောကြောင့် စာဝှက်ထားသောတင်ပို့မှုကို အခြားအကောင့်သို့ တင်သွင်း၍ မရပါ။"
   },
   "exportMasterPassword": {
     "message": "သင့်သေတ္တာဒေတာကို တင်ပို့ရန် သင့်မာစတာစကားဝှက်ကို ထည့်ပါ။"
@@ -1873,7 +1873,7 @@
     "message": "မျှဝေထားသောဖိုလ်ဒါ ထည့်ရန်"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "စီးပွားရေးအတွက် Bitwarden သည် အဖွဲ့အစည်းတစ်ခုကို အသုံးပြု၍ သင့်သေတ္တာအရာများကို အခြားသူများနှင့် မျှဝေရန် ခွင့်ပြုပါသည်။ bitwarden.com ဝဘ်ဆိုက်တွင် ပိုမိုလေ့လာပါ။"
+    "message": "စီးပွားရေးအတွက် JAM Vault သည် အဖွဲ့အစည်းတစ်ခုကို အသုံးပြု၍ သင့်သေတ္တာအရာများကို အခြားသူများနှင့် မျှဝေရန် ခွင့်ပြုပါသည်။ jamitd.co.uk ဝဘ်ဆိုက်တွင် ပိုမိုလေ့လာပါ။"
   },
   "movedItemToOrg": {
     "message": "$ITEMNAME$ ကို $ORGNAME$ သို့ ရွှေ့ပြီးပါပြီ",
@@ -2033,7 +2033,7 @@
     "message": "အဖွဲ့ဝင်မှု စီမံရန်"
   },
   "premiumManageAlert": {
-    "message": "bitwarden.com ဝဘ်သေတ္တာတွင် သင့်အဖွဲ့ဝင်မှုကို စီမံနိုင်ပါသည်။ ယခု ဝဘ်ဆိုက်သို့ သွားလိုပါသလား?"
+    "message": "jamitd.co.uk ဝဘ်သေတ္တာတွင် သင့်အဖွဲ့ဝင်မှုကို စီမံနိုင်ပါသည်။ ယခု ဝဘ်ဆိုက်သို့ သွားလိုပါသလား?"
   },
   "premiumRefresh": {
     "message": "အဖွဲ့ဝင်မှု ပြန်လည်စတင်ရန်"
@@ -2081,7 +2081,7 @@
     "message": "ပရီမီယံ ဝယ်ယူရန်"
   },
   "premiumPurchaseAlertV2": {
-    "message": "Bitwarden ဝဘ်အက်ပ်တွင် သင့်အကောင့်ဆက်တင်များမှ ပရီမီယံကို ဝယ်ယူနိုင်ပါသည်။"
+    "message": "JAM Vault ဝဘ်အက်ပ်တွင် သင့်အကောင့်ဆက်တင်များမှ ပရီမီယံကို ဝယ်ယူနိုင်ပါသည်။"
   },
   "premiumFeatures": {
     "message": "ပရီမီယံသို့ အဆင့်မြှင့်ပြီး လက်ခံရရှိမည် −"
@@ -2187,8 +2187,8 @@
     "message": "အတည်ပြုကိရိယာအက်ပ်"
   },
   "authenticatorAppDescV2": {
-    "message": "Bitwarden အတည်ပြုကိရိယာကဲ့သို့သော အတည်ပြုကိရိယာအက်ပ်မှ ဖန်တီးထားသောကုဒ်ကို ထည့်ပါ။",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "JAM Vault အတည်ပြုကိရိယာကဲ့သို့သော အတည်ပြုကိရိယာအက်ပ်မှ ဖန်တီးထားသောကုဒ်ကို ထည့်ပါ။",
+    "description": "'JAM Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Yubico OTP လုံခြုံရေးသော့"
@@ -2220,7 +2220,7 @@
     "message": "ကိုယ်တိုင်လက်ခံသောပတ်ဝန်းကျင်"
   },
   "selfHostedBaseUrlHint": {
-    "message": "သင့်ကိုယ်ပိုင်ဆာဗာတွင် လက်ခံထားသော Bitwarden တပ်ဆင်မှု၏ အခြေခံ URL ကို သတ်မှတ်ပါ။ ဥပမာ − https://bitwarden.company.com"
+    "message": "သင့်ကိုယ်ပိုင်ဆာဗာတွင် လက်ခံထားသော JAM Vault တပ်ဆင်မှု၏ အခြေခံ URL ကို သတ်မှတ်ပါ။ ဥပမာ − https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "အဆင့်မြင့်ဖွဲ့စည်းမှုအတွက် ဝန်ဆောင်မှုတစ်ခုစီ၏ အခြေခံ URL ကို သီးခြားစီ သတ်မှတ်နိုင်ပါသည်။"
@@ -2273,7 +2273,7 @@
     "message": "အလိုအလျောက်ဖြည့်အကြံပြုချက်များကို အလွယ်တကူရှာပါ"
   },
   "autofillSpotlightDesc": {
-    "message": "Bitwarden နှင့် ပဋိပက္ခမဖြစ်စေရန် သင့်ဘရောက်ဇာ၏ အလိုအလျောက်ဖြည့်ဆက်တင်များကို ပိတ်ပါ။"
+    "message": "JAM Vault နှင့် ပဋိပက္ခမဖြစ်စေရန် သင့်ဘရောက်ဇာ၏ အလိုအလျောက်ဖြည့်ဆက်တင်များကို ပိတ်ပါ။"
   },
   "turnOffBrowserAutofill": {
     "message": "$BROWSER$ အလိုအလျောက်ဖြည့်ခြင်း ပိတ်ရန်",
@@ -2333,7 +2333,7 @@
     "message": "Filter suggestions by entered field values"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "Bitwarden သည် သင့်ဒေတာကို ဖစ်ရှင်မှ မည်သို့ကာကွယ်သနည်း?"
+    "message": "JAM Vault သည် သင့်ဒေတာကို ဖစ်ရှင်မှ မည်သို့ကာကွယ်သနည်း?"
   },
   "currentWebsite": {
     "message": "လက်ရှိဝဘ်ဆိုက်"
@@ -3281,7 +3281,7 @@
     "message": "အားနည်းသောမာစတာစကားဝှက်"
   },
   "weakMasterPasswordDesc": {
-    "message": "သင်ရွေးချယ်ထားသောမာစတာစကားဝှက်သည် အားနည်းသည်။ သင့် Bitwarden အကောင့်ကို ကောင်းစွာကာကွယ်ရန် ခိုင်မာသောမာစတာစကားဝှက် (သို့မဟုတ် စကားဝှက်စု) ကို အသုံးပြုသင့်သည်။ ဤမာစတာစကားဝှက်ကို အသုံးပြုရန် သေချာပါသလား?"
+    "message": "သင်ရွေးချယ်ထားသောမာစတာစကားဝှက်သည် အားနည်းသည်။ သင့် JAM Vault အကောင့်ကို ကောင်းစွာကာကွယ်ရန် ခိုင်မာသောမာစတာစကားဝှက် (သို့မဟုတ် စကားဝှက်စု) ကို အသုံးပြုသင့်သည်။ ဤမာစတာစကားဝှက်ကို အသုံးပြုရန် သေချာပါသလား?"
   },
   "rotateAccountEncKey": {
     "message": "ကျွန်ုပ်၏အကောင့်စာဝှက်သော့ကိုလည်း လှည့်ပါ"
@@ -3293,7 +3293,7 @@
     "message": "သင့်အကောင့်၏ စာဝှက်သော့ကို လှည့်ရန် သေချာပါသလား?"
   },
   "updateEncryptionKeyWarning": {
-    "message": "သင့်စာဝှက်သော့ကို မွမ်းမံပြီးနောက် သင်လက်ရှိအသုံးပြုနေသော Bitwarden အက်ပ်အားလုံး (မိုဘိုင်းအက်ပ် သို့မဟုတ် ဘရောက်ဇာတိုးချဲ့မှုများကဲ့သို့) မှ လော့ဂ်အင်ထွက်ပြီး ပြန်ဝင်ရန် လိုအပ်သည်။ လော့ဂ်အင်ထွက်ပြီး ပြန်မဝင်ပါက (သင့်စာဝှက်သော့အသစ်ကို ဒေါင်းလုဒ်လုပ်သည်) ဒေတာပျက်စီးနိုင်သည်။ ကျွန်ုပ်တို့သည် သင့်ကို အလိုအလျောက်လော့ဂ်အင်ထွက်စေရန် ကြိုးစားမည်၊ သို့သော် နှောင့်နှေးနိုင်ပါသည်။"
+    "message": "သင့်စာဝှက်သော့ကို မွမ်းမံပြီးနောက် သင်လက်ရှိအသုံးပြုနေသော JAM Vault အက်ပ်အားလုံး (မိုဘိုင်းအက်ပ် သို့မဟုတ် ဘရောက်ဇာတိုးချဲ့မှုများကဲ့သို့) မှ လော့ဂ်အင်ထွက်ပြီး ပြန်ဝင်ရန် လိုအပ်သည်။ လော့ဂ်အင်ထွက်ပြီး ပြန်မဝင်ပါက (သင့်စာဝှက်သော့အသစ်ကို ဒေါင်းလုဒ်လုပ်သည်) ဒေတာပျက်စီးနိုင်သည်။ ကျွန်ုပ်တို့သည် သင့်ကို အလိုအလျောက်လော့ဂ်အင်ထွက်စေရန် ကြိုးစားမည်၊ သို့သော် နှောင့်နှေးနိုင်ပါသည်။"
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "သင်သိမ်းဆည်းထားသော အကောင့်ကန့်သတ်တင်ပို့မှုများသည် တရားမဝင်ဖြစ်လာမည်။"
@@ -3321,10 +3321,10 @@
     "message": "PIN သတ်မှတ်ရန်"
   },
   "setYourPinCode": {
-    "message": "Bitwarden ကို သော့ဖွင့်ရန် သင့် PIN ကုဒ်ကို သတ်မှတ်ပါ။ အက်ပ်မှ အပြည့်အဝ လော့ဂ်အင်ထွက်ပါက သင့် PIN ဆက်တင်များ ပြန်လည်သတ်မှတ်ခံရမည်။"
+    "message": "JAM Vault ကို သော့ဖွင့်ရန် သင့် PIN ကုဒ်ကို သတ်မှတ်ပါ။ အက်ပ်မှ အပြည့်အဝ လော့ဂ်အင်ထွက်ပါက သင့် PIN ဆက်တင်များ ပြန်လည်သတ်မှတ်ခံရမည်။"
   },
   "setPinCode": {
-    "message": "ဤ PIN ကို Bitwarden သော့ဖွင့်ရန် အသုံးပြုနိုင်သည်။ အက်ပ်မှ အပြည့်အဝ လော့ဂ်အင်ထွက်ပါက သင့် PIN ပြန်လည်သတ်မှတ်ခံရမည်။"
+    "message": "ဤ PIN ကို JAM Vault သော့ဖွင့်ရန် အသုံးပြုနိုင်သည်။ အက်ပ်မှ အပြည့်အဝ လော့ဂ်အင်ထွက်ပါက သင့် PIN ပြန်လည်သတ်မှတ်ခံရမည်။"
   },
   "pinRequired": {
     "message": "PIN ကုဒ် လိုအပ်ပါသည်။"
@@ -3345,7 +3345,7 @@
     "message": "ဒက်စ်တော့မှ အတည်ပြုချက် စောင့်ဆိုင်းနေသည်"
   },
   "awaitDesktopDesc": {
-    "message": "ဘရောက်ဇာအတွက် ဇီဝမက်ထရစ် သတ်မှတ်ရန် Bitwarden ဒက်စ်တော့အက်ပ်တွင် ဇီဝမက်ထရစ်ကို အသုံးပြု၍ အတည်ပြုပါ။"
+    "message": "ဘရောက်ဇာအတွက် ဇီဝမက်ထရစ် သတ်မှတ်ရန် JAM Vault ဒက်စ်တော့အက်ပ်တွင် ဇီဝမက်ထရစ်ကို အသုံးပြု၍ အတည်ပြုပါ။"
   },
   "lockWithMasterPassOnRestart": {
     "message": "ဘရောက်ဇာပြန်စတင်ချိန်တွင် မာစတာစကားဝှက်ဖြင့် သော့ခတ်ရန်"
@@ -3460,7 +3460,7 @@
     "message": "ဖောင်ကို သင့်သိမ်းဆည်းထားသောလော့ဂ်အင်၏ URI နှင့် မတူညီသောဒိုမိန်းမှ လက်ခံထားသည်။ မည်သို့ပင်ဖြစ်စေ အလိုအလျောက်ဖြည့်ရန် OK ကို ရွေးပါ၊ သို့မဟုတ် ရပ်ရန် ပယ်ဖျက်ရန် ရွေးပါ။"
   },
   "autofillIframeWarningTip": {
-    "message": "နောင်တွင် ဤသတိပေးချက် မဖြစ်ပေါ်စေရန် ဤ URI $HOSTNAME$ ကို ဤဆိုက်အတွက် သင့် Bitwarden လော့ဂ်အင်အရာတွင် သိမ်းဆည်းပါ။",
+    "message": "နောင်တွင် ဤသတိပေးချက် မဖြစ်ပေါ်စေရန် ဤ URI $HOSTNAME$ ကို ဤဆိုက်အတွက် သင့် JAM Vault လော့ဂ်အင်အရာတွင် သိမ်းဆည်းပါ။",
     "placeholders": {
       "hostname": {
         "content": "$1",
@@ -3469,7 +3469,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "ဤစာမျက်နှာသည် Bitwarden အတွေ့အကြုံကို နှောင့်ယှက်နေသည်။ လုံခြုံရေးအစီအမံအနေဖြင့် Bitwarden အင်လိုင်းမီနူးကို ယာယီပိတ်ထားသည်။"
+    "message": "ဤစာမျက်နှာသည် JAM Vault အတွေ့အကြုံကို နှောင့်ယှက်နေသည်။ လုံခြုံရေးအစီအမံအနေဖြင့် JAM Vault အင်လိုင်းမီနူးကို ယာယီပိတ်ထားသည်။"
   },
   "setMasterPassword": {
     "message": "မာစတာစကားဝှက် သတ်မှတ်ရန်"
@@ -3526,7 +3526,7 @@
     "message": "သင့်မာစတာစကားဝှက်အသစ်သည် မူဝါါဒလိုအပ်ချက်များနှင့် မကိုက်ညီပါ။"
   },
   "receiveMarketingEmails": {
-    "message": "သင့်ဝင်စာထဲတွင် Bitwarden မှ အပ်ဒိတ်များ လက်ခံရယူပါ။"
+    "message": "သင့်ဝင်စာထဲတွင် JAM IT & Design မှ အပ်ဒိတ်များ လက်ခံရယူပါ။"
   },
   "unsubscribe": {
     "message": "စာရင်းမှ ဖြုတ်ရန်"
@@ -3571,13 +3571,13 @@
     "message": "ဘရောက်ဇာပေါင်းစည်းမှု သတ်မှတ်မထားပါ"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "Bitwarden ဒက်စ်တော့အက်ပ်တွင် ဘရောက်ဇာပေါင်းစည်းမှု သတ်မှတ်မထားပါ။ ဒက်စ်တော့အက်ပ်အတွင်းရှိ ဆက်တင်များတွင် သတ်မှတ်ပါ။"
+    "message": "JAM Vault ဒက်စ်တော့အက်ပ်တွင် ဘရောက်ဇာပေါင်းစည်းမှု သတ်မှတ်မထားပါ။ ဒက်စ်တော့အက်ပ်အတွင်းရှိ ဆက်တင်များတွင် သတ်မှတ်ပါ။"
   },
   "startDesktopTitle": {
-    "message": "Bitwarden ဒက်စ်တော့အက်ပ်ကို စတင်ပါ"
+    "message": "JAM Vault ဒက်စ်တော့အက်ပ်ကို စတင်ပါ"
   },
   "startDesktopDesc": {
-    "message": "ဇီဝမက်ထရစ်ဖြင့် သော့ဖွင့်ခြင်းကို အသုံးမပြုမီ Bitwarden ဒက်စ်တော့အက်ပ်ကို စတင်ရန် လိုအပ်သည်။"
+    "message": "ဇီဝမက်ထရစ်ဖြင့် သော့ဖွင့်ခြင်းကို အသုံးမပြုမီ JAM Vault ဒက်စ်တော့အက်ပ်ကို စတင်ရန် လိုအပ်သည်။"
   },
   "errorEnableBiometricTitle": {
     "message": "ဇီဝမက်ထရစ် သတ်မှတ်၍ မရပါ"
@@ -3631,13 +3631,13 @@
     "message": "ဇီဝမက်ထရစ် မအောင်မြင်ပါ"
   },
   "biometricsFailedDesc": {
-    "message": "ဇီဝမက်ထရစ် ပြီးမြောက်၍ မရပါ၊ မာစတာစကားဝှက်ကို အသုံးပြုရန် သို့မဟုတ် လော့ဂ်အင်ထွက်ရန် စဉ်းစားပါ။ ဤပြဿနာ ဆက်လက်ဖြစ်ပေါ်ပါက Bitwarden ပံ့ပိုးမှုကို ဆက်သွယ်ပါ။"
+    "message": "ဇီဝမက်ထရစ် ပြီးမြောက်၍ မရပါ၊ မာစတာစကားဝှက်ကို အသုံးပြုရန် သို့မဟုတ် လော့ဂ်အင်ထွက်ရန် စဉ်းစားပါ။ ဤပြဿနာ ဆက်လက်ဖြစ်ပေါ်ပါက JAM Vault ပံ့ပိုးမှုကို ဆက်သွယ်ပါ။"
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "ခွင့်ပြုချက် မပေးထားပါ"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "Bitwarden ဒက်စ်တော့အက်ပ်နှင့် ဆက်သွယ်ရန် ခွင့်ပြုချက်မရှိဘဲ ဘရောက်ဇာတိုးချဲ့မှုတွင် ဇီဝမက်ထရစ်ကို မပေးနိုင်ပါ။ ထပ်မံကြိုးစားပါ။"
+    "message": "JAM Vault ဒက်စ်တော့အက်ပ်နှင့် ဆက်သွယ်ရန် ခွင့်ပြုချက်မရှိဘဲ ဘရောက်ဇာတိုးချဲ့မှုတွင် ဇီဝမက်ထရစ်ကို မပေးနိုင်ပါ။ ထပ်မံကြိုးစားပါ။"
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "ခွင့်ပြုချက်တောင်းဆိုမှု အမှား"
@@ -3674,7 +3674,7 @@
     "message": "ဖယ်ထုတ်ထားသောဒိုမိန်းများ"
   },
   "excludedDomainsDesc": {
-    "message": "Bitwarden သည် ဤဒိုမိန်းများအတွက် လော့ဂ်အင်အသေးစိတ်များ သိမ်းဆည်းရန် မေးမည်မဟုတ်ပါ။ ပြောင်းလဲမှုများ အကျိုးသက်ရောက်ရန် စာမျက်နှာကို ပြန်လည်စတင်ရပါမည်။"
+    "message": "JAM Vault သည် ဤဒိုမိန်းများအတွက် လော့ဂ်အင်အသေးစိတ်များ သိမ်းဆည်းရန် မေးမည်မဟုတ်ပါ။ ပြောင်းလဲမှုများ အကျိုးသက်ရောက်ရန် စာမျက်နှာကို ပြန်လည်စတင်ရပါမည်။"
   },
   "blockedDomainsDesc": {
     "message": "ဤဝဘ်ဆိုက်များအတွက် အလိုအလျောက်ဖြည့်ခြင်းနှင့် အခြားဆက်စပ်လုပ်ဆောင်ချက်များကို ပေးမည်မဟုတ်ပါ။ ပြောင်းလဲမှုများ အကျိုးသက်ရောက်ရန် စာမျက်နှာကို ပြန်လည်စတင်ရပါမည်။"
@@ -3806,24 +3806,24 @@
     "message": "အန္တရာယ်ရှိလော့ဂ်အင်များစာရင်း၏ သရုပ်ဖော်ပုံ။"
   },
   "welcomeDialogGraphicAlt": {
-    "message": "Bitwarden သေတ္တာစာမျက်နှာ၏ အပြင်အဆင်သရုပ်ဖော်ပုံ။"
+    "message": "JAM Vault သေတ္တာစာမျက်နှာ၏ အပြင်အဆင်သရုပ်ဖော်ပုံ။"
   },
   "generatePasswordSlideDesc": {
-    "message": "အန္တရာယ်ရှိဆိုက်တွင် Bitwarden အလိုအလျောက်ဖြည့်မီနူးဖြင့် ခိုင်မာပြီးထူးခြားသောစကားဝှက်ကို လျင်မြန်စွာဖန်တီးပါ။",
+    "message": "အန္တရာယ်ရှိဆိုက်တွင် JAM Vault အလိုအလျောက်ဖြည့်မီနူးဖြင့် ခိုင်မာပြီးထူးခြားသောစကားဝှက်ကို လျင်မြန်စွာဖန်တီးပါ။",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "ဖန်တီးထားသောစကားဝှက်ကို ပြသနေသော Bitwarden အလိုအလျောက်ဖြည့်မီနူး၏ သရုပ်ဖော်ပုံ။"
+    "message": "ဖန်တီးထားသောစကားဝှက်ကို ပြသနေသော JAM Vault အလိုအလျောက်ဖြည့်မီနူး၏ သရုပ်ဖော်ပုံ။"
   },
   "updateInBitwarden": {
-    "message": "Bitwarden တွင် မွမ်းမံရန်"
+    "message": "JAM Vault တွင် မွမ်းမံရန်"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "ထို့နောက် Bitwarden သည် စကားဝှက်မန်နေဂျာတွင် စကားဝှက်ကို မွမ်းမံရန် သင့်အား မေးမည်။",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "message": "ထို့နောက် JAM Vault သည် စကားဝှက်မန်နေဂျာတွင် စကားဝှက်ကို မွမ်းမံရန် သင့်အား မေးမည်။",
+    "description": "Description of the update in JAM Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "လော့ဂ်အင်ကို မွမ်းမံရန် အသုံးပြုသူကို မေးနေသော Bitwarden ၏အသိပေးချက် သရုပ်ဖော်ပုံ။"
+    "message": "လော့ဂ်အင်ကို မွမ်းမံရန် အသုံးပြုသူကို မေးနေသော JAM Vault ၏အသိပေးချက် သရုပ်ဖော်ပုံ။"
   },
   "turnOnAutofill": {
     "message": "အလိုအလျောက်ဖြည့်ခြင်း ဖွင့်ရန်"
@@ -3877,11 +3877,11 @@
   },
   "send": {
     "message": "Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "Send အသေးစိတ်",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "စာသား"
@@ -3894,18 +3894,18 @@
   },
   "fileSendUpgradeTitle": {
     "message": "Send files without the risk",
-    "description": "Title of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'Bitwarden Send'. It should be translated."
+    "description": "Title of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'JAM Vault Send'. It should be translated."
   },
   "fileSendUpgradeDescription": {
     "message": "Send files like tax returns, contracts, and IDs securely — and skip the risky email attachments.",
-    "description": "Body of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'Bitwarden Send'. It should be translated. 'IDs' means identity documents."
+    "description": "Body of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'JAM Vault Send'. It should be translated. 'IDs' means identity documents."
   },
   "item": {
     "message": "Item"
   },
   "sendsCount": {
     "message": "$COUNT$ Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "count": {
         "content": "$1",
@@ -3915,11 +3915,11 @@
   },
   "oneSendCount": {
     "message": "1 Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsTitleNoItemsV2": {
     "message": "You have no Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsBodyNoItemsV2": {
     "message": "Share text or files securely with anyone. Your information will be end-to-end encrypted."
@@ -3929,7 +3929,7 @@
   },
   "allSends": {
     "message": "Send အားလုံး",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "အများဆုံးအသုံးပြုခွင့်အရေအတွက် ရောက်ရှိပါပြီ",
@@ -3949,7 +3949,7 @@
   },
   "copySendLink": {
     "message": "Send လင့်ခ် ကူးယူရန်",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "removeAuth": {
     "message": "Remove Password or Email Verification"
@@ -3962,11 +3962,11 @@
   },
   "deletedSend": {
     "message": "Send ဖျက်ပြီးပါပြီ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Send လင့်ခ်",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "disabled": {
     "message": "ပိတ်ထားသည်"
@@ -3988,34 +3988,34 @@
   },
   "removeSendPasswordConfirmation": {
     "message": "Are you sure you want to remove the password requirement from this Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "removeSendEmailVerificationConfirmation": {
     "message": "Are you sure you want to remove the email verification requirement from this Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSend": {
     "message": "Send ဖျက်ရန်",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "ဤ Send ကို ဖျက်ရန် သေချာပါသလား?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "ဤ Send ကို အပြီးအပိုင်ဖျက်ရန် သေချာပါသလား?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "editSend": {
     "message": "Send တည်းဖြတ်ရန်",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "ဖျက်ရက်စွဲ"
   },
   "deletionDateDescV2": {
     "message": "Send ကို ဤရက်စွဲတွင် အပြီးအပိုင်ဖျက်မည်။",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "သက်တမ်းကုန်ဆုံးရက်စွဲ"
@@ -4037,38 +4037,38 @@
   },
   "createSend": {
     "message": "Send အသစ်",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Send ဖန်တီးရန်",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "newPassword": {
     "message": "စကားဝှက်အသစ်"
   },
   "sendDisabled": {
     "message": "Send ဖယ်ရှားပြီးပါပြီ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "လုပ်ငန်းမူဝါဒကြောင့် လက်ရှိ Send ကို ဖျက်နိုင်ရုံသာ ဖြစ်သည်။",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Send ဖန်တီးပြီးပါပြီ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "Send ကို အောင်မြင်စွာဖန်တီးပြီးပါပြီ!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "Send သည် လင့်ခ်ရှိသူမည်သူမဆိုအတွက် နောက် ၁ နာရီအထိ ရနိုင်မည်။",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "Send သည် လင့်ခ်ရှိသူမည်သူမဆိုအတွက် နောက် $HOURS$ နာရီအထိ ရနိုင်မည်။",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -4078,11 +4078,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "Send သည် လင့်ခ်ရှိသူမည်သူမဆိုအတွက် နောက် ၁ ရက်အထိ ရနိုင်မည်။",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "Send သည် လင့်ခ်ရှိသူမည်သူမဆိုအတွက် နောက် $DAYS$ ရက်အထိ ရနိုင်မည်။",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -4101,7 +4101,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "ဤ Send လင့်ခ်ကို ကူးယူပြီး မျှဝေပါ။ Send သည် လင့်ခ်ရှိသူမည်သူမဆိုအတွက် နောက် $TIME$ အထိ ရနိုင်မည်။",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -4111,7 +4111,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "ဤ Send လင့်ခ်ကို ကူးယူပြီး မျှဝေပါ။ Send သည် လင့်ခ်နှင့် သင်သတ်မှတ်ထားသောစကားဝှက်ရှိသူမည်သူမဆိုအတွက် နောက် $TIME$ အထိ ရနိုင်မည်။",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -4121,7 +4121,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "ဤ Send လင့်ခ်ကို ကူးယူပြီး မျှဝေပါ။ သင်သတ်မှတ်ထားသူများက နောက် $TIME$ အထိ ကြည့်ရှုနိုင်မည်။",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -4131,11 +4131,11 @@
   },
   "sendLinkCopied": {
     "message": "Send လင့်ခ် ကူးယူပြီးပါပြီ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Send သိမ်းဆည်းပြီးပါပြီ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "popOut": {
     "message": "ခွဲထုတ်ရန်"
@@ -4393,10 +4393,10 @@
     "message": "အလိုအလျောက်ဖြည့်ဒေတာ ရယူရာတွင် အမှား"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Bitwarden သည် အောက်တွင်ဖော်ပြထားသောသေတ္တာအရာကို ဖွင့်၍မရပါ။ ပြန်လည်ရယူနိုင်ခြင်းရှိမရှိကြည့်ရန် Bitwarden ဖောက်သည်ပံ့ပိုးမှုကို ဆက်သွယ်ပြီး အောက်ပါအရာ ID ကို ပေးပါ။"
+    "message": "JAM Vault သည် အောက်တွင်ဖော်ပြထားသောသေတ္တာအရာကို ဖွင့်၍မရပါ။ ပြန်လည်ရယူနိုင်ခြင်းရှိမရှိကြည့်ရန် JAM Vault ဖောက်သည်ပံ့ပိုးမှုကို ဆက်သွယ်ပြီး အောက်ပါအရာ ID ကို ပေးပါ။"
   },
   "couldNotDecryptVaultItems": {
-    "message": "Bitwarden သည် အောက်တွင်ဖော်ပြထားသောသေတ္တာအရာများကို ဖွင့်၍မရပါ။ ပြန်လည်ရယူနိုင်ခြင်းရှိမရှိကြည့်ရန် Bitwarden ဖောက်သည်ပံ့ပိုးမှုကို ဆက်သွယ်ပြီး အောက်ပါအရာ ID များကို ပေးပါ။"
+    "message": "JAM Vault သည် အောက်တွင်ဖော်ပြထားသောသေတ္တာအရာများကို ဖွင့်၍မရပါ။ ပြန်လည်ရယူနိုင်ခြင်းရှိမရှိကြည့်ရန် JAM Vault ဖောက်သည်ပံ့ပိုးမှုကို ဆက်သွယ်ပြီး အောက်ပါအရာ ID များကို ပေးပါ။"
   },
   "itemId": {
     "message": "အရာ ID",
@@ -4506,11 +4506,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Bitwarden မှ ဖန်တီးထားသည်။",
+    "message": "JAM Vault မှ ဖန်တီးထားသည်။",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "ဝဘ်ဆိုက် − $WEBSITE$။ Bitwarden မှ ဖန်တီးထားသည်။",
+    "message": "ဝဘ်ဆိုက် − $WEBSITE$။ JAM Vault မှ ဖန်တီးထားသည်။",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4732,7 +4732,7 @@
     "message": "သင့်စက်ပစ္စည်းသို့ အသိပေးချက် ပေးပို့ပြီးပါပြီ။"
   },
   "notificationSentDevicePart1": {
-    "message": "သင့်စက်ပစ္စည်းတွင် သို့မဟုတ် အောက်ပါတွင် Bitwarden ကို သော့ဖွင့်ပါ"
+    "message": "သင့်စက်ပစ္စည်းတွင် သို့မဟုတ် အောက်ပါတွင် JAM Vault ကို သော့ဖွင့်ပါ"
   },
   "notificationSentDeviceAnchor": {
     "message": "ဝဘ်အက်ပ်"
@@ -5090,11 +5090,11 @@
   },
   "sendsTitleNoItems": {
     "message": "အရေးကြီးအချက်အလက်များကို လုံခြုံစွာပေးပို့ပါ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "ဖိုင်များနှင့်ဒေတာများကို မည်သည့်ပလက်ဖောင်းတွင်မဆို မည်သူနှင့်မဆို လုံခြုံစွာမျှဝေပါ။ သင့်အချက်အလက်များသည် ထိတွေ့မှုကို ကန့်သတ်ရင်း အဆုံးမှအဆုံး စာဝှက်ထားမည်။",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "ထည့်သွင်းမှု လိုအပ်ပါသည်။"
@@ -5232,15 +5232,15 @@
     "message": "အကြောင်းအရာသို့ ကျော်သွားရန်"
   },
   "bitwardenOverlayButton": {
-    "message": "Bitwarden အလိုအလျောက်ဖြည့်မီနူးခလုတ်",
+    "message": "JAM Vault အလိုအလျောက်ဖြည့်မီနူးခလုတ်",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "Bitwarden အလိုအလျောက်ဖြည့်မီနူး ပြောင်းရန်",
+    "message": "JAM Vault အလိုအလျောက်ဖြည့်မီနူး ပြောင်းရန်",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "Bitwarden အလိုအလျောက်ဖြည့်မီနူး",
+    "message": "JAM Vault အလိုအလျောက်ဖြည့်မီနူး",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5316,7 +5316,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "Bitwarden အလိုအလျောက်ဖြည့်မီနူး ရနိုင်သည်။ ရွေးရန် အောက်မြှားခလုတ်ကို နှိပ်ပါ။",
+    "message": "JAM Vault အလိုအလျောက်ဖြည့်မီနူး ရနိုင်သည်။ ရွေးရန် အောက်မြှားခလုတ်ကို နှိပ်ပါ။",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5353,7 +5353,7 @@
     "message": "Import successful"
   },
   "importConfirmationBody": {
-    "message": "You’ve successfully imported $AMOUNT$ items into Bitwarden.",
+    "message": "You’ve successfully imported $AMOUNT$ items into JAM Vault.",
     "placeholders": {
       "amount": {
         "content": "$1",
@@ -5362,7 +5362,7 @@
     }
   },
   "importConfirmationBodySingular": {
-    "message": "You’ve successfully imported 1 item into Bitwarden."
+    "message": "You’ve successfully imported 1 item into JAM Vault."
   },
   "importConfirmationTipLabel": {
     "message": "Tip:"
@@ -5372,7 +5372,7 @@
     "placeholders": {
       "filename": {
         "content": "$1",
-        "example": "bitwarden_export.json"
+        "example": "jamvault_export.json"
       }
     }
   },
@@ -5407,18 +5407,18 @@
     "message": "Something went wrong..."
   },
   "openingExtensionError": {
-    "message": "We had trouble opening the Bitwarden browser extension. Click the button to open it now."
+    "message": "We had trouble opening the JAM Vault browser extension. Click the button to open it now."
   },
   "openExtension": {
     "message": "Open extension"
   },
   "openingExtensionToolbarErrorPart1": {
-    "message": "We had trouble opening the Bitwarden browser extension. Open the Bitwarden icon ",
-    "description": "This will be used as part of a larger sentence, broken up to include the Bitwarden icon. The full sentence will read 'We had trouble opening the Bitwarden browser extension. Open the Bitwarden icon [Bitwarden Icon] from the toolbar.'"
+    "message": "We had trouble opening the JAM Vault browser extension. Open the JAM Vault icon ",
+    "description": "This will be used as part of a larger sentence, broken up to include the JAM Vault icon. The full sentence will read 'We had trouble opening the JAM Vault browser extension. Open the JAM Vault icon [JAM Vault Icon] from the toolbar.'"
   },
   "openingExtensionToolbarErrorPart2": {
     "message": " from the toolbar.",
-    "description": "This will be used as part of a larger sentence, broken up to include the Bitwarden icon. The full sentence will read 'We had trouble opening the Bitwarden browser extension. Open the Bitwarden icon [Bitwarden Icon] from the toolbar.'"
+    "description": "This will be used as part of a larger sentence, broken up to include the JAM Vault icon. The full sentence will read 'We had trouble opening the JAM Vault browser extension. Open the JAM Vault icon [JAM Vault Icon] from the toolbar.'"
   },
   "tryAgain": {
     "message": "ထပ်မံကြိုးစားပါ"
@@ -5759,7 +5759,7 @@
     "message": "Secure by design"
   },
   "importDataSecureByDesignBody": {
-    "message": "End-to-end encrypted handoff. Bitwarden never sees your $VENDOR$ login details.",
+    "message": "End-to-end encrypted handoff. JAM Vault never sees your $VENDOR$ login details.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5934,7 +5934,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "ဖိုင်ကို ဤနေရာတွင် Bitwarden သို့ အပ်လုဒ်လုပ်ပါ။",
+    "message": "ဖိုင်ကို ဤနေရာတွင် JAM Vault သို့ အပ်လုဒ်လုပ်ပါ။",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6503,7 +6503,7 @@
     "message": "Log in with SSO"
   },
   "onePasswordSsoSwitchToSignInPage": {
-    "message": "Switch to the SSO sign-in page to finish importing into Bitwarden."
+    "message": "Switch to the SSO sign-in page to finish importing into JAM Vault."
   },
   "onePasswordSsoEncryptionKeyTransfer": {
     "message": "Encryption key transfer"
@@ -6728,7 +6728,7 @@
     "message": "တက်ကြွသောအကောင့်"
   },
   "bitwardenAccount": {
-    "message": "Bitwarden အကောင့်"
+    "message": "JAM Vault အကောင့်"
   },
   "availableAccounts": {
     "message": "ရနိုင်သောအကောင့်များ"
@@ -6774,8 +6774,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "URI ကိုက်ညီမှုရှာဖွေခြင်းသည် Bitwarden မှ အလိုအလျောက်ဖြည့်အကြံပြုချက်များကို ဖော်ထုတ်သည့်နည်းလမ်းဖြစ်သည်။",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "URI ကိုက်ညီမှုရှာဖွေခြင်းသည် JAM Vault မှ အလိုအလျောက်ဖြည့်အကြံပြုချက်များကို ဖော်ထုတ်သည့်နည်းလမ်းဖြစ်သည်။",
+    "description": "Explains to the user that URI match detection determines how JAM Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "\"ပုံမှန်ဖော်ပြချက်\" သည် အထောက်အထားများ ပေါ်ထွက်နိုင်ခြေ မြင့်မားသော အဆင့်မြင့်ရွေးချယ်စရာတစ်ခုဖြစ်သည်။",
@@ -6818,24 +6818,24 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "Bitwarden ကို သင့်မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်မလား?",
+    "message": "JAM Vault ကို သင့်မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်မလား?",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "ဤရွေးချယ်စရာကို လျစ်လျူရှုပါက Bitwarden အလိုအလျောက်ဖြည့်အကြံပြုချက်များနှင့် သင့်ဘရောက်ဇာ၏အကြံပြုချက်များကြား ပဋိပက္ခဖြစ်နိုင်ပါသည်။",
+    "message": "ဤရွေးချယ်စရာကို လျစ်လျူရှုပါက JAM Vault အလိုအလျောက်ဖြည့်အကြံပြုချက်များနှင့် သင့်ဘရောက်ဇာ၏အကြံပြုချက်များကြား ပဋိပက္ခဖြစ်နိုင်ပါသည်။",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "Bitwarden ကို သင့်မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်ပါ",
+    "message": "JAM Vault ကို သင့်မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်ပါ",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "သင့်အလိုအလျောက်ဖြည့်အတွေ့အကြုံကို ပိုမိုကောင်းမွန်စေပါ",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set JAM Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "Bitwarden ကို သင့်မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်ရန် $BROWSER$ ဘရောက်ဇာခွင့်ပြုချက် ပေးရန် သင့်အား မေးမည်။",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "message": "JAM Vault ကို သင့်မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်ရန် $BROWSER$ ဘရောက်ဇာခွင့်ပြုချက် ပေးရန် သင့်အား မေးမည်။",
+    "description": "Description for the callout that prompts users to set JAM Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6844,11 +6844,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "Bitwarden ကို မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်၍ မရပါ",
+    "message": "JAM Vault ကို မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်၍ မရပါ",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "Bitwarden ကို မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်ရန် ဘရောက်ဇာကိုယ်ရေးကိုယ်တာခွင့်ပြုချက်များကို Bitwarden အား ပေးရပါမည်။",
+    "message": "JAM Vault ကို မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်ရန် ဘရောက်ဇာကိုယ်ရေးကိုယ်တာခွင့်ပြုချက်များကို JAM Vault အား ပေးရပါမည်။",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6856,11 +6856,11 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "Bitwarden ကို သင့်ဘရောက်ဇာ၏ မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်ပါ"
+    "message": "JAM Vault ကို သင့်ဘရောက်ဇာ၏ မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်ပါ"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "Bitwarden ကို သင့်မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်ပါ",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "message": "JAM Vault ကို သင့်မူရင်းစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်ပါ",
+    "description": "Label for the setting to make JAM Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "ပဋိပက္ခများရှောင်ရှားရန် ဘရောက်ဇာအလိုအလျောက်ဖြည့်ဆက်တင်များကို ပိတ်ပါ။",
@@ -6871,13 +6871,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "သင့်ဆက်တင်များကို ပြောင်းလဲရန် Bitwarden အား ခွင့်ပြုချက်ပေးရန် ဘရောက်ဇာမေးခွန်းမှ"
+    "message": "သင့်ဆက်တင်များကို ပြောင်းလဲရန် JAM Vault အား ခွင့်ပြုချက်ပေးရန် ဘရောက်ဇာမေးခွန်းမှ"
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "သင့်ဘရောက်ဇာ၏ built-in စကားဝှက်မန်နေဂျာကို ကျွန်ုပ်တို့ပိတ်မည်၊ သို့မှသာ လုံခြုံသောလော့ဂ်အင်အတွေ့အကြုံကို ခံစားနိုင်မည်။"
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "Bitwarden ကို သင့်မူရင်းဘရောက်ဇာစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်ပြီးပါပြီ"
+    "message": "JAM Vault ကို သင့်မူရင်းဘရောက်ဇာစကားဝှက်မန်နေဂျာအဖြစ် သတ်မှတ်ပြီးပါပြီ"
   },
   "allow": {
     "message": "ခွင့်ပြုရန်",
@@ -7255,16 +7255,16 @@
     "message": "ပူးတွဲဖိုင် ဒေါင်းလုဒ်လုပ်ရန်"
   },
   "downloadBitwarden": {
-    "message": "Bitwarden ဒေါင်းလုဒ်လုပ်ရန်"
+    "message": "JAM Vault ဒေါင်းလုဒ်လုပ်ရန်"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "စက်ပစ္စည်းအားလုံးတွင် Bitwarden ဒေါင်းလုဒ်လုပ်ရန်"
+    "message": "စက်ပစ္စည်းအားလုံးတွင် JAM Vault ဒေါင်းလုဒ်လုပ်ရန်"
   },
   "getTheMobileApp": {
     "message": "မိုဘိုင်းအက်ပ် ရယူရန်"
   },
   "getTheMobileAppDesc": {
-    "message": "Bitwarden မိုဘိုင်းအက်ပ်ဖြင့် ခရီးသွားနေစဉ် သင့်စကားဝှက်များကို အသုံးပြုပါ။"
+    "message": "JAM Vault မိုဘိုင်းအက်ပ်ဖြင့် ခရီးသွားနေစဉ် သင့်စကားဝှက်များကို အသုံးပြုပါ။"
   },
   "getTheDesktopApp": {
     "message": "ဒက်စ်တော့အက်ပ် ရယူရန်"
@@ -7273,7 +7273,7 @@
     "message": "ဘရောက်ဇာမပါဘဲ သင့်သေတ္တာကို အသုံးပြုပါ၊ ထို့နောက် ဒက်စ်တော့အက်ပ်နှင့် ဘရောက်ဇာတိုးချဲ့မှုနှစ်ခုလုံးတွင် သော့ဖွင့်ခြင်းကို အရှိန်မြှင့်ရန် ဇီဝမက်ထရစ်ဖြင့်သော့ဖွင့်ခြင်းကို သတ်မှတ်ပါ။"
   },
   "downloadFromBitwardenNow": {
-    "message": "ယခု bitwarden.com မှ ဒေါင်းလုဒ်လုပ်ပါ"
+    "message": "ယခု jamitd.co.uk မှ ဒေါင်းလုဒ်လုပ်ပါ"
   },
   "getItOnGooglePlay": {
     "message": "Google Play တွင် ရယူပါ"
@@ -7325,7 +7325,7 @@
     "message": "အတည်ပြုကိရိယာသော့"
   },
   "authenticatorKeyDescription": {
-    "message": "Bitwarden stores authenticator keys, so they're safe even if your device is lost or stolen. With Premium, you get built-in TOTP code generation."
+    "message": "JAM Vault stores authenticator keys, so they're safe even if your device is lost or stolen. With Premium, you get built-in TOTP code generation."
   },
   "deleteAuthenticatorKey": {
     "message": "Delete authenticator key"
@@ -7384,7 +7384,7 @@
   },
   "unsupportedAppPairing": {
     "message": "Unsupported app pairing",
-    "description": "Shown instead of an application name when the saved desktop app pairing uses a format version that this version of Bitwarden doesn't support."
+    "description": "Shown instead of an application name when the saved desktop app pairing uses a format version that this version of JAM Vault doesn't support."
   },
   "websiteAdded": {
     "message": "ဝဘ်ဆိုက် ထည့်ပြီးပါပြီ"
@@ -7686,15 +7686,15 @@
   },
   "fileSends": {
     "message": "ဖိုင် Send များ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "textSends": {
     "message": "စာသား Send များ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "itemSends": {
     "message": "အရာ Send များ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "accountActions": {
     "message": "အကောင့်လုပ်ဆောင်ချက်များ"
@@ -7796,10 +7796,10 @@
     "message": "မှားယွင်းစွာဖွဲ့စည်းထားသောစနစ်ဖိုင်များကြောင့် ဇီဝမက်ထရစ်သော့ဖွင့်ခြင်း မရနိုင်ပါ။"
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "Bitwarden ဒက်စ်တော့အက်ပ် ပိတ်ထားသောကြောင့် ဇီဝမက်ထရစ်သော့ဖွင့်ခြင်း မရနိုင်ပါ။"
+    "message": "JAM Vault ဒက်စ်တော့အက်ပ် ပိတ်ထားသောကြောင့် ဇီဝမက်ထရစ်သော့ဖွင့်ခြင်း မရနိုင်ပါ။"
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "Bitwarden ဒက်စ်တော့အက်ပ်တွင် $EMAIL$ အတွက် ဖွင့်မထားသောကြောင့် ဇီဝမက်ထရစ်သော့ဖွင့်ခြင်း မရနိုင်ပါ။",
+    "message": "JAM Vault ဒက်စ်တော့အက်ပ်တွင် $EMAIL$ အတွက် ဖွင့်မထားသောကြောင့် ဇီဝမက်ထရစ်သော့ဖွင့်ခြင်း မရနိုင်ပါ။",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7831,8 +7831,8 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "Bitwarden သို့ သိမ်းဆည်းရန်",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "message": "JAM Vault သို့ သိမ်းဆည်းရန်",
+    "description": "Confirmation message for saving a login to JAM Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "ကွက်လပ်",
@@ -8069,13 +8069,13 @@
     "message": "Use folders to organize vault items. They're just for you. No one else will see or use them."
   },
   "introCarouselLabel": {
-    "message": "Bitwarden မှ ကြိုဆိုပါသည်"
+    "message": "JAM Vault မှ ကြိုဆိုပါသည်"
   },
   "securityPrioritized": {
     "message": "လုံခြုံရေးကို ဦးစားပေးထားသည်"
   },
   "securityPrioritizedBody": {
-    "message": "လော့ဂ်အင်များ၊ ကတ်များနှင့် အထောက်အထားများကို သင့်လုံခြုံသောသေတ္တာတွင် သိမ်းဆည်းပါ။ Bitwarden သည် သင့်အတွက် အရေးကြီးသောအရာများကို ကာကွယ်ရန် zero-knowledge၊ အဆုံးမှအဆုံး စာဝှက်ခြင်းကို အသုံးပြုသည်။"
+    "message": "လော့ဂ်အင်များ၊ ကတ်များနှင့် အထောက်အထားများကို သင့်လုံခြုံသောသေတ္တာတွင် သိမ်းဆည်းပါ။ JAM Vault သည် သင့်အတွက် အရေးကြီးသောအရာများကို ကာကွယ်ရန် zero-knowledge၊ အဆုံးမှအဆုံး စာဝှက်ခြင်းကို အသုံးပြုသည်။"
   },
   "quickLogin": {
     "message": "လျင်မြန်လွယ်ကူသောလော့ဂ်အင်ဝင်ခြင်း"
@@ -8093,7 +8093,7 @@
     "message": "သင့်ဒေတာ၊ သင် လိုအပ်သည့်အချိန်နှင့်နေရာ"
   },
   "secureDevicesBody": {
-    "message": "Bitwarden မိုဘိုင်း၊ ဘရောက်ဇာနှင့် ဒက်စ်တော့အက်ပ်များဖြင့် အကန့်အသတ်မရှိသောစက်ပစ္စည်းများတွင် အကန့်အသတ်မရှိသောစကားဝှက်များကို သိမ်းဆည်းပါ။"
+    "message": "JAM Vault မိုဘိုင်း၊ ဘရောက်ဇာနှင့် ဒက်စ်တော့အက်ပ်များဖြင့် အကန့်အသတ်မရှိသောစက်ပစ္စည်းများတွင် အကန့်အသတ်မရှိသောစကားဝှက်များကို သိမ်းဆည်းပါ။"
   },
   "nudgeBadgeAria": {
     "message": "အသိပေးချက် ၁ ခု"
@@ -8102,7 +8102,7 @@
     "message": "လက်ရှိစကားဝှက်များ တင်သွင်းပါ"
   },
   "emptyVaultNudgeBody": {
-    "message": "လော့ဂ်အင်များကို ကိုယ်တိုင်ထည့်ရန်မလိုဘဲ Bitwarden သို့ လျင်မြန်စွာလွှဲပြောင်းရန် တင်သွင်းကိရိယာကို အသုံးပြုပါ။"
+    "message": "လော့ဂ်အင်များကို ကိုယ်တိုင်ထည့်ရန်မလိုဘဲ JAM Vault သို့ လျင်မြန်စွာလွှဲပြောင်းရန် တင်သွင်းကိရိယာကို အသုံးပြုပါ။"
   },
   "emptyVaultNudgeButton": {
     "message": "ယခု တင်သွင်းရန်"
@@ -8138,7 +8138,7 @@
     "placeholders": {
       "product": {
         "content": "$1",
-        "example": "Bitwarden Phishing Blocker"
+        "example": "JAM Vault Phishing Blocker"
       }
     }
   },
@@ -8214,7 +8214,7 @@
     "message": "ဤဆက်တင်အကြောင်း"
   },
   "permitCipherDetailsDescription": {
-    "message": "Bitwarden သည် သင့်အတွေ့အကြုံကို တိုးတက်စေရန် မည်သည့်အိုင်ကွန် သို့မဟုတ် စကားဝှက်ပြောင်းရန် URL ကို အသုံးပြုသင့်သည်ကို ဖော်ထုတ်ရန် သိမ်းဆည်းထားသောလော့ဂ်အင် URI များကို အသုံးပြုမည်။ ဤဝန်ဆောင်မှုကို အသုံးပြုသောအခါ မည်သည့်အချက်အလက်မျှ စုဆောင်းခြင်း သို့မဟုတ် သိမ်းဆည်းခြင်း မပြုပါ။"
+    "message": "JAM Vault သည် သင့်အတွေ့အကြုံကို တိုးတက်စေရန် မည်သည့်အိုင်ကွန် သို့မဟုတ် စကားဝှက်ပြောင်းရန် URL ကို အသုံးပြုသင့်သည်ကို ဖော်ထုတ်ရန် သိမ်းဆည်းထားသောလော့ဂ်အင် URI များကို အသုံးပြုမည်။ ဤဝန်ဆောင်မှုကို အသုံးပြုသောအခါ မည်သည့်အချက်အလက်မျှ စုဆောင်းခြင်း သို့မဟုတ် သိမ်းဆည်းခြင်း မပြုပါ။"
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "သင့်အသုံးပြုသူအမည်၊ စကားဝှက် သို့မဟုတ် အတည်ပြုကုဒ်ကို ကလစ်ဘုတ်သို့ကူးယူရန် အရာများဘေးတွင် လျင်မြန်သောကူးယူခလုတ် ၃ ခု ထည့်ပါ။"
@@ -8223,7 +8223,7 @@
     "message": "ဤစာမျက်နှာကို ကြည့်ရှုရန် သင့်တွင် ခွင့်ပြုချက်မရှိပါ။ အခြားအကောင့်ဖြင့် လော့ဂ်အင်ဝင်ရန် ကြိုးစားပါ။"
   },
   "wasmNotSupported": {
-    "message": "WebAssembly ကို သင့်ဘရောက်ဇာတွင် မပံ့ပိုးပါ သို့မဟုတ် ဖွင့်မထားပါ။ Bitwarden အက်ပ်ကို အသုံးပြုရန် WebAssembly လိုအပ်သည်။",
+    "message": "WebAssembly ကို သင့်ဘရောက်ဇာတွင် မပံ့ပိုးပါ သို့မဟုတ် ဖွင့်မထားပါ။ JAM Vault အက်ပ်ကို အသုံးပြုရန် WebAssembly လိုအပ်သည်။",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8326,7 +8326,7 @@
     "message": "အမှား − ဖွင့်၍မရပါ"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "သင့်အဖွဲ့အစည်းသည် Bitwarden သို့ လော့ဂ်အင်ဝင်ရန် မာစတာစကားဝှက်များကို အသုံးမပြုတော့ပါ။ ဆက်လုပ်ရန် အဖွဲ့အစည်းနှင့် ဒိုမိန်းကို အတည်ပြုပါ။"
+    "message": "သင့်အဖွဲ့အစည်းသည် JAM Vault သို့ လော့ဂ်အင်ဝင်ရန် မာစတာစကားဝှက်များကို အသုံးမပြုတော့ပါ။ ဆက်လုပ်ရန် အဖွဲ့အစည်းနှင့် ဒိုမိန်းကို အတည်ပြုပါ။"
   },
   "continueWithLogIn": {
     "message": "လော့ဂ်အင်ဖြင့် ဆက်လုပ်ပါ"
@@ -8412,7 +8412,7 @@
     "message": "သင့်အချိန်ကုန်ဆုံးမှုလုပ်ဆောင်ချက်ကို ပြောင်းရန် သော့ဖွင့်နည်းလမ်းတစ်ခု သတ်မှတ်ပါ"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "Bitwarden ဒက်စ်တော့အက်ပ်မှ စီမံသည်။ တည်းဖြတ်ရန် ဒက်စ်တော့အက်ပ်ကို ဖွင့်ပါ။"
+    "message": "JAM Vault ဒက်စ်တော့အက်ပ်မှ စီမံသည်။ တည်းဖြတ်ရန် ဒက်စ်တော့အက်ပ်ကို ဖွင့်ပါ။"
   },
   "percentageCompleted": {
     "message": "$PERCENT$% ပြီးစီးသည်",
@@ -8505,20 +8505,20 @@
     "message": "ကော်မာဖြင့် ခွဲခြားခြင်းဖြင့် အီးမေးလ်များစွာ ထည့်ပါ။"
   },
   "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
+    "message": "user@jamitd.co.uk , user@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
+    "message": "user@jamitd.co.uk, user@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "Bitwarden အက်ပ်များ ဒေါင်းလုဒ်လုပ်ရန်"
+    "message": "JAM Vault အက်ပ်များ ဒေါင်းလုဒ်လုပ်ရန်"
   },
   "emailProtected": {
     "message": "အီးမေးလ် ကာကွယ်ထားသည်"
   },
   "sendPasswordHelperText": {
     "message": "လူများသည် ဤ Send ကိုကြည့်ရန် စကားဝှက်ကို ထည့်ရန် လိုအပ်မည်",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "အသုံးပြုသူအတည်ပြုခြင်း မအောင်မြင်ပါ။"
@@ -8530,7 +8530,7 @@
     "message": "Synchronize unlock with desktop"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "The Bitwarden browser extension and desktop app lock and unlock together. Biometrics will be used if available."
+    "message": "The JAM Vault browser extension and desktop app lock and unlock together. Biometrics will be used if available."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "ဤစက်ပစ္စည်းကို မမှတ်ထားရန် သင်ရွေးချယ်ခဲ့သောကြောင့် မျှဝေထားသောသော့ဖွင့်ခြင်း မရနိုင်ပါ။ ဤဆက်တင်ကို ဖွင့်ရန် ထပ်မံလော့ဂ်အင်ဝင်ရန် ကြိုးစားပါ။"
@@ -8539,13 +8539,13 @@
     "message": "ခွင့်ပြုချက်အသစ် လိုအပ်သည်"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "မျှဝေထားသောသော့ဖွင့်ခြင်းကို အသုံးပြုရန် Bitwarden သည် ဒက်စ်တော့အက်ပ်နှင့် ဆက်သွယ်ရန် ခွင့်ပြုချက် လိုအပ်သည်။ သင်ဆက်လုပ်သောအခါ သင့်ဘရောက်ဇာက အတည်ပြုရန် မေးမည်။"
+    "message": "မျှဝေထားသောသော့ဖွင့်ခြင်းကို အသုံးပြုရန် JAM Vault သည် ဒက်စ်တော့အက်ပ်နှင့် ဆက်သွယ်ရန် ခွင့်ပြုချက် လိုအပ်သည်။ သင်ဆက်လုပ်သောအခါ သင့်ဘရောက်ဇာက အတည်ပြုရန် မေးမည်။"
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "Bitwarden သည် သော့ခတ်ပြီး ပြန်လည်စတင်မည်။ သင်အတည်ပြုပြီးနောက် တိုးချဲ့မှု ပြန်လည်စတင်မည်ဖြစ်ပြီး သင့်သေတ္တာကို သော့ခတ်မည်။"
+    "message": "JAM Vault သည် သော့ခတ်ပြီး ပြန်လည်စတင်မည်။ သင်အတည်ပြုပြီးနောက် တိုးချဲ့မှု ပြန်လည်စတင်မည်ဖြစ်ပြီး သင့်သေတ္တာကို သော့ခတ်မည်။"
   },
   "biometricPermissionDesc": {
-    "message": "ဇီဝမက်ထရစ်သော့ဖွင့်ခြင်းကို အသုံးပြုရန် Bitwarden သည် ဒက်စ်တော့အက်ပ်နှင့် ဆက်သွယ်ရန် ခွင့်ပြုချက် လိုအပ်သည်။ သင်ဆက်လုပ်သောအခါ သင့်ဘရောက်ဇာက အတည်ပြုရန် မေးမည်။"
+    "message": "ဇီဝမက်ထရစ်သော့ဖွင့်ခြင်းကို အသုံးပြုရန် JAM Vault သည် ဒက်စ်တော့အက်ပ်နှင့် ဆက်သွယ်ရန် ခွင့်ပြုချက် လိုအပ်သည်။ သင်ဆက်လုပ်သောအခါ သင့်ဘရောက်ဇာက အတည်ပြုရန် မေးမည်။"
   },
   "enterMonth": {
     "message": "လ ထည့်ပါ။"
@@ -8668,7 +8668,7 @@
   },
   "sendCreated": {
     "message": "Send ဖန်တီးပြီးပါပြီ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "ထည့်သွင်းမှုသည် နံပါတ်ဖြစ်ရပါမည်"
@@ -8703,26 +8703,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "သင့်အဖွဲ့အစည်း၏ Send မူဝါဒနှင့် မကိုက်ညီပါ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "ဤ Send ကို တည်းဖြတ်ရန် မိတ္တူကူးပါ။ ဤ Send သည် သတ်မှတ်ထားသောဖျက်ရက်စွဲတွင် သက်တမ်းကုန်ဆုံးနိုင်ပါက မည်သည့်လုပ်ဆောင်ချက်မျှ မလိုအပ်ပါ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "မိတ္တူကူးရန်"
   },
   "orgDoesNotAllowTextSends": {
     "message": "သင့်အဖွဲ့အစည်းအတွက် စာသား Send များကို ခွင့်မပြုပါ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "သင့်အဖွဲ့အစည်းအတွက် ဖိုင် Send များကို ခွင့်မပြုပါ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "ဤ Send သည် သတ်မှတ်ထားသောဖျက်ရက်စွဲတွင် အလိုအလျောက်သက်တမ်းကုန်ဆုံးမည်",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollectionV2": {
     "message": "You cannot import items into My items that are part of multiple collections"
@@ -9048,15 +9048,15 @@
     "message": "Unable to determine item ID"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden has a new look",
+    "message": "JAM Vault has a new look",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Better experience, same trusted security. The Bitwarden vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
+    "message": "Better experience, same trusted security. The JAM Vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "A preview of the redesigned Bitwarden vault.",
+    "message": "A preview of the redesigned JAM Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {
@@ -9144,7 +9144,7 @@
   },
   "fillLoginPopUpPromptsUseBrowserInstead": {
     "message": "Use browser instead",
-    "description": "Button that closes the Bitwarden window and shows the browser's own login pop-up prompt instead"
+    "description": "Button that closes the JAM Vault window and shows the browser's own login pop-up prompt instead"
   },
   "vaultItem": {
     "message": "Vault item"
@@ -9592,7 +9592,7 @@
   },
   "itemSendDeletedItemCalloutBody": {
     "message": "The item in this Send has been deleted, so the share link no longer works. This Send will be removed automatically in a few minutes.",
-    "description": "The body of the callout shown when an item-type Send's item has been deleted. 'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "The body of the callout shown when an item-type Send's item has been deleted. 'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "cancelAnytime": {
     "message": "Cancel anytime",

@@ -53,11 +53,11 @@ const WindowEventHandlingDelay = 100;
 
 /**
  * Every path prefix a Bitwarden snap's real binary can sit under — one per snap name per snapd
- * mount root, e.g. `/snap/bitwarden/` and `/var/lib/snapd/snap/bitwarden-beta/`. See
+ * mount root, e.g. `/snap/jamvault/` and `/var/lib/snapd/snap/jamvault-beta/`. See
  * {@link SNAP_MOUNT_DIRS} for why there is more than one root.
  *
  * The trailing slash matters: without it, `bitwarden` would also match a hypothetical
- * `bitwarden-evil` snap. (The cgroup check below guards the same edge with `(?![\w-])`.)
+ * `jamvault-evil` snap. (The cgroup check below guards the same edge with `(?![\w-])`.)
  */
 const SNAP_EXEC_PATH_PREFIXES = SNAP_MOUNT_DIRS.flatMap((dir) =>
   SNAP_STORE_NAMES.map((name) => `${dir}/${name}/`),
@@ -679,7 +679,7 @@ export class WindowMain {
       case "light":
         return "#ededed";
       case "dark":
-        return "#15181e";
+        return "#1c1b1c";
     }
   }
 

@@ -116,7 +116,7 @@ fn cache_dir_name() -> String {
         }
     }
 
-    "com.bitwarden.desktop".to_owned()
+    "uk.co.jamitd.jamvault.desktop".to_owned()
 }
 
 /// The main path to the IPC socket.

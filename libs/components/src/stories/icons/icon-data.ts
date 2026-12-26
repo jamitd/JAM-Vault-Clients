@@ -454,7 +454,7 @@ const miscObjects = [
   },
   {
     id: "bwi-shield",
-    usage: "Indicates the Bitwarden brand or Bitwarden-branded elements.",
+    usage: "Indicates the JAM Vault brand or JAM Vault-branded elements.",
   },
   {
     id: "bwi-sliders",

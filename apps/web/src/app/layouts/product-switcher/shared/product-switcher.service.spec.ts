@@ -111,22 +111,13 @@ describe("ProductSwitcherService", () => {
     });
 
     describe("Secret Manager", () => {
-      it("is included in other when there are no organizations with SM", async () => {
+      it("is not advertised when there are no organizations with SM", async () => {
         initiateService();
 
         const products = await firstValueFrom(service.products$);
 
-        expect(products.other.find((p) => p.name === "Secrets Manager")).toBeDefined();
-      });
-
-      it("overrides the other section name", async () => {
-        initiateService();
-
-        const products = await firstValueFrom(service.products$);
-
-        expect(
-          products.other.find((p) => p.name === "Secrets Manager")!.otherProductOverrides!.name,
-        ).toBe("getSecretsManager");
+        expect(products.bento.find((p) => p.name === "Secrets Manager")).toBeUndefined();
+        expect(products.other.find((p) => p.name === "Secrets Manager")).toBeUndefined();
       });
 
       it("is included in bento when there is an organization with SM", async () => {
@@ -196,13 +187,16 @@ describe("ProductSwitcherService", () => {
     });
 
     it("marks Secret Manager as active", async () => {
+      organizationService.organizations$.mockReturnValue(
+        of([{ id: "1234", canAccessSecretsManager: true, enabled: true }] as Organization[]),
+      );
       router.url = "/sm/";
 
       initiateService();
 
       const products = await firstValueFrom(service.products$);
 
-      const { isActive } = products.other.find((p) => p.name === "Secrets Manager")!;
+      const { isActive } = products.bento.find((p) => p.name === "Secrets Manager")!;
 
       expect(isActive).toBe(true);
     });

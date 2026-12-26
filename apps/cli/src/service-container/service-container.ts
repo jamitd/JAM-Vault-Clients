@@ -418,13 +418,13 @@ export class ServiceContainer {
     } else if (process.env.BITWARDENCLI_APPDATA_DIR) {
       p = path.resolve(process.env.BITWARDENCLI_APPDATA_DIR);
     } else if (process.platform === "darwin") {
-      p = path.join(process.env.HOME ?? "", "Library/Application Support/Bitwarden CLI");
+      p = path.join(process.env.HOME ?? "", "Library/Application Support/JAM Vault CLI");
     } else if (process.platform === "win32") {
-      p = path.join(process.env.APPDATA ?? "", "Bitwarden CLI");
+      p = path.join(process.env.APPDATA ?? "", "JAM Vault CLI");
     } else if (process.env.XDG_CONFIG_HOME) {
-      p = path.join(process.env.XDG_CONFIG_HOME, "Bitwarden CLI");
+      p = path.join(process.env.XDG_CONFIG_HOME, "JAM Vault CLI");
     } else {
-      p = path.join(process.env.HOME ?? "", ".config/Bitwarden CLI");
+      p = path.join(process.env.HOME ?? "", ".config/JAM Vault CLI");
     }
 
     // CliLogoutService depends on services that themselves need a LogoutService, so those
@@ -1297,9 +1297,9 @@ export class ServiceContainer {
   private async connectToDesktop(): Promise<void> {
     try {
       const desktopVersion = await this.ipcService.verifyDesktopConnection();
-      this.logService.info(`[IPC] Connected to Bitwarden Desktop ${desktopVersion}`);
+      this.logService.info(`[IPC] Connected to JAM Vault Desktop ${desktopVersion}`);
     } catch (error) {
-      this.logService.info("[IPC] Could not connect to Bitwarden Desktop", error);
+      this.logService.info("[IPC] Could not connect to JAM Vault Desktop", error);
     }
   }
 

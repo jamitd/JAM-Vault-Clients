@@ -17,7 +17,7 @@ export class ShowQuickCopyActionsDetailsPopoverComponent {
   openLearnMore(e: Event) {
     e.preventDefault();
     this.platformUtilService.launchUri(
-      "https://bitwarden.com/help/auto-fill-browser/#copy-credentials",
+      "https://jamitd.co.uk/help/auto-fill-browser/#copy-credentials",
     );
   }
 }

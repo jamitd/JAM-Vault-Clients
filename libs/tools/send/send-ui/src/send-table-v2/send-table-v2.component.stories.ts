@@ -136,7 +136,7 @@ function decorators() {
         {
           provide: EnvironmentService,
           useValue: {
-            environment$: of({ getSendUrl: () => "https://vault.bitwarden.com/#/send/" }),
+            environment$: of({ getSendUrl: () => "https://vault.jamitd.co.uk/#/send/" }),
           },
         },
         { provide: PlatformUtilsService, useValue: { copyToClipboard: () => {} } },

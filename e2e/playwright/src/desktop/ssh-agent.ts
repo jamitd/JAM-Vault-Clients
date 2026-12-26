@@ -65,7 +65,7 @@ export class SshApproval {
 
 /**
  * Desktop `test` with the SSH agent's socket at `agentSocket` instead of the
- * user's `~/.bitwarden-ssh-agent.sock`.
+ * user's `~/.jamvault-ssh-agent.sock`.
  */
 export const test = desktopTest.extend<{
   agentSocket: string;
