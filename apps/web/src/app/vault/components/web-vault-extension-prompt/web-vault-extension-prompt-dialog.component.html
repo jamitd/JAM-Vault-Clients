@@ -31,7 +31,7 @@
           <bit-icon name="bwi-external-link" class="tw-ml-[0.42rem]"></bit-icon>
         </a>
       } @else {
-        <button bitButton buttonType="primary" type="button" disabled>
+        <button bitButton buttonType="primary" type="button" [disabled]="true">
           {{ "comingSoon" | i18n }}
         </button>
       }

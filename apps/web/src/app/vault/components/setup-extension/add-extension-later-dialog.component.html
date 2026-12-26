@@ -20,7 +20,7 @@
         {{ "getTheExtension" | i18n }}
       </a>
     } @else {
-      <button bitButton buttonType="primary" type="button" disabled>
+      <button bitButton buttonType="primary" type="button" [disabled]="true">
         {{ "comingSoon" | i18n }}
       </button>
     }
