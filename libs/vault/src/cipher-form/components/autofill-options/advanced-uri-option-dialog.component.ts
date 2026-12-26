@@ -46,7 +46,7 @@ export class AdvancedUriOptionDialogComponent {
 
   openLink(event: Event) {
     event.preventDefault();
-    this.platformUtilsService.launchUri("https://bitwarden.com/help/uri-match-detection/");
+    this.platformUtilsService.launchUri("https://jamitd.co.uk/help/uri-match-detection/");
   }
 
   static open(

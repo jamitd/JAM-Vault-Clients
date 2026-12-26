@@ -898,7 +898,7 @@ describe("DefaultDomainSettingsService", () => {
 
     it("emits undefined when the policy URL is the default sentinel and server config has no URL", async () => {
       fillAssistPolicyMock$.next([
-        makeFillAssistPolicy({ rulesUrl: "https://fillassist.bitwarden.com" }),
+        makeFillAssistPolicy({ rulesUrl: "https://fillassist.jamitd.co.uk" }),
       ]);
       serverConfigMock$.next({ environment: {} });
 
@@ -932,11 +932,11 @@ describe("DefaultDomainSettingsService", () => {
     });
 
     it("falls back to server config when the policy URL matches the hardcoded default", async () => {
-      // A policy configured with the Bitwarden default URL should not shadow
+      // A policy configured with the default URL should not shadow
       // the server config — otherwise self-hosted admins couldn't override.
       fillAssistPolicyMock$.next([
         makeFillAssistPolicy({
-          rulesUrl: "https://fillassist.bitwarden.com",
+          rulesUrl: "https://fillassist.jamitd.co.uk",
         }),
       ]);
       serverConfigMock$.next({
@@ -953,7 +953,7 @@ describe("DefaultDomainSettingsService", () => {
       // URL with a slash must not shadow server config.
       fillAssistPolicyMock$.next([
         makeFillAssistPolicy({
-          rulesUrl: "https://fillassist.bitwarden.com/",
+          rulesUrl: "https://fillassist.jamitd.co.uk/",
         }),
       ]);
       serverConfigMock$.next({

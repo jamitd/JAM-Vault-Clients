@@ -10,7 +10,7 @@ import {
 } from "./common";
 import { buildDataString, parseWebauthnJson } from "./common-webauthn";
 
-const mobileCallbackUri = "bitwarden://webauthn-callback";
+const mobileCallbackUri = "jamvault://webauthn-callback";
 
 /**
  * Determines the callback URI for mobile deep-link return.

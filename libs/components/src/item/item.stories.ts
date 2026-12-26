@@ -148,9 +148,9 @@ export const ContentSlots: Story = {
             text="Foo"
             size="lg"
           ></bit-avatar>
-          foo&#64;bitwarden.com
+          foo&#64;jamitd.co.uk
           <ng-container slot="secondary">
-            <div>Bitwarden.com</div>
+            <div>JAM Vault.com</div>
             <div><em>locked</em></div>
           </ng-container>
           <i slot="end" class="bwi bwi-lock" aria-hidden="true"></i>

@@ -137,7 +137,7 @@ export class Main {
     if (process.env.BITWARDEN_APPDATA_DIR != null) {
       appDataPath = process.env.BITWARDEN_APPDATA_DIR;
     } else if (process.platform === "win32" && process.env.PORTABLE_EXECUTABLE_DIR != null) {
-      appDataPath = path.join(process.env.PORTABLE_EXECUTABLE_DIR, "bitwarden-appdata");
+      appDataPath = path.join(process.env.PORTABLE_EXECUTABLE_DIR, "jamvault-appdata");
     } else if (process.platform === "linux" && process.env.SNAP_USER_DATA != null) {
       appDataPath = path.join(process.env.SNAP_USER_DATA, "appdata");
     }
@@ -519,15 +519,15 @@ export class Main {
           this.logService.error("Error while starting the native messaging server:", err);
         }
 
-        app.removeAsDefaultProtocolClient("bitwarden");
+        app.removeAsDefaultProtocolClient("jamvault");
         if (process.env.NODE_ENV === "development" && process.platform === "win32") {
           // Fix development build on Windows requiring a different protocol client
-          app.setAsDefaultProtocolClient("bitwarden", process.execPath, [
+          app.setAsDefaultProtocolClient("jamvault", process.execPath, [
             process.argv[1],
             path.resolve(process.argv[2]),
           ]);
         } else {
-          app.setAsDefaultProtocolClient("bitwarden");
+          app.setAsDefaultProtocolClient("jamvault");
         }
 
         // Process protocol for macOS
@@ -552,7 +552,7 @@ export class Main {
 
   private processDeepLink(argv: string[]): void {
     argv
-      .filter((s) => s.indexOf("bitwarden://") === 0)
+      .filter((s) => s.indexOf("jamvault://") === 0)
       .forEach((s) => {
         this.messagingService.send("deepLink", { urlString: s });
       });

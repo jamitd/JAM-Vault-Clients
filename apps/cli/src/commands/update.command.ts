@@ -5,8 +5,9 @@ import { Response } from "../models/response";
 import { MessageResponse } from "../models/response/message.response";
 import { CliLicenseType } from "../platform/cli-license-type";
 
-const CLIENTS_RELEASE_LIST_ENDPOINT = "https://api.github.com/repos/bitwarden/clients/releases";
-const DEFAULT_DOWNLOAD_URL = "https://github.com/bitwarden/clients/releases";
+const CLIENTS_RELEASE_LIST_ENDPOINT =
+  "https://api.github.com/repos/jamitd/JAM-Vault-Clients/releases";
+const DEFAULT_DOWNLOAD_URL = "https://github.com/jamitd/JAM-Vault-Clients/releases";
 const UPDATE_COMMAND = "npm install -g @bitwarden/cli";
 const CLI_TAG_PREFIX = "cli-v";
 

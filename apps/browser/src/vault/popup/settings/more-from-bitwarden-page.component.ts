@@ -79,7 +79,7 @@ export class MoreFromBitwardenPageComponent {
       acceptButtonText: { key: "continue" },
     });
     if (confirmed) {
-      await BrowserApi.createNewTab("https://bitwarden.com/products/business/");
+      await BrowserApi.createNewTab("https://jamitd.co.uk/products/business/");
     }
   }
 
@@ -91,31 +91,7 @@ export class MoreFromBitwardenPageComponent {
       acceptButtonText: { key: "continue" },
     });
     if (confirmed) {
-      await BrowserApi.createNewTab("https://bitwarden.com/products/authenticator");
-    }
-  }
-
-  async openSecretsManagerPage() {
-    const confirmed = await this.dialogService.openSimpleDialog({
-      title: { key: "continueToBitwardenDotCom" },
-      content: { key: "continueToSecretsManagerPageDesc" },
-      type: "info",
-      acceptButtonText: { key: "continue" },
-    });
-    if (confirmed) {
-      await BrowserApi.createNewTab("https://bitwarden.com/products/secrets-manager");
-    }
-  }
-
-  async openPasswordlessDotDevPage() {
-    const confirmed = await this.dialogService.openSimpleDialog({
-      title: { key: "continueToBitwardenDotCom" },
-      content: { key: "continueToPasswordlessDotDevPageDesc" },
-      type: "info",
-      acceptButtonText: { key: "continue" },
-    });
-    if (confirmed) {
-      await BrowserApi.createNewTab("https://bitwarden.com/products/passwordless");
+      await BrowserApi.createNewTab("https://jamitd.co.uk/products/authenticator");
     }
   }
 }

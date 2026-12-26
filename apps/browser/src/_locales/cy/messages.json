@@ -1,16 +1,16 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "JAM Vault"
   },
   "appLogoLabel": {
-    "message": "Logo Bitwarden"
+    "message": "Logo JAM Vault"
   },
   "extName": {
-    "message": "Rheolydd cyfrineiriau Bitwarden",
+    "message": "Rheolydd cyfrineiriau JAM Vault",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Rheolwr Cyfrinair Bitwarden Beta",
+    "message": "Rheolwr Cyfrinair JAM Vault Beta",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDescV2": {
@@ -27,13 +27,13 @@
     "message": "Creu cyfrif"
   },
   "welcomeToBitwarden": {
-    "message": "Welcome to Bitwarden"
+    "message": "Welcome to JAM Vault"
   },
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
   "newToBitwarden": {
-    "message": "Newydd i Bitwarden?"
+    "message": "Newydd i JAM Vault?"
   },
   "logInWithPasskey": {
     "message": "Mewngofnodi gyda phasgwd"
@@ -330,19 +330,19 @@
     "message": "Parhau i'r ap gwe?"
   },
   "continueToWebAppDesc": {
-    "message": "Archwiliwch fwy o nodweddion eich cyfrif Bitwarden ar yr ap gwe."
+    "message": "Archwiliwch fwy o nodweddion eich cyfrif JAM Vault ar yr ap gwe."
   },
   "continueToHelpCenter": {
     "message": "Parhau i'r ganolfan gymorth?"
   },
   "continueToHelpCenterDesc": {
-    "message": "Dysgwch fwy am sut i ddefnyddio Bitwarden ar y Ganolfan Gymorth."
+    "message": "Dysgwch fwy am sut i ddefnyddio JAM Vault ar y Ganolfan Gymorth."
   },
   "continueToBrowserExtensionStore": {
     "message": "Parhau i siop estyniadau'r porwr?"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "Helpwch eraill i ddarganfod a yw Bitwarden yn addas iddynt. Ewch i siop estyniadau eich porwr a gadael sgôr nawr."
+    "message": "Helpwch eraill i ddarganfod a yw JAM Vault yn addas iddynt. Ewch i siop estyniadau eich porwr a gadael sgôr nawr."
   },
   "fingerprintPhrase": {
     "message": "Ymadrodd unigryw",
@@ -359,43 +359,43 @@
     "message": "Allgofnodi"
   },
   "aboutBitwarden": {
-    "message": "Ynghylch Bitwarden"
+    "message": "Ynghylch JAM Vault"
   },
   "about": {
     "message": "Ynghylch"
   },
   "moreFromBitwarden": {
-    "message": "Mwy gan Bitwarden"
+    "message": "Mwy gan JAM Vault"
   },
   "continueToBitwardenDotCom": {
-    "message": "Parhau i bitwarden.com?"
+    "message": "Parhau i jamitd.co.uk?"
   },
   "bitwardenForBusiness": {
-    "message": "Bitwarden ar gyfer Busnes"
+    "message": "JAM Vault ar gyfer Busnes"
   },
   "bitwardenAuthenticator": {
-    "message": "Dilysydd Bitwarden"
+    "message": "Dilysydd JAM Vault"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "Mae Bitwarden Authenticator yn gadael i chi storio allweddi dilysu a chynhyrchu codau TOTP ar gyfer llif dilysu 2 gam. Dysgwch fwy ar wefan bitwarden.com"
+    "message": "Mae JAM Vault Authenticator yn gadael i chi storio allweddi dilysu a chynhyrchu codau TOTP ar gyfer llif dilysu 2 gam. Dysgwch fwy ar wefan jamitd.co.uk"
   },
   "bitwardenSecretsManager": {
-    "message": "Rheolydd Cyfrinachau Bitwarden"
+    "message": "Rheolydd Cyfrinachau JAM Vault"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "Gallwch storio, rheoli a rhannu cyfrinachau datblygwyr yn ddiogel gyda Rheolydd Cyfrinachau Bitwarden. Dysgwch fwy ar wefan bitwarden.com."
+    "message": "Gallwch storio, rheoli a rhannu cyfrinachau datblygwyr yn ddiogel gyda Rheolydd Cyfrinachau JAM Vault. Dysgwch fwy ar wefan jamitd.co.uk."
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Crëwch brofiadau mewngofnodi llyfn a diogel heb gyfrineiriau traddodiadol gyda Passwordless.dev. Dysgwch fwy ar wefan bitwarden.com."
+    "message": "Crëwch brofiadau mewngofnodi llyfn a diogel heb gyfrineiriau traddodiadol gyda Passwordless.dev. Dysgwch fwy ar wefan jamitd.co.uk."
   },
   "freeBitwardenFamilies": {
-    "message": "Bitwarden Families Am Ddim"
+    "message": "JAM Vault Families Am Ddim"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "Rydych yn gymwys ar gyfer Bitwarden Families Am Ddim. Defnyddiwch y cynnig hwn heddiw yn yr ap gwe."
+    "message": "Rydych yn gymwys ar gyfer JAM Vault Families Am Ddim. Defnyddiwch y cynnig hwn heddiw yn yr ap gwe."
   },
   "version": {
     "message": "Fersiwn"
@@ -475,13 +475,13 @@
     "message": "Cymorth ac adborth"
   },
   "helpCenter": {
-    "message": "Canolfan gymorth Bitwarden"
+    "message": "Canolfan gymorth JAM Vault"
   },
   "communityForums": {
-    "message": "Archwiliwch fforymau cymuned Bitwarden"
+    "message": "Archwiliwch fforymau cymuned JAM Vault"
   },
   "contactSupport": {
-    "message": "Cysylltu â chymorth Bitwarden"
+    "message": "Cysylltu â chymorth JAM Vault"
   },
   "sync": {
     "message": "Cysoni"
@@ -503,7 +503,7 @@
     "message": "Cynhyrchu cyfrineiriau cryf ac unigryw ar gyfer eich cyfrifon yn awtomatig."
   },
   "bitWebVaultApp": {
-    "message": "Ap gwe Bitwarden"
+    "message": "Ap gwe JAM Vault"
   },
   "select": {
     "message": "Dewis"
@@ -899,8 +899,8 @@
     "message": "Lawrlwythwch yna rhannwch yr adroddiad diagnostig gyda"
   },
   "bitwardenSupport": {
-    "message": "Cymorth Bitwarden",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "Cymorth JAM Vault",
+    "description": "Link text following the troubleshooting description sentence. 'JAM Vault' should not be translated."
   },
   "download": {
     "message": "Lawrlwytho"
@@ -941,7 +941,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
@@ -953,7 +953,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.jamitd.co.uk"
       }
     }
   },
@@ -1116,10 +1116,10 @@
     "message": "Gwnewch ddilysu 2 gam yn ddi-dor"
   },
   "totpHelper": {
-    "message": "Gall Bitwarden storio a llenwi codau dilysu 2 gam. Copïwch a gludwch yr allwedd i'r maes hwn."
+    "message": "Gall JAM Vault storio a llenwi codau dilysu 2 gam. Copïwch a gludwch yr allwedd i'r maes hwn."
   },
   "totpHelperWithCapture": {
-    "message": "Gall Bitwarden storio a llenwi codau dilysu 2 gam. Dewiswch yr eicon camera i dynnu sgrinlun o god QR dilysu'r wefan hon, neu copïwch a gludwch yr allwedd i'r maes hwn."
+    "message": "Gall JAM Vault storio a llenwi codau dilysu 2 gam. Dewiswch yr eicon camera i dynnu sgrinlun o god QR dilysu'r wefan hon, neu copïwch a gludwch yr allwedd i'r maes hwn."
   },
   "learnMoreAboutAuthenticators": {
     "message": "Dysgwch fwy am ddilyswyr"
@@ -1206,10 +1206,10 @@
     "message": "Rhowch enw."
   },
   "twoStepLoginConfirmation": {
-    "message": "Mae mewngofnodi 2 gam yn gwneud eich cyfrif yn fwy diogel trwy ei gwneud yn ofynnol i chi ddilysu eich mewngofnodi â dyfais arall fel allwedd diogelwch, ap dilysu, SMS, galwad ffôn, neu e-bost. Gellir gosod mewngofnodi 2 gam ar gist we bitwarden.com. Ydych chi am ymweld â'r wefan nawr?"
+    "message": "Mae mewngofnodi 2 gam yn gwneud eich cyfrif yn fwy diogel trwy ei gwneud yn ofynnol i chi ddilysu eich mewngofnodi â dyfais arall fel allwedd diogelwch, ap dilysu, SMS, galwad ffôn, neu e-bost. Gellir gosod mewngofnodi 2 gam ar gist we jamitd.co.uk. Ydych chi am ymweld â'r wefan nawr?"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "Gwnewch eich cyfrif yn fwy diogel trwy osod mewngofnodi 2 gam yn ap gwe Bitwarden."
+    "message": "Gwnewch eich cyfrif yn fwy diogel trwy osod mewngofnodi 2 gam yn ap gwe JAM Vault."
   },
   "twoStepLoginConfirmationTitle": {
     "message": "Parhau i'r ap gwe?"
@@ -1260,7 +1260,7 @@
   },
   "addDomain": {
     "message": "Ychwanegu parth",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'jamitd.co.uk') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "Eitem wedi'i hychwanegu"
@@ -1368,7 +1368,7 @@
     "message": "Neidio i'r gosodiad"
   },
   "notificationAddDesc": {
-    "message": "A ddylai Bitwarden gofio'r cyfrinair hwn i chi?"
+    "message": "A ddylai JAM Vault gofio'r cyfrinair hwn i chi?"
   },
   "notificationAddSave": {
     "message": "Cadw"
@@ -1404,11 +1404,11 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "wedi'i gadw i Bitwarden.",
+    "message": "wedi'i gadw i JAM Vault.",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "wedi'i ddiweddaru yn Bitwarden.",
+    "message": "wedi'i ddiweddaru yn JAM Vault.",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -1506,13 +1506,13 @@
     "message": "Gofyn i gadw pasgwd newydd neu fewngofnodi â phasgwd sydd wedi'u storio yn eich cist. Yn berthnasol i bob cyfrif sydd wedi mewngofnodi."
   },
   "notificationChangeDesc": {
-    "message": "Ydych chi am ddiweddaru'r cyfrinair hwn yn Bitwarden?"
+    "message": "Ydych chi am ddiweddaru'r cyfrinair hwn yn JAM Vault?"
   },
   "notificationChangeSave": {
     "message": "Diweddaru"
   },
   "notificationUnlockDesc": {
-    "message": "Datglowch eich cist Bitwarden i gwblhau'r cais llenwi awtomatig."
+    "message": "Datglowch eich cist JAM Vault i gwblhau'r cais llenwi awtomatig."
   },
   "notificationUnlock": {
     "message": "Datgloi"
@@ -1536,7 +1536,7 @@
     "message": "Autofill now works on more sites"
   },
   "fillAssistDefaultOnDialogBody": {
-    "message": "Fill assist is now on. It uses rules built for popular sites' login pages to help Bitwarden autofill more reliably. You can turn it off anytime in Settings."
+    "message": "Fill assist is now on. It uses rules built for popular sites' login pages to help JAM Vault autofill more reliably. You can turn it off anytime in Settings."
   },
   "goToSettings": {
     "message": "Go to Settings"
@@ -1813,10 +1813,10 @@
     "message": "Bydd y cyfrinair hwn yn cael ei ddefnyddio i allforio a mewngludo'r ffeil hon"
   },
   "accountRestrictedOptionDescription": {
-    "message": "Defnyddiwch allwedd cryptio eich cyfrif, sy'n deillio o enw defnyddiwr a Phrif Gyfrinair eich cyfrif, i amgryptio'r allforiad a chyfyngu mewngludo i'r cyfrif Bitwarden cyfredol yn unig."
+    "message": "Defnyddiwch allwedd cryptio eich cyfrif, sy'n deillio o enw defnyddiwr a Phrif Gyfrinair eich cyfrif, i amgryptio'r allforiad a chyfyngu mewngludo i'r cyfrif JAM Vault cyfredol yn unig."
   },
   "passwordProtectedOptionDescription": {
-    "message": "Gosodwch gyfrinair ffeil i amgryptio'r allforiad a'i fewngludo i unrhyw gyfrif Bitwarden gan ddefnyddio'r cyfrinair ar gyfer dadgryptio."
+    "message": "Gosodwch gyfrinair ffeil i amgryptio'r allforiad a'i fewngludo i unrhyw gyfrif JAM Vault gan ddefnyddio'r cyfrinair ar gyfer dadgryptio."
   },
   "exportTypeHeading": {
     "message": "Math o allforiad"
@@ -1849,7 +1849,7 @@
     "message": "Mae'r allforiad hwn yn amgryptio'ch data gan ddefnyddio allwedd cryptio eich cyfrif. Os byddwch byth yn cylchdroi allwedd cryptio eich cyfrif, dylech allforio eto oherwydd ni fyddwch yn gallu dadgryptio'r ffeil allforio hon."
   },
   "encExportAccountWarningDesc": {
-    "message": "Mae allweddi cryptio cyfrif yn unigryw i bob cyfrif defnyddiwr Bitwarden, felly ni allwch fewngludo allforiad wedi'i amgryptio i gyfrif gwahanol."
+    "message": "Mae allweddi cryptio cyfrif yn unigryw i bob cyfrif defnyddiwr JAM Vault, felly ni allwch fewngludo allforiad wedi'i amgryptio i gyfrif gwahanol."
   },
   "exportMasterPassword": {
     "message": "Rhowch eich prif gyfrinair i allforio data eich cist."
@@ -1873,7 +1873,7 @@
     "message": "Ychwanegu ffolder a rennir"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "Mae Bitwarden ar gyfer Busnes yn gadael i chi rannu eitemau eich cist ag eraill trwy ddefnyddio sefydliad. Dysgwch fwy ar wefan bitwarden.com."
+    "message": "Mae JAM Vault ar gyfer Busnes yn gadael i chi rannu eitemau eich cist ag eraill trwy ddefnyddio sefydliad. Dysgwch fwy ar wefan jamitd.co.uk."
   },
   "movedItemToOrg": {
     "message": "Symudwyd $ITEMNAME$ i $ORGNAME$",
@@ -2033,7 +2033,7 @@
     "message": "Rheoli'ch aelodaeth"
   },
   "premiumManageAlert": {
-    "message": "Gallwch reoli eich aelodaeth ar gist we bitwarden.com. Ydych chi am ymweld â'r wefan nawr?"
+    "message": "Gallwch reoli eich aelodaeth ar gist we jamitd.co.uk. Ydych chi am ymweld â'r wefan nawr?"
   },
   "premiumRefresh": {
     "message": "Adnewyddu'ch aelodaeth"
@@ -2081,7 +2081,7 @@
     "message": "Prynu aelodaeth uwch"
   },
   "premiumPurchaseAlertV2": {
-    "message": "Gallwch brynu Premium o osodiadau eich cyfrif ar ap gwe Bitwarden."
+    "message": "Gallwch brynu Premium o osodiadau eich cyfrif ar ap gwe JAM Vault."
   },
   "premiumFeatures": {
     "message": "Uwchraddiwch i Premium a derbyn:"
@@ -2187,8 +2187,8 @@
     "message": "Ap dilysu"
   },
   "authenticatorAppDescV2": {
-    "message": "Rhowch god a gynhyrchwyd gan ap dilysu fel Bitwarden Authenticator.",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "Rhowch god a gynhyrchwyd gan ap dilysu fel JAM Vault Authenticator.",
+    "description": "'JAM Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Allwedd Diogelwch Yubico OTP"
@@ -2220,7 +2220,7 @@
     "message": "Amgylchedd hunangynhaliol"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Nodwch URL sylfaen eich gosodiad Bitwarden a gynhelir ar y safle. Enghraifft: https://bitwarden.company.com"
+    "message": "Nodwch URL sylfaen eich gosodiad JAM Vault a gynhelir ar y safle. Enghraifft: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Ar gyfer ffurfweddiad uwch, gallwch nodi URL sylfaen pob gwasanaeth yn annibynnol."
@@ -2273,7 +2273,7 @@
     "message": "Darganfod awgrymiadau llenwi awtomatig yn hawdd"
   },
   "autofillSpotlightDesc": {
-    "message": "Diffoddwch osodiadau llenwi awtomatig eich porwr, fel nad ydynt yn gwrthdaro â Bitwarden."
+    "message": "Diffoddwch osodiadau llenwi awtomatig eich porwr, fel nad ydynt yn gwrthdaro â JAM Vault."
   },
   "turnOffBrowserAutofill": {
     "message": "Diffodd llenwi awtomatig $BROWSER$",
@@ -2333,7 +2333,7 @@
     "message": "Filter suggestions by entered field values"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "Sut mae Bitwarden yn diogelu eich data rhag gwe-rwydo?"
+    "message": "Sut mae JAM Vault yn diogelu eich data rhag gwe-rwydo?"
   },
   "currentWebsite": {
     "message": "Gwefan gyfredol"
@@ -3281,7 +3281,7 @@
     "message": "Prif gyfrinair gwan"
   },
   "weakMasterPasswordDesc": {
-    "message": "Mae'r prif gyfrinair rydych chi wedi'i ddewis yn wan. Dylech ddefnyddio prif gyfrinair (neu gyfrinymadrodd) cryf i amddiffyn eich cyfrif Bitwarden. Ydych chi'n siŵr eich bod am ddefnyddio'r prif gyfrinair hwn?"
+    "message": "Mae'r prif gyfrinair rydych chi wedi'i ddewis yn wan. Dylech ddefnyddio prif gyfrinair (neu gyfrinymadrodd) cryf i amddiffyn eich cyfrif JAM Vault. Ydych chi'n siŵr eich bod am ddefnyddio'r prif gyfrinair hwn?"
   },
   "rotateAccountEncKey": {
     "message": "Hefyd cylchdroi allwedd cryptio fy nghyfrif"
@@ -3293,7 +3293,7 @@
     "message": "Ydych chi'n siŵr eich bod am gylchdroi allwedd cryptio eich cyfrif?"
   },
   "updateEncryptionKeyWarning": {
-    "message": "Ar ôl diweddaru eich allwedd cryptio, mae'n ofynnol i chi allgofnodi a mewngofnodi i bob ap Bitwarden rydych yn ei ddefnyddio ar hyn o bryd (fel yr ap symudol neu estyniadau porwr). Gall methu ag allgofnodi a mewngofnodi (sy'n lawrlwytho eich allwedd cryptio newydd) arwain at lygredd data. Byddwn yn ceisio eich allgofnodi'n awtomatig, fodd bynnag, gall oedi."
+    "message": "Ar ôl diweddaru eich allwedd cryptio, mae'n ofynnol i chi allgofnodi a mewngofnodi i bob ap JAM Vault rydych yn ei ddefnyddio ar hyn o bryd (fel yr ap symudol neu estyniadau porwr). Gall methu ag allgofnodi a mewngofnodi (sy'n lawrlwytho eich allwedd cryptio newydd) arwain at lygredd data. Byddwn yn ceisio eich allgofnodi'n awtomatig, fodd bynnag, gall oedi."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "Bydd unrhyw allforion cyfyngedig i'r cyfrif rydych wedi'u cadw yn dod yn annilys."
@@ -3321,10 +3321,10 @@
     "message": "Gosod PIN"
   },
   "setYourPinCode": {
-    "message": "Gosodwch eich cod PIN ar gyfer datgloi Bitwarden. Bydd eich gosodiadau PIN yn cael eu hailosod os byddwch byth yn allgofnodi'n llwyr o'r ap."
+    "message": "Gosodwch eich cod PIN ar gyfer datgloi JAM Vault. Bydd eich gosodiadau PIN yn cael eu hailosod os byddwch byth yn allgofnodi'n llwyr o'r ap."
   },
   "setPinCode": {
-    "message": "Gallwch ddefnyddio'r PIN hwn i ddatgloi Bitwarden. Bydd eich PIN yn cael ei ailosod os byddwch byth yn allgofnodi'n llwyr o'r ap."
+    "message": "Gallwch ddefnyddio'r PIN hwn i ddatgloi JAM Vault. Bydd eich PIN yn cael ei ailosod os byddwch byth yn allgofnodi'n llwyr o'r ap."
   },
   "pinRequired": {
     "message": "Mae angen cod PIN."
@@ -3345,7 +3345,7 @@
     "message": "Yn aros am gadarnhad o'r bwrdd gwaith"
   },
   "awaitDesktopDesc": {
-    "message": "Cadarnhewch gan ddefnyddio biometreg yn ap bwrdd gwaith Bitwarden i osod biometreg ar gyfer y porwr."
+    "message": "Cadarnhewch gan ddefnyddio biometreg yn ap bwrdd gwaith JAM Vault i osod biometreg ar gyfer y porwr."
   },
   "lockWithMasterPassOnRestart": {
     "message": "Cloi â'r prif gyfrinair wrth ailddechrau'r porwr"
@@ -3460,7 +3460,7 @@
     "message": "Mae'r ffurflen yn cael ei chynnal gan barth gwahanol i URI eich mewngofnodi sydd wedi'i gadw. Dewiswch OK i lenwi'n awtomatig beth bynnag, neu Cancel i stopio."
   },
   "autofillIframeWarningTip": {
-    "message": "I atal y rhybudd hwn yn y dyfodol, cadwch yr URI hwn, $HOSTNAME$, i'ch eitem mewngofnodi Bitwarden ar gyfer y safle hwn.",
+    "message": "I atal y rhybudd hwn yn y dyfodol, cadwch yr URI hwn, $HOSTNAME$, i'ch eitem mewngofnodi JAM Vault ar gyfer y safle hwn.",
     "placeholders": {
       "hostname": {
         "content": "$1",
@@ -3469,7 +3469,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "Mae'r dudalen hon yn ymyrryd â phrofiad Bitwarden. Mae dewislen fewnol Bitwarden wedi'i hanalluogi dros dro fel mesur diogelwch."
+    "message": "Mae'r dudalen hon yn ymyrryd â phrofiad JAM Vault. Mae dewislen fewnol JAM Vault wedi'i hanalluogi dros dro fel mesur diogelwch."
   },
   "setMasterPassword": {
     "message": "Gosod prif gyfrinair"
@@ -3526,7 +3526,7 @@
     "message": "Nid yw eich prif gyfrinair newydd yn bodloni gofynion y polisi."
   },
   "receiveMarketingEmails": {
-    "message": "Derbynwch ddiweddariadau gan Bitwarden yn eich blwch derbyn."
+    "message": "Derbynwch ddiweddariadau gan JAM Vault yn eich blwch derbyn."
   },
   "unsubscribe": {
     "message": "Dad-danysgrifio"
@@ -3571,13 +3571,13 @@
     "message": "Nid yw integreiddio porwr wedi'i osod"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "Nid yw integreiddio porwr wedi'i osod yn ap bwrdd gwaith Bitwarden. Gosodwch ef yn y gosodiadau o fewn yr ap bwrdd gwaith."
+    "message": "Nid yw integreiddio porwr wedi'i osod yn ap bwrdd gwaith JAM Vault. Gosodwch ef yn y gosodiadau o fewn yr ap bwrdd gwaith."
   },
   "startDesktopTitle": {
-    "message": "Dechrau ap bwrdd gwaith Bitwarden"
+    "message": "Dechrau ap bwrdd gwaith JAM Vault"
   },
   "startDesktopDesc": {
-    "message": "Mae angen dechrau ap bwrdd gwaith Bitwarden cyn y gellir defnyddio datgloi â biometreg."
+    "message": "Mae angen dechrau ap bwrdd gwaith JAM Vault cyn y gellir defnyddio datgloi â biometreg."
   },
   "errorEnableBiometricTitle": {
     "message": "Methu gosod biometreg"
@@ -3631,13 +3631,13 @@
     "message": "Methodd biometreg"
   },
   "biometricsFailedDesc": {
-    "message": "Ni ellir cwblhau biometreg, ystyriwch ddefnyddio prif gyfrinair neu allgofnodi. Os yw hyn yn parhau, cysylltwch â chymorth Bitwarden."
+    "message": "Ni ellir cwblhau biometreg, ystyriwch ddefnyddio prif gyfrinair neu allgofnodi. Os yw hyn yn parhau, cysylltwch â chymorth JAM Vault."
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "Caniatâd heb ei roi"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "Heb ganiatâd i gyfathrebu ag Ap Bwrdd Gwaith Bitwarden, ni allwn ddarparu biometreg yn estyniad y porwr. Ceisiwch eto."
+    "message": "Heb ganiatâd i gyfathrebu ag Ap Bwrdd Gwaith JAM Vault, ni allwn ddarparu biometreg yn estyniad y porwr. Ceisiwch eto."
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "Gwall cais caniatâd"
@@ -3674,7 +3674,7 @@
     "message": "Parthau wedi'u heithrio"
   },
   "excludedDomainsDesc": {
-    "message": "Fydd Bitwarden ddim yn gofyn i gadw manylion mewngofnodi'r parthau hyn. Rhaid i chi ail-lwytho'r dudalen i newidiadau ddod i rym."
+    "message": "Fydd JAM Vault ddim yn gofyn i gadw manylion mewngofnodi'r parthau hyn. Rhaid i chi ail-lwytho'r dudalen i newidiadau ddod i rym."
   },
   "blockedDomainsDesc": {
     "message": "Ni fydd llenwi awtomatig a nodweddion cysylltiedig eraill yn cael eu cynnig ar gyfer y gwefannau hyn. Rhaid i chi adnewyddu'r dudalen i newidiadau ddod i rym."
@@ -3806,24 +3806,24 @@
     "message": "Darlun o restr o fewngofnodiadau sydd mewn perygl."
   },
   "welcomeDialogGraphicAlt": {
-    "message": "Darlun o gynllun tudalen cist Bitwarden."
+    "message": "Darlun o gynllun tudalen cist JAM Vault."
   },
   "generatePasswordSlideDesc": {
-    "message": "Cynhyrchwch gyfrinair cryf, unigryw yn gyflym gyda dewislen llenwi awtomatig Bitwarden ar y safle mewn perygl.",
+    "message": "Cynhyrchwch gyfrinair cryf, unigryw yn gyflym gyda dewislen llenwi awtomatig JAM Vault ar y safle mewn perygl.",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "Darlun o ddewislen llenwi awtomatig Bitwarden yn dangos cyfrinair wedi'i gynhyrchu."
+    "message": "Darlun o ddewislen llenwi awtomatig JAM Vault yn dangos cyfrinair wedi'i gynhyrchu."
   },
   "updateInBitwarden": {
-    "message": "Diweddaru yn Bitwarden"
+    "message": "Diweddaru yn JAM Vault"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "Yna bydd Bitwarden yn eich annog i ddiweddaru'r cyfrinair yn y rheolwr cyfrineiriau.",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "message": "Yna bydd JAM Vault yn eich annog i ddiweddaru'r cyfrinair yn y rheolwr cyfrineiriau.",
+    "description": "Description of the update in JAM Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "Darlun o hysbysiad Bitwarden yn annog y defnyddiwr i ddiweddaru'r mewngofnodi."
+    "message": "Darlun o hysbysiad JAM Vault yn annog y defnyddiwr i ddiweddaru'r mewngofnodi."
   },
   "turnOnAutofill": {
     "message": "Troi llenwi awtomatig ymlaen"
@@ -3877,11 +3877,11 @@
   },
   "send": {
     "message": "Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "Manylion Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "Testun"
@@ -3894,18 +3894,18 @@
   },
   "fileSendUpgradeTitle": {
     "message": "Send files without the risk",
-    "description": "Title of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'Bitwarden Send'. It should be translated."
+    "description": "Title of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'JAM Vault Send'. It should be translated."
   },
   "fileSendUpgradeDescription": {
     "message": "Send files like tax returns, contracts, and IDs securely — and skip the risky email attachments.",
-    "description": "Body of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'Bitwarden Send'. It should be translated. 'IDs' means identity documents."
+    "description": "Body of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'JAM Vault Send'. It should be translated. 'IDs' means identity documents."
   },
   "item": {
     "message": "Item"
   },
   "sendsCount": {
     "message": "$COUNT$ Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "count": {
         "content": "$1",
@@ -3915,11 +3915,11 @@
   },
   "oneSendCount": {
     "message": "1 Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsTitleNoItemsV2": {
     "message": "You have no Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsBodyNoItemsV2": {
     "message": "Share text or files securely with anyone. Your information will be end-to-end encrypted."
@@ -3929,7 +3929,7 @@
   },
   "allSends": {
     "message": "Pob Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "Cyrhaeddwyd y nifer uchaf o fynediadau",
@@ -3949,7 +3949,7 @@
   },
   "copySendLink": {
     "message": "Copïo dolen Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "removeAuth": {
     "message": "Remove Password or Email Verification"
@@ -3962,11 +3962,11 @@
   },
   "deletedSend": {
     "message": "Send wedi'i ddileu",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Dolen Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "disabled": {
     "message": "Wedi'i analluogi"
@@ -3988,34 +3988,34 @@
   },
   "removeSendPasswordConfirmation": {
     "message": "Are you sure you want to remove the password requirement from this Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "removeSendEmailVerificationConfirmation": {
     "message": "Are you sure you want to remove the email verification requirement from this Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSend": {
     "message": "Dileu Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "Ydych chi'n siŵr eich bod am ddileu'r Send hwn?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "Ydych chi'n siŵr eich bod am ddileu'r Send hwn yn barhaol?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "editSend": {
     "message": "Golygu Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "Dyddiad dileu"
   },
   "deletionDateDescV2": {
     "message": "Bydd y Send yn cael ei ddileu'n barhaol ar y dyddiad hwn.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "Dyddiad dod i ben"
@@ -4037,38 +4037,38 @@
   },
   "createSend": {
     "message": "Send Newydd",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Creu Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "newPassword": {
     "message": "Cyfrinair newydd"
   },
   "sendDisabled": {
     "message": "Send wedi'i dynnu",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "Oherwydd polisi menter, dim ond dileu Send sy'n bodoli eisoes y gallwch ei wneud.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Send wedi'i greu",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "Send wedi'i greu'n llwyddiannus!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "Bydd y Send ar gael i unrhyw un sydd â'r ddolen am yr awr nesaf.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "Bydd y Send ar gael i unrhyw un sydd â'r ddolen am y $HOURS$ awr nesaf.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -4078,11 +4078,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "Bydd y Send ar gael i unrhyw un sydd â'r ddolen am y diwrnod nesaf.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "Bydd y Send ar gael i unrhyw un sydd â'r ddolen am y $DAYS$ diwrnod nesaf.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -4101,7 +4101,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "Copïwch a rhannwch y ddolen Send hon. Bydd y Send ar gael i unrhyw un sydd â'r ddolen am y $TIME$ nesaf.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -4111,7 +4111,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "Copïwch a rhannwch y ddolen Send hon. Bydd y Send ar gael i unrhyw un sydd â'r ddolen a'r cyfrinair a osodwyd gennych am y $TIME$ nesaf.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -4121,7 +4121,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "Copïwch a rhannwch y ddolen Send hon. Gall y bobl a nodwyd gennych ei gweld am y $TIME$ nesaf.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -4131,11 +4131,11 @@
   },
   "sendLinkCopied": {
     "message": "Dolen Send wedi'i chopïo",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Send wedi'i gadw",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "popOut": {
     "message": "Naid allan"
@@ -4393,10 +4393,10 @@
     "message": "Gwall wrth gael data llenwi awtomatig"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Methu dadgryptio'r eitem gist a restrir isod. Cysylltwch â Chymorth Cwsmeriaid Bitwarden a rhowch ID yr eitem isod i weld a ellir ei hadfer."
+    "message": "Methu dadgryptio'r eitem gist a restrir isod. Cysylltwch â Chymorth Cwsmeriaid JAM Vault a rhowch ID yr eitem isod i weld a ellir ei hadfer."
   },
   "couldNotDecryptVaultItems": {
-    "message": "Methu dadgryptio'r eitemau cist a restrir isod. Cysylltwch â Chymorth Cwsmeriaid Bitwarden a rhowch IDau'r eitemau isod i weld a ellir eu hadfer."
+    "message": "Methu dadgryptio'r eitemau cist a restrir isod. Cysylltwch â Chymorth Cwsmeriaid JAM Vault a rhowch IDau'r eitemau isod i weld a ellir eu hadfer."
   },
   "itemId": {
     "message": "ID Eitem",
@@ -4506,11 +4506,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Cynhyrchwyd gan Bitwarden.",
+    "message": "Cynhyrchwyd gan JAM Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "Gwefan: $WEBSITE$. Wedi'i gynhyrchu gan Bitwarden.",
+    "message": "Gwefan: $WEBSITE$. Wedi'i gynhyrchu gan JAM Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4732,7 +4732,7 @@
     "message": "Mae hysbysiad wedi'i anfon at eich dyfais."
   },
   "notificationSentDevicePart1": {
-    "message": "Datglowch Bitwarden ar eich dyfais neu ar y"
+    "message": "Datglowch JAM Vault ar eich dyfais neu ar y"
   },
   "notificationSentDeviceAnchor": {
     "message": "ap gwe"
@@ -5090,11 +5090,11 @@
   },
   "sendsTitleNoItems": {
     "message": "Anfonwch wybodaeth sensitif yn ddiogel",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "Rhannwch ffeiliau a data'n ddiogel ag unrhyw un, ar unrhyw lwyfan. Bydd eich gwybodaeth yn parhau i fod wedi'i hamgryptio o'r dechrau i'r diwedd wrth gyfyngu amlygiad.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "Mae angen mewnbwn."
@@ -5232,15 +5232,15 @@
     "message": "Neidio i'r cynnwys"
   },
   "bitwardenOverlayButton": {
-    "message": "Botwm dewislen llenwi awtomatig Bitwarden",
+    "message": "Botwm dewislen llenwi awtomatig JAM Vault",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "Toglo dewislen llenwi awtomatig Bitwarden",
+    "message": "Toglo dewislen llenwi awtomatig JAM Vault",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "Dewislen llenwi awtomatig Bitwarden",
+    "message": "Dewislen llenwi awtomatig JAM Vault",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5316,7 +5316,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "Dewislen llenwi awtomatig Bitwarden ar gael. Pwyswch y fysell saeth i lawr i ddewis.",
+    "message": "Dewislen llenwi awtomatig JAM Vault ar gael. Pwyswch y fysell saeth i lawr i ddewis.",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5353,7 +5353,7 @@
     "message": "Import successful"
   },
   "importConfirmationBody": {
-    "message": "You’ve successfully imported $AMOUNT$ items into Bitwarden.",
+    "message": "You’ve successfully imported $AMOUNT$ items into JAM Vault.",
     "placeholders": {
       "amount": {
         "content": "$1",
@@ -5362,7 +5362,7 @@
     }
   },
   "importConfirmationBodySingular": {
-    "message": "You’ve successfully imported 1 item into Bitwarden."
+    "message": "You’ve successfully imported 1 item into JAM Vault."
   },
   "importConfirmationTipLabel": {
     "message": "Tip:"
@@ -5372,7 +5372,7 @@
     "placeholders": {
       "filename": {
         "content": "$1",
-        "example": "bitwarden_export.json"
+        "example": "jamvault_export.json"
       }
     }
   },
@@ -5407,18 +5407,18 @@
     "message": "Something went wrong..."
   },
   "openingExtensionError": {
-    "message": "We had trouble opening the Bitwarden browser extension. Click the button to open it now."
+    "message": "We had trouble opening the JAM Vault browser extension. Click the button to open it now."
   },
   "openExtension": {
     "message": "Open extension"
   },
   "openingExtensionToolbarErrorPart1": {
-    "message": "We had trouble opening the Bitwarden browser extension. Open the Bitwarden icon ",
-    "description": "This will be used as part of a larger sentence, broken up to include the Bitwarden icon. The full sentence will read 'We had trouble opening the Bitwarden browser extension. Open the Bitwarden icon [Bitwarden Icon] from the toolbar.'"
+    "message": "We had trouble opening the JAM Vault browser extension. Open the JAM Vault icon ",
+    "description": "This will be used as part of a larger sentence, broken up to include the JAM Vault icon. The full sentence will read 'We had trouble opening the JAM Vault browser extension. Open the JAM Vault icon [JAM Vault Icon] from the toolbar.'"
   },
   "openingExtensionToolbarErrorPart2": {
     "message": " from the toolbar.",
-    "description": "This will be used as part of a larger sentence, broken up to include the Bitwarden icon. The full sentence will read 'We had trouble opening the Bitwarden browser extension. Open the Bitwarden icon [Bitwarden Icon] from the toolbar.'"
+    "description": "This will be used as part of a larger sentence, broken up to include the JAM Vault icon. The full sentence will read 'We had trouble opening the JAM Vault browser extension. Open the JAM Vault icon [JAM Vault Icon] from the toolbar.'"
   },
   "tryAgain": {
     "message": "Ceisio eto"
@@ -5759,7 +5759,7 @@
     "message": "Secure by design"
   },
   "importDataSecureByDesignBody": {
-    "message": "End-to-end encrypted handoff. Bitwarden never sees your $VENDOR$ login details.",
+    "message": "End-to-end encrypted handoff. JAM Vault never sees your $VENDOR$ login details.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5934,7 +5934,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "ffeil yma i Bitwarden.",
+    "message": "ffeil yma i JAM Vault.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6503,7 +6503,7 @@
     "message": "Log in with SSO"
   },
   "onePasswordSsoSwitchToSignInPage": {
-    "message": "Switch to the SSO sign-in page to finish importing into Bitwarden."
+    "message": "Switch to the SSO sign-in page to finish importing into JAM Vault."
   },
   "onePasswordSsoEncryptionKeyTransfer": {
     "message": "Encryption key transfer"
@@ -6728,7 +6728,7 @@
     "message": "Cyfrif gweithredol"
   },
   "bitwardenAccount": {
-    "message": "Cyfrif Bitwarden"
+    "message": "Cyfrif JAM Vault"
   },
   "availableAccounts": {
     "message": "Cyfrifon ar gael"
@@ -6774,8 +6774,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "Canfod cyfatebiaeth URI yw sut mae Bitwarden yn adnabod awgrymiadau llenwi awtomatig.",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "Canfod cyfatebiaeth URI yw sut mae JAM Vault yn adnabod awgrymiadau llenwi awtomatig.",
+    "description": "Explains to the user that URI match detection determines how JAM Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "Mae \"Mynegiad rheolaidd\" yn opsiwn uwch sydd â mwy o risg o amlygu manylion mewngofnodi.",
@@ -6818,24 +6818,24 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "Hoffech chi wneud Bitwarden yn rheolydd cyfrineiriau rhagosodedig?",
+    "message": "Hoffech chi wneud JAM Vault yn rheolydd cyfrineiriau rhagosodedig?",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "Gall anwybyddu'r opsiwn hwn achosi gwrthdaro rhwng awgrymiadau llenwi awtomatig Bitwarden a rhai eich porwr.",
+    "message": "Gall anwybyddu'r opsiwn hwn achosi gwrthdaro rhwng awgrymiadau llenwi awtomatig JAM Vault a rhai eich porwr.",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "Gwnewch Bitwarden yn rheolwr cyfrineiriau diofyn",
+    "message": "Gwnewch JAM Vault yn rheolwr cyfrineiriau diofyn",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "Gwellwch eich profiad llenwi awtomatig",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set JAM Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "Gofynnir i chi roi caniatâd porwr $BROWSER$ i wneud Bitwarden yn rheolwr cyfrineiriau diofyn.",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "message": "Gofynnir i chi roi caniatâd porwr $BROWSER$ i wneud JAM Vault yn rheolwr cyfrineiriau diofyn.",
+    "description": "Description for the callout that prompts users to set JAM Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6844,11 +6844,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "Methu gosod Bitwarden fel y rheolwr cyfrineiriau diofyn",
+    "message": "Methu gosod JAM Vault fel y rheolwr cyfrineiriau diofyn",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "Rhaid i chi roi caniatâd preifatrwydd porwr i Bitwarden i'w osod fel y rheolwr cyfrineiriau diofyn.",
+    "message": "Rhaid i chi roi caniatâd preifatrwydd porwr i JAM Vault i'w osod fel y rheolwr cyfrineiriau diofyn.",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6856,11 +6856,11 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "Gwnewch Bitwarden yn rheolwr cyfrineiriau diofyn eich porwr"
+    "message": "Gwnewch JAM Vault yn rheolwr cyfrineiriau diofyn eich porwr"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "Gwnewch Bitwarden yn rheolwr cyfrineiriau diofyn",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "message": "Gwnewch JAM Vault yn rheolwr cyfrineiriau diofyn",
+    "description": "Label for the setting to make JAM Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "Diffoddwch osodiadau llenwi awtomatig y porwr i osgoi gwrthdaro.",
@@ -6871,13 +6871,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "o'r anogwr porwr i roi caniatâd i Bitwarden newid eich gosodiadau."
+    "message": "o'r anogwr porwr i roi caniatâd i JAM Vault newid eich gosodiadau."
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "Byddwn yn diffodd rheolwr cyfrineiriau adeiledig eich porwr fel y gallwch fwynhau profiad mewngofnodi diogel."
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "Gwnaethpwyd Bitwarden yn rheolwr cyfrinair diofyn eich porwr"
+    "message": "Gwnaethpwyd JAM Vault yn rheolwr cyfrinair diofyn eich porwr"
   },
   "allow": {
     "message": "Caniatáu",
@@ -7255,16 +7255,16 @@
     "message": "Lawrlwytho Atodiad"
   },
   "downloadBitwarden": {
-    "message": "Lawrlwytho Bitwarden"
+    "message": "Lawrlwytho JAM Vault"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "Lawrlwytho Bitwarden ar bob dyfais"
+    "message": "Lawrlwytho JAM Vault ar bob dyfais"
   },
   "getTheMobileApp": {
     "message": "Cael yr ap symudol"
   },
   "getTheMobileAppDesc": {
-    "message": "Cael mynediad at eich cyfrineiriau ar y ffordd gydag ap symudol Bitwarden."
+    "message": "Cael mynediad at eich cyfrineiriau ar y ffordd gydag ap symudol JAM Vault."
   },
   "getTheDesktopApp": {
     "message": "Cael yr ap bwrdd gwaith"
@@ -7273,7 +7273,7 @@
     "message": "Cael mynediad at eich cist heb borwr, yna gosodwch ddatgloi â biometreg i gyflymu datgloi yn yr ap bwrdd gwaith a'r estyniad porwr."
   },
   "downloadFromBitwardenNow": {
-    "message": "Lawrlwytho o bitwarden.com nawr"
+    "message": "Lawrlwytho o jamitd.co.uk nawr"
   },
   "getItOnGooglePlay": {
     "message": "Cael ar Google Play"
@@ -7325,7 +7325,7 @@
     "message": "Allwedd dilysu"
   },
   "authenticatorKeyDescription": {
-    "message": "Bitwarden stores authenticator keys, so they're safe even if your device is lost or stolen. With Premium, you get built-in TOTP code generation."
+    "message": "JAM Vault stores authenticator keys, so they're safe even if your device is lost or stolen. With Premium, you get built-in TOTP code generation."
   },
   "deleteAuthenticatorKey": {
     "message": "Delete authenticator key"
@@ -7384,7 +7384,7 @@
   },
   "unsupportedAppPairing": {
     "message": "Unsupported app pairing",
-    "description": "Shown instead of an application name when the saved desktop app pairing uses a format version that this version of Bitwarden doesn't support."
+    "description": "Shown instead of an application name when the saved desktop app pairing uses a format version that this version of JAM Vault doesn't support."
   },
   "websiteAdded": {
     "message": "Gwefan wedi'i hychwanegu"
@@ -7686,15 +7686,15 @@
   },
   "fileSends": {
     "message": "File Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "textSends": {
     "message": "Text Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "itemSends": {
     "message": "Item Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "accountActions": {
     "message": "Gweithredoedd y cyfrif"
@@ -7796,10 +7796,10 @@
     "message": "Nid yw datgloi biometrig ar gael oherwydd ffeiliau system wedi'u camffurfweddu."
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "Nid yw datgloi biometrig ar gael oherwydd bod ap bwrdd gwaith Bitwarden ar gau."
+    "message": "Nid yw datgloi biometrig ar gael oherwydd bod ap bwrdd gwaith JAM Vault ar gau."
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "Nid yw datgloi biometrig ar gael oherwydd nad yw wedi'i alluogi ar gyfer $EMAIL$ yn ap bwrdd gwaith Bitwarden.",
+    "message": "Nid yw datgloi biometrig ar gael oherwydd nad yw wedi'i alluogi ar gyfer $EMAIL$ yn ap bwrdd gwaith JAM Vault.",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7831,8 +7831,8 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "Cadw i Bitwarden",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "message": "Cadw i JAM Vault",
+    "description": "Confirmation message for saving a login to JAM Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "Bwlch",
@@ -8069,13 +8069,13 @@
     "message": "Use folders to organize vault items. They're just for you. No one else will see or use them."
   },
   "introCarouselLabel": {
-    "message": "Croeso i Bitwarden"
+    "message": "Croeso i JAM Vault"
   },
   "securityPrioritized": {
     "message": "Diogelwch, wedi'i flaenoriaethu"
   },
   "securityPrioritizedBody": {
-    "message": "Cadwch fewngofnodiadau, cardiau, a hunaniaethau i'ch cist ddiogel. Mae Bitwarden yn defnyddio cryptio di-wybodaeth, o'r dechrau i'r diwedd i ddiogelu'r hyn sy'n bwysig i chi."
+    "message": "Cadwch fewngofnodiadau, cardiau, a hunaniaethau i'ch cist ddiogel. Mae JAM Vault yn defnyddio cryptio di-wybodaeth, o'r dechrau i'r diwedd i ddiogelu'r hyn sy'n bwysig i chi."
   },
   "quickLogin": {
     "message": "Mewngofnodi cyflym a hawdd"
@@ -8093,7 +8093,7 @@
     "message": "Eich data, pryd a ble rydych ei angen"
   },
   "secureDevicesBody": {
-    "message": "Cadwch gyfrineiriau diderfyn ar draws dyfeisiau diderfyn gydag apiau symudol, porwr, a bwrdd gwaith Bitwarden."
+    "message": "Cadwch gyfrineiriau diderfyn ar draws dyfeisiau diderfyn gydag apiau symudol, porwr, a bwrdd gwaith JAM Vault."
   },
   "nudgeBadgeAria": {
     "message": "1 hysbysiad"
@@ -8102,7 +8102,7 @@
     "message": "Mewnforio cyfrineiriau sy'n bodoli"
   },
   "emptyVaultNudgeBody": {
-    "message": "Defnyddiwch y mewngludwr i drosglwyddo mewngofnodiadau i Bitwarden yn gyflym heb eu hychwanegu â llaw."
+    "message": "Defnyddiwch y mewngludwr i drosglwyddo mewngofnodiadau i JAM Vault yn gyflym heb eu hychwanegu â llaw."
   },
   "emptyVaultNudgeButton": {
     "message": "Mewnforio nawr"
@@ -8138,7 +8138,7 @@
     "placeholders": {
       "product": {
         "content": "$1",
-        "example": "Bitwarden Phishing Blocker"
+        "example": "JAM Vault Phishing Blocker"
       }
     }
   },
@@ -8214,7 +8214,7 @@
     "message": "Am y gosodiad hwn"
   },
   "permitCipherDetailsDescription": {
-    "message": "Bydd Bitwarden yn defnyddio URIs mewngofnodi sydd wedi'u cadw i adnabod pa eicon neu URL newid cyfrinair y dylid ei ddefnyddio i wella'ch profiad. Ni chasglir nac ni chadwir unrhyw wybodaeth pan fyddwch yn defnyddio'r gwasanaeth hwn."
+    "message": "Bydd JAM Vault yn defnyddio URIs mewngofnodi sydd wedi'u cadw i adnabod pa eicon neu URL newid cyfrinair y dylid ei ddefnyddio i wella'ch profiad. Ni chasglir nac ni chadwir unrhyw wybodaeth pan fyddwch yn defnyddio'r gwasanaeth hwn."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "Ychwanegwch 3 botwm copïo cyflym wrth ymyl eitemau i gopïo eich enw defnyddiwr, cyfrinair, neu god dilysu i'r clipfwrdd."
@@ -8223,7 +8223,7 @@
     "message": "Nid oes gennych ganiatâd i weld y dudalen hon. Ceisiwch fewngofnodi â chyfrif gwahanol."
   },
   "wasmNotSupported": {
-    "message": "Nid yw WebAssembly yn cael ei gefnogi ar eich porwr neu nid yw wedi'i alluogi. Mae angen WebAssembly i ddefnyddio ap Bitwarden.",
+    "message": "Nid yw WebAssembly yn cael ei gefnogi ar eich porwr neu nid yw wedi'i alluogi. Mae angen WebAssembly i ddefnyddio ap JAM Vault.",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8326,7 +8326,7 @@
     "message": "Gwall: Methu dadgryptio"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "Nid yw eich sefydliad bellach yn defnyddio prif gyfrineiriau i fewngofnodi i Bitwarden. I barhau, dilyswch y sefydliad a'r parth."
+    "message": "Nid yw eich sefydliad bellach yn defnyddio prif gyfrineiriau i fewngofnodi i JAM Vault. I barhau, dilyswch y sefydliad a'r parth."
   },
   "continueWithLogIn": {
     "message": "Parhau gyda mewngofnodi"
@@ -8412,7 +8412,7 @@
     "message": "Gosodwch ddull datgloi i newid eich gweithred terfyn amser"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "Wedi'i reoli gan ap bwrdd gwaith Bitwarden. Agorwch yr ap bwrdd gwaith i olygu."
+    "message": "Wedi'i reoli gan ap bwrdd gwaith JAM Vault. Agorwch yr ap bwrdd gwaith i olygu."
   },
   "percentageCompleted": {
     "message": "$PERCENT$% wedi'i gwblhau",
@@ -8505,20 +8505,20 @@
     "message": "Rhowch sawl e-bost gan eu gwahanu â choma."
   },
   "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
+    "message": "user@jamitd.co.uk , user@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
+    "message": "user@jamitd.co.uk, user@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "Lawrlwytho apiau Bitwarden"
+    "message": "Lawrlwytho apiau JAM Vault"
   },
   "emailProtected": {
     "message": "E-bost wedi'i ddiogelu"
   },
   "sendPasswordHelperText": {
     "message": "Bydd angen i unigolion roi'r cyfrinair i weld y Send hwn",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "Methodd dilysu defnyddiwr."
@@ -8530,7 +8530,7 @@
     "message": "Synchronize unlock with desktop"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "The Bitwarden browser extension and desktop app lock and unlock together. Biometrics will be used if available."
+    "message": "The JAM Vault browser extension and desktop app lock and unlock together. Biometrics will be used if available."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "Nid yw datgloi a rennir ar gael oherwydd i chi ddewis peidio â chofio'r ddyfais hon. I alluogi'r gosodiad hwn, ceisiwch fewngofnodi eto."
@@ -8539,13 +8539,13 @@
     "message": "Angen caniatâd newydd"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "I ddefnyddio datgloi a rennir, mae angen caniatâd ar Bitwarden i gyfathrebu â'r ap bwrdd gwaith. Pan fyddwch yn parhau, bydd eich porwr yn gofyn i chi ei gymeradwyo."
+    "message": "I ddefnyddio datgloi a rennir, mae angen caniatâd ar JAM Vault i gyfathrebu â'r ap bwrdd gwaith. Pan fyddwch yn parhau, bydd eich porwr yn gofyn i chi ei gymeradwyo."
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "Bydd Bitwarden yn cloi ac yn ail-lwytho. Ar ôl i chi gymeradwyo, bydd yr estyniad yn ail-lwytho ac yn cloi eich cist."
+    "message": "Bydd JAM Vault yn cloi ac yn ail-lwytho. Ar ôl i chi gymeradwyo, bydd yr estyniad yn ail-lwytho ac yn cloi eich cist."
   },
   "biometricPermissionDesc": {
-    "message": "I ddefnyddio datgloi biometrig, mae angen caniatâd ar Bitwarden i gyfathrebu â'r ap bwrdd gwaith. Pan fyddwch yn parhau, bydd eich porwr yn gofyn i chi ei gymeradwyo."
+    "message": "I ddefnyddio datgloi biometrig, mae angen caniatâd ar JAM Vault i gyfathrebu â'r ap bwrdd gwaith. Pan fyddwch yn parhau, bydd eich porwr yn gofyn i chi ei gymeradwyo."
   },
   "enterMonth": {
     "message": "Rhowch fis."
@@ -8668,7 +8668,7 @@
   },
   "sendCreated": {
     "message": "Send wedi'i greu",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "Rhaid i fewnbwn fod yn rhifol"
@@ -8703,26 +8703,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "Ddim yn cydymffurfio â pholisi Send eich sefydliad",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "I olygu'r Send hwn, gwnewch gopi. Os gall y Send hwn ddod i ben ar y dyddiad dileu a osodwyd, nid oes angen gweithredu",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "Gwnewch gopi"
   },
   "orgDoesNotAllowTextSends": {
     "message": "Nid yw Text Sends yn cael eu caniatáu ar gyfer eich sefydliad",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "Nid yw File Sends yn cael eu caniatáu ar gyfer eich sefydliad",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "Bydd y Send hwn yn dod i ben yn awtomatig ar y dyddiad dileu a osodwyd",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollectionV2": {
     "message": "You cannot import items into My items that are part of multiple collections"
@@ -9048,15 +9048,15 @@
     "message": "Unable to determine item ID"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden has a new look",
+    "message": "JAM Vault has a new look",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Better experience, same trusted security. The Bitwarden vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
+    "message": "Better experience, same trusted security. The JAM Vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "A preview of the redesigned Bitwarden vault.",
+    "message": "A preview of the redesigned JAM Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {
@@ -9144,7 +9144,7 @@
   },
   "fillLoginPopUpPromptsUseBrowserInstead": {
     "message": "Use browser instead",
-    "description": "Button that closes the Bitwarden window and shows the browser's own login pop-up prompt instead"
+    "description": "Button that closes the JAM Vault window and shows the browser's own login pop-up prompt instead"
   },
   "vaultItem": {
     "message": "Vault item"
@@ -9592,7 +9592,7 @@
   },
   "itemSendDeletedItemCalloutBody": {
     "message": "The item in this Send has been deleted, so the share link no longer works. This Send will be removed automatically in a few minutes.",
-    "description": "The body of the callout shown when an item-type Send's item has been deleted. 'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "The body of the callout shown when an item-type Send's item has been deleted. 'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "cancelAnytime": {
     "message": "Cancel anytime",

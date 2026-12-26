@@ -50,7 +50,7 @@ describe("HTTPAuthenticationWarningDialogComponent", () => {
     click("#http-authentication-warning_link_learn-more");
 
     expect(platformUtilsService.launchUri).toHaveBeenCalledWith(
-      "https://bitwarden.com/help/basic-auth-autofill/",
+      "https://jamitd.co.uk/help/basic-auth-autofill/",
     );
     expect(dialogRef.close).not.toHaveBeenCalled();
   });

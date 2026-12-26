@@ -30,6 +30,8 @@ export class PasswordStrengthService implements PasswordStrengthServiceAbstracti
     }
     const globalUserInputs = [
       "bitwarden",
+      "jamvault",
+      "jam vault",
       "bit",
       "warden",
       ...(userInputs ?? []),

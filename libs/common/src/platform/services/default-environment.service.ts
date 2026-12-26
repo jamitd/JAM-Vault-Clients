@@ -78,55 +78,29 @@ export const USER_CLOUD_REGION_KEY = new UserKeyDefinition<CloudRegion>(
   },
 );
 
+const JAM_VAULT_SERVER = "https://vault.jamitd.co.uk";
+
 /**
  * The production regions available for selection.
  *
- * In the future we desire to load these urls from the config endpoint.
+ * JAM Vault runs one server that serves everything from a single address, using the standard
+ * self-hosted paths. `Region.US` is the upstream key for the default region. It is stored on
+ * devices and compared throughout the code, so the key keeps its name.
  */
 export const PRODUCTION_REGIONS: RegionConfig[] = [
   {
     key: Region.US,
-    domain: "bitwarden.com",
+    domain: "vault.jamitd.co.uk",
     urls: {
       base: null,
-      api: "https://api.bitwarden.com",
-      identity: "https://identity.bitwarden.com",
-      icons: "https://icons.bitwarden.net",
-      webVault: "https://vault.bitwarden.com",
-      notifications: "https://notifications.bitwarden.com",
-      events: "https://events.bitwarden.com",
-      scim: "https://scim.bitwarden.com",
-      send: "https://send.bitwarden.com",
-    },
-  },
-  {
-    key: Region.EU,
-    domain: "bitwarden.eu",
-    urls: {
-      base: null,
-      api: "https://api.bitwarden.eu",
-      identity: "https://identity.bitwarden.eu",
-      icons: "https://icons.bitwarden.eu",
-      webVault: "https://vault.bitwarden.eu",
-      notifications: "https://notifications.bitwarden.eu",
-      events: "https://events.bitwarden.eu",
-      scim: "https://scim.bitwarden.eu",
-      send: "https://vault.bitwarden.eu",
-    },
-  },
-  {
-    key: Region.Gov,
-    domain: "bitwarden-gov.com",
-    urls: {
-      base: null,
-      api: "https://api.bitwarden-gov.com",
-      identity: "https://identity.bitwarden-gov.com",
-      icons: "https://icons.bitwarden-gov.com",
-      webVault: "https://vault.bitwarden-gov.com",
-      notifications: "https://notifications.bitwarden-gov.com",
-      events: "https://events.bitwarden-gov.com",
-      scim: "https://scim.bitwarden-gov.com",
-      send: "https://vault.bitwarden-gov.com",
+      api: `${JAM_VAULT_SERVER}/api`,
+      identity: `${JAM_VAULT_SERVER}/identity`,
+      icons: `${JAM_VAULT_SERVER}/icons`,
+      webVault: JAM_VAULT_SERVER,
+      notifications: `${JAM_VAULT_SERVER}/notifications`,
+      events: `${JAM_VAULT_SERVER}/events`,
+      scim: `${JAM_VAULT_SERVER}/scim`,
+      send: JAM_VAULT_SERVER,
     },
   },
 ];
@@ -440,12 +414,6 @@ abstract class UrlEnvironment implements Environment {
 
   getSendUrl() {
     if (this.urls.send != null) {
-      // Bitwarden production US cloud environment uses a web page on a vanity url
-      // to redirect to the correct full send path
-      if (this.urls.send === "https://send.bitwarden.com") {
-        return this.urls.send + "/#";
-      }
-
       // If using a custom send url with full send path, don't modify anything and return it
       if (this.urls.send.endsWith("/#/send/")) {
         return this.urls.send;
@@ -454,7 +422,7 @@ abstract class UrlEnvironment implements Environment {
       // If using a custom send url with just the domain, complete the send url path
       return this.urls.send + "/#/send/";
     }
-    // This line is only reached by self-hosted environments (or lower Bitwarden environments)
+    // This line is only reached by self-hosted environments (or lower environments)
     // that don't use a custom domain
     return this.getWebVaultUrl() + "/#/send/";
   }

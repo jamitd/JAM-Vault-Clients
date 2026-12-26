@@ -119,20 +119,20 @@ export const BrowserClientVendors = {
 
 export const BrowserShortcutsUris = {
   Chrome: "chrome://extensions/shortcuts",
-  Firefox: "https://bitwarden.com/help/keyboard-shortcuts",
+  Firefox: "https://jamitd.co.uk/help/keyboard-shortcuts",
   Opera: "opera://extensions/shortcuts",
   Edge: "edge://extensions/shortcuts",
   Vivaldi: "vivaldi://extensions/shortcuts",
-  Unknown: "https://bitwarden.com/help/keyboard-shortcuts",
+  Unknown: "https://jamitd.co.uk/help/keyboard-shortcuts",
 } as const;
 
 export const DisablePasswordManagerUris = {
   Chrome: "chrome://password-manager/settings",
-  Firefox: "https://bitwarden.com/help/disable-browser-autofill/",
+  Firefox: "https://jamitd.co.uk/help/disable-browser-autofill/",
   Opera: "opera://settings/autofill",
   Edge: "edge://settings/autofill/passwords/settings",
   Vivaldi: "vivaldi://settings/autofill",
-  Unknown: "https://bitwarden.com/help/disable-browser-autofill/",
+  Unknown: "https://jamitd.co.uk/help/disable-browser-autofill/",
 } as const;
 
 export const ExtensionCommand = {
@@ -191,7 +191,7 @@ export const SHADOW_ROOT_CANDIDATE_NODE_NAMES = Object.freeze(
  * value to LEGACY_DEFAULT_FILL_ASSIST_RULES_URLS below — otherwise existing
  * "Default" policies silently flip to "Custom" pointing at the retired URL.
  */
-export const DEFAULT_FILL_ASSIST_RULES_URL = "https://fillassist.bitwarden.com";
+export const DEFAULT_FILL_ASSIST_RULES_URL = "https://fillassist.jamitd.co.uk";
 
 /**
  * Historical values of DEFAULT_FILL_ASSIST_RULES_URL. Policies saved before
@@ -202,7 +202,7 @@ export const LEGACY_DEFAULT_FILL_ASSIST_RULES_URLS = Object.freeze(
   new Set<string>(["https://github.com/bitwarden/map-the-web/releases/latest/download"]),
 );
 
-export const FILL_ASSIST_HELP_URL = "https://bitwarden.com/help/fill-assist/";
+export const FILL_ASSIST_HELP_URL = "https://jamitd.co.uk/help/fill-assist/";
 
 /**
  * Field keys for targeting rules. These MUST match the `fieldKey` enum in

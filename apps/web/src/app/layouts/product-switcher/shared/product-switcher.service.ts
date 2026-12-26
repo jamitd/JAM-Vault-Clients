@@ -15,7 +15,6 @@ import {
   canAccessOrgAdmin,
   OrganizationService,
 } from "@bitwarden/common/admin-console/abstractions/organization/organization.service.abstraction";
-import { OrganizationUserType } from "@bitwarden/common/admin-console/enums";
 import { Organization } from "@bitwarden/common/admin-console/models/domain/organization";
 import { AccountService } from "@bitwarden/common/auth/abstractions/account.service";
 import { getOptionalUserId, getUserId } from "@bitwarden/common/auth/services/account.service";
@@ -173,20 +172,13 @@ export class ProductSwitcherService {
           ? "Business Unit Portal"
           : "Provider Portal";
 
-      // Check if SM ads should be disabled for any organization
-      // SM ads are disabled if the user is a regular User (not Admin or Owner)
-      // in an organization that has useDisableSMAdsForUsers enabled
-      const shouldDisableSMAds = orgs.some(
-        (org) => org.useDisableSMAdsForUsers === true && org.type === OrganizationUserType.User,
-      );
-
       const products = {
         pm: {
           name: "Password Manager",
           icon: "bwi-lock",
           appRoute: "/vault",
           marketingRoute: {
-            route: "https://bitwarden.com/products/personal/",
+            route: "https://jamitd.co.uk/products/personal/",
             external: true,
           },
           isActive:
@@ -198,22 +190,14 @@ export class ProductSwitcherService {
           name: "Secrets Manager",
           icon: "bwi-cli",
           appRoute: ["/sm", smOrg?.id],
-          marketingRoute: {
-            route: "/sm-landing",
-            external: false,
-          },
           isActive: this.router.url.includes("/sm/"),
-          otherProductOverrides: {
-            name: this.i18nService.t("getSecretsManager"),
-            supportingText: this.i18nService.t("secureYourInfrastructure"),
-          },
         },
         ac: {
           name: "Admin Console",
           icon: "bwi-admin-console",
           appRoute: ["/organizations", acOrg?.id],
           marketingRoute: {
-            route: "https://bitwarden.com/products/business/",
+            route: "https://jamitd.co.uk/products/business/",
             external: true,
           },
           isActive: this.router.url.includes("/organizations/"),
@@ -231,9 +215,6 @@ export class ProductSwitcherService {
 
       if (smOrg) {
         bento.push(products.sm);
-      } else if (!shouldDisableSMAds) {
-        // Only show SM in "other" section if ads are not disabled
-        other.push(products.sm);
       }
 
       if (acOrg) {

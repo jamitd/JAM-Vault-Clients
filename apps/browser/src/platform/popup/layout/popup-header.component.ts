@@ -12,8 +12,7 @@ import {
 } from "@angular/core";
 
 import { JslibModule } from "@bitwarden/angular/jslib.module";
-import { BitwardenLogo, BitwardenLogoBeta } from "@bitwarden/assets/svg";
-import { flagEnabled } from "@bitwarden/common/platform/misc/flags";
+import { JamTextLogo } from "@bitwarden/assets/svg";
 import {
   AsyncActionsModule,
   ButtonType,
@@ -47,7 +46,7 @@ export class PopupHeaderComponent {
   private readonly scrollCollapse = inject(ScrollCollapseService);
   private readonly scrollLayout = inject(ScrollLayoutService);
 
-  protected readonly logo = flagEnabled("prereleaseBuild") ? BitwardenLogoBeta : BitwardenLogo;
+  protected readonly logo = JamTextLogo;
 
   /**
    * Background treatment of the page title bar.

@@ -56,7 +56,7 @@ import {
           <a
             class="tw-text-sm tw-text-center"
             bitLink
-            href="https://bitwarden.com/help/automatic-confirmation/"
+            href="https://jamitd.co.uk/help/automatic-confirmation/"
             target="_blank"
           >
             <strong class="tw-pr-1">

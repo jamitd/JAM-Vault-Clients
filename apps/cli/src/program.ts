@@ -74,11 +74,6 @@ export class Program extends BaseProgram {
     });
 
     program.on("--help", () => {
-      writeLn(
-        chalk.yellowBright(
-          "\n  Tip: Managing and retrieving secrets for dev environments is easier with Bitwarden Secrets Manager. Learn more under https://bitwarden.com/products/secrets-manager/",
-        ),
-      );
       writeLn("\n  Examples:");
       writeLn("");
       writeLn("    bw login");
@@ -96,12 +91,12 @@ export class Program extends BaseProgram {
       writeLn("    bw delete item 99ee88d2-6046-4ea7-92c2-acac464b1412");
       writeLn("    bw archive item 99ee88d2-6046-4ea7-92c2-acac464b1412");
       writeLn("    bw generate -lusn --length 18");
-      writeLn("    bw config server https://bitwarden.example.com");
+      writeLn("    bw config server https://vault.example.com");
       writeLn("    bw send -f ./file.ext");
       writeLn('    bw send "text to send"');
       writeLn('    echo "text to send" | bw send');
       writeLn(
-        "    bw receive https://vault.bitwarden.com/#/send/rg3iuoS_Akm2gqy6ADRHmg/Ht7dYjsqjmgqUM3rjzZDSQ",
+        "    bw receive https://vault.jamitd.co.uk/#/send/rg3iuoS_Akm2gqy6ADRHmg/Ht7dYjsqjmgqUM3rjzZDSQ",
       );
       writeLn("", true);
     });
@@ -422,7 +417,7 @@ export class Program extends BaseProgram {
         writeLn("");
         writeLn("    bw config server");
         writeLn("    bw config server https://bw.company.com");
-        writeLn("    bw config server bitwarden.com");
+        writeLn("    bw config server vault.jamitd.co.uk");
         writeLn(
           "    bw config server --api http://localhost:4000 --identity http://localhost:33656",
         );
@@ -492,7 +487,7 @@ export class Program extends BaseProgram {
         writeLn("  Example return value:");
         writeLn("");
         writeLn("    {");
-        writeLn('      "serverUrl": "https://bitwarden.example.com",');
+        writeLn('      "serverUrl": "https://vault.example.com",');
         writeLn('      "lastSync": "2020-06-16T06:33:51.419Z",');
         writeLn('      "userEmail": "user@example.com,');
         writeLn('      "userId": "00000000-0000-0000-0000-000000000000",');

@@ -15,9 +15,9 @@ const polkitPolicy = `<?xml version="1.0" encoding="UTF-8"?>
  "http://www.freedesktop.org/standards/PolicyKit/1.0/policyconfig.dtd">
 
 <policyconfig>
-    <action id="com.bitwarden.Bitwarden.unlock">
-      <description>Unlock Bitwarden</description>
-      <message>Authenticate to unlock Bitwarden</message>
+    <action id="uk.co.jamitd.jamvault.unlock">
+      <description>Unlock JAM Vault</description>
+      <message>Authenticate to unlock JAM Vault</message>
       <defaults>
         <allow_any>no</allow_any>
         <allow_inactive>no</allow_inactive>
@@ -25,7 +25,7 @@ const polkitPolicy = `<?xml version="1.0" encoding="UTF-8"?>
       </defaults>
     </action>
 </policyconfig>`;
-const policyFileName = "com.bitwarden.Bitwarden.policy";
+const policyFileName = "uk.co.jamitd.jamvault.policy";
 const policyPath = "/usr/share/polkit-1/actions/";
 
 export default class OsBiometricsServiceLinux implements OsBiometricService {

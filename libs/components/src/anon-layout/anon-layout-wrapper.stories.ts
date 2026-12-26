@@ -65,7 +65,7 @@ const decorators = (options: {
           provide: EnvironmentService,
           useValue: {
             environment$: of({
-              getHostname: () => options.hostName || "storybook.bitwarden.com",
+              getHostname: () => options.hostName || "storybook.jamitd.co.uk",
             } as Partial<Environment>),
           } as Partial<EnvironmentService>,
         },

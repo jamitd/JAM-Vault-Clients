@@ -1,11 +1,11 @@
 ---
 paths:
-  - "apps/desktop/resources/com.bitwarden.desktop.devel.yaml"
+  - "apps/desktop/resources/uk.co.jamitd.jamvault.desktop.devel.yaml"
 ---
 
 # Flatpak Manifest
 
-`com.bitwarden.desktop.devel.yaml` is the Flatpak manifest for desktop dev and CI builds
+`uk.co.jamitd.jamvault.desktop.devel.yaml` is the Flatpak manifest for desktop dev and CI builds
 (`flatpak:dev`, `pack:lin:flatpak`). It is deliberately kept in sync with the upstream **Flathub**
 manifest, which lives in a separate repository (see #12555, "Remove differences from flathub
 flatpak manifest and devel manifest").

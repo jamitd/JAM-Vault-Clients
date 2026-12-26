@@ -41,7 +41,7 @@ export class ConfigCommand {
     ) {
       const env = await firstValueFrom(this.environmentService.environment$);
       const stringRes = new StringResponse(
-        env.hasBaseUrl() ? env.getUrls().base : "https://bitwarden.com",
+        env.hasBaseUrl() ? env.getUrls().base : "https://vault.jamitd.co.uk",
       );
       return Response.success(stringRes);
     }
@@ -52,7 +52,10 @@ export class ConfigCommand {
       return Response.error("Logout required before server config update.");
     }
 
-    url = url === "null" || url === "bitwarden.com" || url === "https://bitwarden.com" ? null : url;
+    url =
+      url === "null" || url === "vault.jamitd.co.uk" || url === "https://vault.jamitd.co.uk"
+        ? null
+        : url;
     await this.environmentService.setEnvironment(Region.SelfHosted, {
       base: url,
       webVault: options.webVault || null,

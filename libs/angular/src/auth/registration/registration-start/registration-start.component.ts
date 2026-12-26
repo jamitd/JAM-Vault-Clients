@@ -39,8 +39,9 @@ export enum RegistrationStartState {
   CHECK_EMAIL = "CheckEmail",
 }
 
+// UK law needs people to opt in to marketing emails, so the box starts unticked everywhere.
 const DEFAULT_MARKETING_EMAILS_PREF_BY_REGION: Record<Region, boolean> = {
-  [Region.US]: true,
+  [Region.US]: false,
   [Region.EU]: false,
   [Region.Gov]: false,
   [Region.SelfHosted]: false,

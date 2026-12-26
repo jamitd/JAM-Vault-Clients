@@ -157,13 +157,13 @@ fn open_log_file() -> Result<std::fs::File, Box<dyn std::error::Error>> {
     }
     if let Ok(portable_path) = std::env::var("PORTABLE_EXECUTABLE_DIR") {
         return Ok(open(
-            PathBuf::from(portable_path).join("bitwarden-appdata"),
+            PathBuf::from(portable_path).join("jamvault-appdata"),
         )?);
     }
 
     // The plugin name matches the Electron `productName` that names the `userData` folder.
     let product_name =
-        read_plugin_config_file()?.map_or_else(|| "Bitwarden".to_string(), |config| config.name);
+        read_plugin_config_file()?.map_or_else(|| "JAM Vault".to_string(), |config| config.name);
 
     let unsandboxed_path =
         PathBuf::from(std::env::var("APPDATA").expect("%APPDATA% to be defined"))

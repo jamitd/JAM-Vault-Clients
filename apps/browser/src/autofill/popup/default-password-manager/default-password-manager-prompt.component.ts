@@ -11,7 +11,7 @@ import { Router } from "@angular/router";
 import { firstValueFrom, map } from "rxjs";
 
 import { AbstractThemingService } from "@bitwarden/angular/platform/services/theming/theming.service.abstraction";
-import { BitwardenLogo } from "@bitwarden/assets/svg";
+import { JamTextLogo } from "@bitwarden/assets/svg";
 import { BrowserClientVendors } from "@bitwarden/common/autofill/constants";
 import { ThemeTypes } from "@bitwarden/common/platform/enums";
 import {
@@ -77,7 +77,7 @@ export class DefaultPasswordManagerPromptComponent implements OnInit {
     { initialValue: false },
   );
 
-  protected readonly logo = BitwardenLogo;
+  protected readonly logo = JamTextLogo;
   protected readonly backgroundIllustration = computed(() =>
     this.isDarkTheme() ? DefaultPasswordBackgroundDark : DefaultPasswordBackgroundLight,
   );

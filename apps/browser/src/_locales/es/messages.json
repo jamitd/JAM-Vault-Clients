@@ -1,16 +1,16 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "JAM Vault"
   },
   "appLogoLabel": {
-    "message": "Logo de Bitwarden"
+    "message": "Logo de JAM Vault"
   },
   "extName": {
-    "message": "Bitwarden - Administrador de contraseñas",
+    "message": "JAM Vault - Administrador de contraseñas",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Administrador de contraseñas Bitwarden Beta",
+    "message": "Administrador de contraseñas JAM Vault Beta",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDescV2": {
@@ -27,13 +27,13 @@
     "message": "Crear cuenta"
   },
   "welcomeToBitwarden": {
-    "message": "Te damos la bienvenida a Bitwarden"
+    "message": "Te damos la bienvenida a JAM Vault"
   },
   "createYourAccountOrLogIn": {
     "message": "Crea tu cuenta o inicia sesión"
   },
   "newToBitwarden": {
-    "message": "¿Nuevo en Bitwarden?"
+    "message": "¿Nuevo en JAM Vault?"
   },
   "logInWithPasskey": {
     "message": "Iniciar sesión con clave de acceso"
@@ -330,19 +330,19 @@
     "message": "¿Continuar a la aplicación web?"
   },
   "continueToWebAppDesc": {
-    "message": "Explora más funcionalidades de tu cuenta de Bitwarden en la aplicación web."
+    "message": "Explora más funcionalidades de tu cuenta de JAM Vault en la aplicación web."
   },
   "continueToHelpCenter": {
     "message": "¿Continuar al Centro de Ayuda?"
   },
   "continueToHelpCenterDesc": {
-    "message": "Obtén más sobre cómo utilizar Bitwarden en el Centro de Ayuda."
+    "message": "Obtén más sobre cómo utilizar JAM Vault en el Centro de Ayuda."
   },
   "continueToBrowserExtensionStore": {
     "message": "¿Continuar a la tienda de extensiones del navegador?"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "Ayuda a otros a averiguar si Bitwarden es correcto para ellos. Visita la tienda de extensiones de tu navegador y deja una calificación ahora."
+    "message": "Ayuda a otros a averiguar si JAM Vault es correcto para ellos. Visita la tienda de extensiones de tu navegador y deja una calificación ahora."
   },
   "fingerprintPhrase": {
     "message": "Frase de huella digital",
@@ -359,43 +359,43 @@
     "message": "Cerrar sesión"
   },
   "aboutBitwarden": {
-    "message": "Acerca de Bitwarden"
+    "message": "Acerca de JAM Vault"
   },
   "about": {
     "message": "Acerca de"
   },
   "moreFromBitwarden": {
-    "message": "Más de Bitwarden"
+    "message": "Más de JAM Vault"
   },
   "continueToBitwardenDotCom": {
-    "message": "¿Continuar a bitwarden.com?"
+    "message": "¿Continuar a jamitd.co.uk?"
   },
   "bitwardenForBusiness": {
-    "message": "Bitwarden para Empresas"
+    "message": "JAM Vault para Empresas"
   },
   "bitwardenAuthenticator": {
-    "message": "Bitwarden Authenticator"
+    "message": "JAM Vault Authenticator"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "Bitwarden Authenticator te permite almacenar claves de autenticación y generar códigos TOTP para flujos de verificación de 2 pasos. Más información en el sitio web de bitwarden.com"
+    "message": "JAM Vault Authenticator te permite almacenar claves de autenticación y generar códigos TOTP para flujos de verificación de 2 pasos. Más información en el sitio web de jamitd.co.uk"
   },
   "bitwardenSecretsManager": {
-    "message": "Bitwarden Secrets Manager"
+    "message": "JAM Vault Secrets Manager"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "Almacena, administra y comparte de forma segura secretos de desarrollador con Bitwarden Secrets Manager. Obtén más información en el sitio web de bitwarden.com."
+    "message": "Almacena, administra y comparte de forma segura secretos de desarrollador con JAM Vault Secrets Manager. Obtén más información en el sitio web de jamitd.co.uk."
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Crea experiencias de inicio de sesión fluidas y seguras, libres de contraseñas tradicionales, con Passwordless.dev. Obtén más información en el sitio web de bitwarden.com."
+    "message": "Crea experiencias de inicio de sesión fluidas y seguras, libres de contraseñas tradicionales, con Passwordless.dev. Obtén más información en el sitio web de jamitd.co.uk."
   },
   "freeBitwardenFamilies": {
-    "message": "Bitwarden Familias gratis"
+    "message": "JAM Vault Familias gratis"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "Eres elegible para Bitwarden Familias Gratis. Canjea esta oferta hoy mismo en la aplicación web."
+    "message": "Eres elegible para JAM Vault Familias Gratis. Canjea esta oferta hoy mismo en la aplicación web."
   },
   "version": {
     "message": "Versión"
@@ -475,13 +475,13 @@
     "message": "Ayuda y comentarios"
   },
   "helpCenter": {
-    "message": "Centro de ayuda de Bitwarden"
+    "message": "Centro de ayuda de JAM Vault"
   },
   "communityForums": {
-    "message": "Explora los foros de la comunidad Bitwarden"
+    "message": "Explora los foros de la comunidad JAM Vault"
   },
   "contactSupport": {
-    "message": "Contactar al soporte de Bitwarden"
+    "message": "Contactar al soporte de JAM Vault"
   },
   "sync": {
     "message": "Sincronizar"
@@ -503,7 +503,7 @@
     "message": "Genera automáticamente contraseñas fuertes y únicas para tus accesos."
   },
   "bitWebVaultApp": {
-    "message": "Aplicación web de Bitwarden"
+    "message": "Aplicación web de JAM Vault"
   },
   "select": {
     "message": "Seleccionar"
@@ -899,8 +899,8 @@
     "message": "Descargar y después compartir el informe de diagnóstico con"
   },
   "bitwardenSupport": {
-    "message": "Soporte de Bitwarden",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "Soporte de JAM Vault",
+    "description": "Link text following the troubleshooting description sentence. 'JAM Vault' should not be translated."
   },
   "download": {
     "message": "Descargar"
@@ -941,7 +941,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
@@ -953,7 +953,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.jamitd.co.uk"
       }
     }
   },
@@ -1116,10 +1116,10 @@
     "message": "Hacer la verificación en dos pasos sencilla"
   },
   "totpHelper": {
-    "message": "Bitwarden puede almacenar y rellenar códigos de verificación en dos pasos. Copia y pega la clave en este campo."
+    "message": "JAM Vault puede almacenar y rellenar códigos de verificación en dos pasos. Copia y pega la clave en este campo."
   },
   "totpHelperWithCapture": {
-    "message": "Bitwarden puede almacenar y llenar códigos de verificación en dos pasos. Seleccione el icono de la cámara para tomar una captura de pantalla del código QR de este sitio web, o copie y pegue la clave en este campo."
+    "message": "JAM Vault puede almacenar y llenar códigos de verificación en dos pasos. Seleccione el icono de la cámara para tomar una captura de pantalla del código QR de este sitio web, o copie y pegue la clave en este campo."
   },
   "learnMoreAboutAuthenticators": {
     "message": "Más información sobre los autenticadores"
@@ -1206,10 +1206,10 @@
     "message": "Introduce un nombre."
   },
   "twoStepLoginConfirmation": {
-    "message": "La autenticación en dos pasos hace que tu cuenta sea mucho más segura, requiriendo que introduzcas un código de seguridad de una aplicación de autenticación cada vez que accedes. La autenticación en dos pasos puede ser habilitada en la caja fuerte web de bitwarden.com. ¿Quieres visitar ahora el sitio web?"
+    "message": "La autenticación en dos pasos hace que tu cuenta sea mucho más segura, requiriendo que introduzcas un código de seguridad de una aplicación de autenticación cada vez que accedes. La autenticación en dos pasos puede ser habilitada en la caja fuerte web de jamitd.co.uk. ¿Quieres visitar ahora el sitio web?"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "Haz tu cuenta más segura al configurar el inicio de sesión en dos pasos en la aplicación web de Bitwarden."
+    "message": "Haz tu cuenta más segura al configurar el inicio de sesión en dos pasos en la aplicación web de JAM Vault."
   },
   "twoStepLoginConfirmationTitle": {
     "message": "¿Continuar en la aplicación web?"
@@ -1260,7 +1260,7 @@
   },
   "addDomain": {
     "message": "Añadir dominio",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'jamitd.co.uk') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "Elemento añadido"
@@ -1368,7 +1368,7 @@
     "message": "Ir a ajustes"
   },
   "notificationAddDesc": {
-    "message": "¿Debería Bitwarden recordar esta contraseña por ti?"
+    "message": "¿Debería JAM Vault recordar esta contraseña por ti?"
   },
   "notificationAddSave": {
     "message": "Guardar"
@@ -1404,11 +1404,11 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "guardado en Bitwarden.",
+    "message": "guardado en JAM Vault.",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "actualizado en Bitwarden.",
+    "message": "actualizado en JAM Vault.",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -1506,13 +1506,13 @@
     "message": "Solicita guardar nuevas claves de acceso o inicia sesión con claves de acceso almacenadas en tu caja fuerte. Se aplica a todas las cuentas que hayan iniciado sesión."
   },
   "notificationChangeDesc": {
-    "message": "¿Desea actualizar esta contraseña en Bitwarden?"
+    "message": "¿Desea actualizar esta contraseña en JAM Vault?"
   },
   "notificationChangeSave": {
     "message": "Actualizar"
   },
   "notificationUnlockDesc": {
-    "message": "Desbloquea tu caja fuerte de Bitwarden para completar la solicitud de autocompletado."
+    "message": "Desbloquea tu caja fuerte de JAM Vault para completar la solicitud de autocompletado."
   },
   "notificationUnlock": {
     "message": "Desbloquear"
@@ -1536,7 +1536,7 @@
     "message": "Autofill now works on more sites"
   },
   "fillAssistDefaultOnDialogBody": {
-    "message": "Fill assist is now on. It uses rules built for popular sites' login pages to help Bitwarden autofill more reliably. You can turn it off anytime in Settings."
+    "message": "Fill assist is now on. It uses rules built for popular sites' login pages to help JAM Vault autofill more reliably. You can turn it off anytime in Settings."
   },
   "goToSettings": {
     "message": "Go to Settings"
@@ -1813,10 +1813,10 @@
     "message": "Esta contraseña se utilizará para exportar e importar este archivo"
   },
   "accountRestrictedOptionDescription": {
-    "message": "Utiliza la clave de cifrado de tu cuenta, derivada del nombre de usuario y la contraseña maestra de tu cuenta, para cifrar la exportación y restringir la importación solo a la cuenta actual de Bitwarden."
+    "message": "Utiliza la clave de cifrado de tu cuenta, derivada del nombre de usuario y la contraseña maestra de tu cuenta, para cifrar la exportación y restringir la importación solo a la cuenta actual de JAM Vault."
   },
   "passwordProtectedOptionDescription": {
-    "message": "Establece una contraseña de archivo para cifrar la exportación e importarlo a cualquier cuenta de Bitwarden utilizando la contraseña para el descifrado."
+    "message": "Establece una contraseña de archivo para cifrar la exportación e importarlo a cualquier cuenta de JAM Vault utilizando la contraseña para el descifrado."
   },
   "exportTypeHeading": {
     "message": "Tipo de exportación"
@@ -1849,7 +1849,7 @@
     "message": "Esta exportación encripta tus datos utilizando la clave de encriptación de tu cuenta. Si alguna vez cambias la clave de encriptación de tu cuenta, deberás exportar de nuevo, ya que no podrás descifrar este archivo exportado."
   },
   "encExportAccountWarningDesc": {
-    "message": "Las claves de encriptación de las cuentas son únicas para cada cuenta de usuario de Bitwarden, por lo que no se puede importar un archivo exportado y encriptado a una cuenta diferente."
+    "message": "Las claves de encriptación de las cuentas son únicas para cada cuenta de usuario de JAM Vault, por lo que no se puede importar un archivo exportado y encriptado a una cuenta diferente."
   },
   "exportMasterPassword": {
     "message": "Introduce tu contraseña maestra para exportar la información de tu caja fuerte."
@@ -1873,7 +1873,7 @@
     "message": "Añadir carpeta compartida"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "Bitwarden para Empresas te permite compartir los elementos de tu caja fuerte con otras personas mediante una organización. Obtén más información en el sitio web de bitwarden.com."
+    "message": "JAM Vault para Empresas te permite compartir los elementos de tu caja fuerte con otras personas mediante una organización. Obtén más información en el sitio web de jamitd.co.uk."
   },
   "movedItemToOrg": {
     "message": "$ITEMNAME$ se desplazó a $ORGNAME$",
@@ -2033,7 +2033,7 @@
     "message": "Gestionar membresía"
   },
   "premiumManageAlert": {
-    "message": "Puedes gestionar tu membresía en la caja fuerte web de bitwarden.com. ¿Quieres visitar el sitio web ahora?"
+    "message": "Puedes gestionar tu membresía en la caja fuerte web de jamitd.co.uk. ¿Quieres visitar el sitio web ahora?"
   },
   "premiumRefresh": {
     "message": "Actualizar membresía"
@@ -2081,7 +2081,7 @@
     "message": "Comprar Premium"
   },
   "premiumPurchaseAlertV2": {
-    "message": "Puedes comprar el Premium desde los ajustes de tu cuenta en la aplicación web de Bitwarden."
+    "message": "Puedes comprar el Premium desde los ajustes de tu cuenta en la aplicación web de JAM Vault."
   },
   "premiumFeatures": {
     "message": "Actualiza a Premium y recibe:"
@@ -2187,8 +2187,8 @@
     "message": "Aplicación de autenticación"
   },
   "authenticatorAppDescV2": {
-    "message": "Introduce un código generado por una aplicación de autenticación como Bitwarden Authenticator.",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "Introduce un código generado por una aplicación de autenticación como JAM Vault Authenticator.",
+    "description": "'JAM Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Llave de seguridad Yubico OTP"
@@ -2220,7 +2220,7 @@
     "message": "Entorno de alojamiento propio"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Especifica la dirección URL base de la instalación de Bitwarden alojada localmente. Ejemplo: https://bitwarden.company.com"
+    "message": "Especifica la dirección URL base de la instalación de JAM Vault alojada localmente. Ejemplo: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Para una configuración avanzada, puedes especificar la dirección URL base de cada servicio de forma independiente."
@@ -2273,7 +2273,7 @@
     "message": "Encuentra fácilmente sugerencias de autocompletado"
   },
   "autofillSpotlightDesc": {
-    "message": "Desactiva los ajustes de autocompletado de tu navegador para que no entren en conflicto con Bitwarden."
+    "message": "Desactiva los ajustes de autocompletado de tu navegador para que no entren en conflicto con JAM Vault."
   },
   "turnOffBrowserAutofill": {
     "message": "Desactivar autocompletado de $BROWSER$",
@@ -2333,7 +2333,7 @@
     "message": "Filtrar sugerencias según los valores introducidos en los campos"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "¿Cómo protege Bitwarden sus datos contra el phishing?"
+    "message": "¿Cómo protege JAM Vault sus datos contra el phishing?"
   },
   "currentWebsite": {
     "message": "Web actual"
@@ -3281,7 +3281,7 @@
     "message": "Contraseña maestra débil"
   },
   "weakMasterPasswordDesc": {
-    "message": "La contraseña maestra que ha elegido es débil. Debe usar una contraseña maestra fuerte (o una frase de contraseña) para proteger adecuadamente su cuenta de Bitwarden. ¿Está seguro de que desea utilizar esta contraseña maestra?"
+    "message": "La contraseña maestra que ha elegido es débil. Debe usar una contraseña maestra fuerte (o una frase de contraseña) para proteger adecuadamente su cuenta de JAM Vault. ¿Está seguro de que desea utilizar esta contraseña maestra?"
   },
   "rotateAccountEncKey": {
     "message": "También rotar la clave de cifrado de mi cuenta"
@@ -3293,7 +3293,7 @@
     "message": "¿Estás seguro de que quieres rotar la clave cifrado de tu cuenta?"
   },
   "updateEncryptionKeyWarning": {
-    "message": "Tras actualizar tu clave de cifrado, es obligatorio cerrar sesión e iniciar sesión de nuevo en todas las aplicaciones de Bitwarden que estés utilizando actualmente (como la app o extensiones de navegador). Si no se cierra e inicia sesión de nuevo (lo cual descarga su nueva clave de cifrado), se podrían corromper los datos. Intentaremos cerrar sesión automáticamente, sin embargo, esto podría demorarse."
+    "message": "Tras actualizar tu clave de cifrado, es obligatorio cerrar sesión e iniciar sesión de nuevo en todas las aplicaciones de JAM Vault que estés utilizando actualmente (como la app o extensiones de navegador). Si no se cierra e inicia sesión de nuevo (lo cual descarga su nueva clave de cifrado), se podrían corromper los datos. Intentaremos cerrar sesión automáticamente, sin embargo, esto podría demorarse."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "Las exportaciones restringidas a la cuenta que hayas guardado dejarán de ser válidas."
@@ -3321,10 +3321,10 @@
     "message": "Establecer PIN"
   },
   "setYourPinCode": {
-    "message": "Establece tu código PIN para desbloquear Bitwarden. Tus ajustes de PIN se reiniciarán si alguna vez cierras tu sesión completamente de la aplicación."
+    "message": "Establece tu código PIN para desbloquear JAM Vault. Tus ajustes de PIN se reiniciarán si alguna vez cierras tu sesión completamente de la aplicación."
   },
   "setPinCode": {
-    "message": "Puedes usar este PIN para desbloquear Bitwarden. Tu PIN se reiniciará si alguna vez cierras la sesión de la aplicación por completo."
+    "message": "Puedes usar este PIN para desbloquear JAM Vault. Tu PIN se reiniciará si alguna vez cierras la sesión de la aplicación por completo."
   },
   "pinRequired": {
     "message": "Código PIN requerido."
@@ -3345,7 +3345,7 @@
     "message": "Esperando la confirmación por parte del escritorio"
   },
   "awaitDesktopDesc": {
-    "message": "Por favor confirma el uso de biométricos en la aplicación de escritorio de Bitwarden para habilitar el uso de biométricos en el navegador."
+    "message": "Por favor confirma el uso de biométricos en la aplicación de escritorio de JAM Vault para habilitar el uso de biométricos en el navegador."
   },
   "lockWithMasterPassOnRestart": {
     "message": "Bloquear con contraseña maestra al reiniciar el navegador"
@@ -3460,7 +3460,7 @@
     "message": "El formulario está alojado por un dominio diferente al URI de su registro guardado. Elija OK para autorrellenar de todos modos, o Cancelar para parar."
   },
   "autofillIframeWarningTip": {
-    "message": "Para prevenir esta advertencia en el futuro, guarde esta URI, $HOSTNAME$, en su elemento de inicio de sesión de Bitwarden para este sitio.",
+    "message": "Para prevenir esta advertencia en el futuro, guarde esta URI, $HOSTNAME$, en su elemento de inicio de sesión de JAM Vault para este sitio.",
     "placeholders": {
       "hostname": {
         "content": "$1",
@@ -3469,7 +3469,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "Esta página está interfiriendo con la experiencia de Bitwarden. El menú integrado de Bitwarden se ha deshabilitado temporalmente como medida de seguridad."
+    "message": "Esta página está interfiriendo con la experiencia de JAM Vault. El menú integrado de JAM Vault se ha deshabilitado temporalmente como medida de seguridad."
   },
   "setMasterPassword": {
     "message": "Establecer contraseña maestra"
@@ -3526,7 +3526,7 @@
     "message": "Su nueva contraseña maestra no cumple con los requisitos de la política."
   },
   "receiveMarketingEmails": {
-    "message": "Reciba novedades de Bitwarden en su bandeja de entrada."
+    "message": "Reciba novedades de JAM Vault en su bandeja de entrada."
   },
   "unsubscribe": {
     "message": "Cancelar suscripción"
@@ -3571,13 +3571,13 @@
     "message": "La integración con el navegador se encuentra deshabilitada"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "La integración con el navegador se encuentra deshabilitada en la aplicación de escritorio de Bitwarden. Favor de habilitarla en los ajustes dentro de la aplicación de escritorio."
+    "message": "La integración con el navegador se encuentra deshabilitada en la aplicación de escritorio de JAM Vault. Favor de habilitarla en los ajustes dentro de la aplicación de escritorio."
   },
   "startDesktopTitle": {
-    "message": "Inicia la aplicación de escritorio de Bitwarden"
+    "message": "Inicia la aplicación de escritorio de JAM Vault"
   },
   "startDesktopDesc": {
-    "message": "La aplicación de escritorio de Bitwarden necesita iniciarse para poder utilizar ésta función."
+    "message": "La aplicación de escritorio de JAM Vault necesita iniciarse para poder utilizar ésta función."
   },
   "errorEnableBiometricTitle": {
     "message": "No fue posible habilitar biométricos"
@@ -3631,13 +3631,13 @@
     "message": "Fallo de biométrica"
   },
   "biometricsFailedDesc": {
-    "message": "No se pueden completar la biométrica, considere usar una contraseña maestra o cerrar la sesión. Si esto persiste, póngase en contacto con el soporte de Bitwarden."
+    "message": "No se pueden completar la biométrica, considere usar una contraseña maestra o cerrar la sesión. Si esto persiste, póngase en contacto con el soporte de JAM Vault."
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "Permiso no proporcionado"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "Sin permiso para comunicarse con la aplicación de escritorio de Bitwarden, no podemos proporcionar biometría en la extensión del navegador. Inténtelo de nuevo."
+    "message": "Sin permiso para comunicarse con la aplicación de escritorio de JAM Vault, no podemos proporcionar biometría en la extensión del navegador. Inténtelo de nuevo."
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "Error de solicitud de permiso"
@@ -3674,7 +3674,7 @@
     "message": "Dominios excluidos"
   },
   "excludedDomainsDesc": {
-    "message": "Bitwarden no pedirá que se guarden los datos de acceso para estos dominios. Debe actualizar la página para que los cambios surtan efecto."
+    "message": "JAM Vault no pedirá que se guarden los datos de acceso para estos dominios. Debe actualizar la página para que los cambios surtan efecto."
   },
   "blockedDomainsDesc": {
     "message": "El autorrelleno y otras funcionalidades relacionadas no se ofrecerán para estos sitios web. Debe actualizar la página para que los cambios surtan efecto."
@@ -3806,24 +3806,24 @@
     "message": "Ilustración de una lista de inicios de sesión en riesgo."
   },
   "welcomeDialogGraphicAlt": {
-    "message": "Ilustración del diseño de la página de la caja fuerte de Bitwarden."
+    "message": "Ilustración del diseño de la página de la caja fuerte de JAM Vault."
   },
   "generatePasswordSlideDesc": {
-    "message": "Genera rápidamente una contraseña segura y única con el menú de autocompletado de Bitwarden en el sitio en riesgo.",
+    "message": "Genera rápidamente una contraseña segura y única con el menú de autocompletado de JAM Vault en el sitio en riesgo.",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "Ilustración del menú de autocompletado de Bitwarden mostrando una contraseña generada."
+    "message": "Ilustración del menú de autocompletado de JAM Vault mostrando una contraseña generada."
   },
   "updateInBitwarden": {
-    "message": "Actualizar en Bitwarden"
+    "message": "Actualizar en JAM Vault"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "Bitwarden le pedirá entonces que actualice la contraseña en el gestor de contraseñas.",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "message": "JAM Vault le pedirá entonces que actualice la contraseña en el gestor de contraseñas.",
+    "description": "Description of the update in JAM Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "Ilustración de una notificación de Bitwarden que solicita al usuario actualizar el inicio de sesión."
+    "message": "Ilustración de una notificación de JAM Vault que solicita al usuario actualizar el inicio de sesión."
   },
   "turnOnAutofill": {
     "message": "Activar autorrelleno"
@@ -3877,11 +3877,11 @@
   },
   "send": {
     "message": "Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "Detalles del Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "Texto"
@@ -3894,18 +3894,18 @@
   },
   "fileSendUpgradeTitle": {
     "message": "Send files without the risk",
-    "description": "Title of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'Bitwarden Send'. It should be translated."
+    "description": "Title of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'JAM Vault Send'. It should be translated."
   },
   "fileSendUpgradeDescription": {
     "message": "Send files like tax returns, contracts, and IDs securely — and skip the risky email attachments.",
-    "description": "Body of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'Bitwarden Send'. It should be translated. 'IDs' means identity documents."
+    "description": "Body of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'JAM Vault Send'. It should be translated. 'IDs' means identity documents."
   },
   "item": {
     "message": "Elemento"
   },
   "sendsCount": {
     "message": "$COUNT$ Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "count": {
         "content": "$1",
@@ -3915,11 +3915,11 @@
   },
   "oneSendCount": {
     "message": "1 Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsTitleNoItemsV2": {
     "message": "No tienes ningún Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsBodyNoItemsV2": {
     "message": "Comparte texto o archivos de forma segura con cualquiera. Tu información se cifrará de extremo a extremo."
@@ -3929,7 +3929,7 @@
   },
   "allSends": {
     "message": "Todos los Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "Número máximo de accesos alcanzado",
@@ -3949,7 +3949,7 @@
   },
   "copySendLink": {
     "message": "Copiar enlace Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "removeAuth": {
     "message": "Quitar la contraseña o la verificación por correo electrónico"
@@ -3962,11 +3962,11 @@
   },
   "deletedSend": {
     "message": "Send eliminado",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Enlace Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "disabled": {
     "message": "Desactivado"
@@ -3988,34 +3988,34 @@
   },
   "removeSendPasswordConfirmation": {
     "message": "¿Seguro que quieres quitar el requisito de contraseña de este Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "removeSendEmailVerificationConfirmation": {
     "message": "¿Seguro que quieres quitar el requisito de verificación por correo electrónico de este Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSend": {
     "message": "Eliminar Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "¿Está seguro de que desea eliminar este Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "¿Estás seguro de que quieres eliminar permanentemente este Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "editSend": {
     "message": "Editar Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "Fecha de eliminación"
   },
   "deletionDateDescV2": {
     "message": "El Send se borrará permanentemente en esta fecha.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "Fecha de caducidad"
@@ -4037,38 +4037,38 @@
   },
   "createSend": {
     "message": "Crear Envío nuevo",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Crear Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "newPassword": {
     "message": "Nueva contraseña"
   },
   "sendDisabled": {
     "message": "Envío desactivado",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "Debido a una política empresarial, sólo puede eliminar el existente Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Envío creado",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "¡Send creado con éxito!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "El Send estará disponible a cualquiera que tenga el enlace durante la próxima hora.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "El Send estará disponible a cualquier que tenga el enlace durante las próximas $HOURS$ horas.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -4078,11 +4078,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "El Send estará disponible a cualquier que tenga el enlace durante el próximo día.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "El Send estará disponible a cualquier que tenga el enlace durante los próximos $DAYS$ días.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -4101,7 +4101,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "Copia y comparte este enlace de Send. El Send estará disponible para cualquiera con el enlace para las siguientes $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -4111,7 +4111,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "Copie y comparta este enlace de Send. El Send estará disponible para cualquiera que tenga el enlace y la contraseña que establezca durante los próximos $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -4121,7 +4121,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "Copia y comparte este enlace de Send. Puede ser visto por las personas que especificaste para las siguientes $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -4131,11 +4131,11 @@
   },
   "sendLinkCopied": {
     "message": "Enlace del Send copiado",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Envío editado",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "popOut": {
     "message": "Salir"
@@ -4393,10 +4393,10 @@
     "message": "Error al obtener datos de autocompletado"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Bitwarden no pudo descifrar el elemento de la caja fuerte que se indica a continuación. Contacte con el servicio de atención al cliente de Bitwarden y proporcione el ID del elemento que aparece a continuación para ver si se puede recuperar."
+    "message": "JAM Vault no pudo descifrar el elemento de la caja fuerte que se indica a continuación. Contacte con el servicio de atención al cliente de JAM Vault y proporcione el ID del elemento que aparece a continuación para ver si se puede recuperar."
   },
   "couldNotDecryptVaultItems": {
-    "message": "Bitwarden no pudo descifrar los elementos de la caja fuerte que se indican a continuación. Contacte con el servicio de atención al cliente de Bitwarden y proporcione los ID de los elementos que aparecen a continuación para ver si se pueden recuperar."
+    "message": "JAM Vault no pudo descifrar los elementos de la caja fuerte que se indican a continuación. Contacte con el servicio de atención al cliente de JAM Vault y proporcione los ID de los elementos que aparecen a continuación para ver si se pueden recuperar."
   },
   "itemId": {
     "message": "ID del elemento",
@@ -4506,11 +4506,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Generado por Bitwarden.",
+    "message": "Generado por JAM Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "Sitio web: $WEBSITE$. Generado por Bitwarden.",
+    "message": "Sitio web: $WEBSITE$. Generado por JAM Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4732,7 +4732,7 @@
     "message": "Se ha enviado una notificación a tu dispositivo."
   },
   "notificationSentDevicePart1": {
-    "message": "Desbloquear Bitwarden en tu dispositivo o en el"
+    "message": "Desbloquear JAM Vault en tu dispositivo o en el"
   },
   "notificationSentDeviceAnchor": {
     "message": "web app"
@@ -5090,11 +5090,11 @@
   },
   "sendsTitleNoItems": {
     "message": "Envía información sensible de forma segura",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "Comparte archivos y datos de forma segura con cualquiera, en cualquier plataforma. Tu información permanecerá encriptada de extremo a extremo, limitando su exposición.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "Entrada requerida."
@@ -5232,15 +5232,15 @@
     "message": "Ir al contenido"
   },
   "bitwardenOverlayButton": {
-    "message": "Botón de menú de autocompletar de Bitwarden",
+    "message": "Botón de menú de autocompletar de JAM Vault",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "Alternar menú de autocompletar de bitwarden",
+    "message": "Alternar menú de autocompletar de JAM Vault",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "Menú de autocompletar de Bitwarden",
+    "message": "Menú de autocompletar de JAM Vault",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5316,7 +5316,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "Menú de relleno automático de Bitwarden disponible. Presione ↓ para seleccionar.",
+    "message": "Menú de relleno automático de JAM Vault disponible. Presione ↓ para seleccionar.",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5353,7 +5353,7 @@
     "message": "Importación correcta"
   },
   "importConfirmationBody": {
-    "message": "Has importado correctamente $AMOUNT$ elementos en Bitwarden.",
+    "message": "Has importado correctamente $AMOUNT$ elementos en JAM Vault.",
     "placeholders": {
       "amount": {
         "content": "$1",
@@ -5362,7 +5362,7 @@
     }
   },
   "importConfirmationBodySingular": {
-    "message": "Has importado correctamente 1 elemento en Bitwarden."
+    "message": "Has importado correctamente 1 elemento en JAM Vault."
   },
   "importConfirmationTipLabel": {
     "message": "Consejo:"
@@ -5372,7 +5372,7 @@
     "placeholders": {
       "filename": {
         "content": "$1",
-        "example": "bitwarden_export.json"
+        "example": "jamvault_export.json"
       }
     }
   },
@@ -5407,18 +5407,18 @@
     "message": "Algo ha salido mal..."
   },
   "openingExtensionError": {
-    "message": "No hemos podido abrir la extensión de Bitwarden para el navegador. Haz clic en el botón para abrirla ahora."
+    "message": "No hemos podido abrir la extensión de JAM Vault para el navegador. Haz clic en el botón para abrirla ahora."
   },
   "openExtension": {
     "message": "Abrir extensión"
   },
   "openingExtensionToolbarErrorPart1": {
-    "message": "No hemos podido abrir la extensión de Bitwarden para el navegador. Abre el icono de Bitwarden ",
-    "description": "This will be used as part of a larger sentence, broken up to include the Bitwarden icon. The full sentence will read 'We had trouble opening the Bitwarden browser extension. Open the Bitwarden icon [Bitwarden Icon] from the toolbar.'"
+    "message": "No hemos podido abrir la extensión de JAM Vault para el navegador. Abre el icono de JAM Vault ",
+    "description": "This will be used as part of a larger sentence, broken up to include the JAM Vault icon. The full sentence will read 'We had trouble opening the JAM Vault browser extension. Open the JAM Vault icon [JAM Vault Icon] from the toolbar.'"
   },
   "openingExtensionToolbarErrorPart2": {
     "message": " desde la barra de herramientas.",
-    "description": "This will be used as part of a larger sentence, broken up to include the Bitwarden icon. The full sentence will read 'We had trouble opening the Bitwarden browser extension. Open the Bitwarden icon [Bitwarden Icon] from the toolbar.'"
+    "description": "This will be used as part of a larger sentence, broken up to include the JAM Vault icon. The full sentence will read 'We had trouble opening the JAM Vault browser extension. Open the JAM Vault icon [JAM Vault Icon] from the toolbar.'"
   },
   "tryAgain": {
     "message": "Intentar de nuevo"
@@ -5759,7 +5759,7 @@
     "message": "Seguro desde el diseño"
   },
   "importDataSecureByDesignBody": {
-    "message": "Transferencia cifrada de extremo a extremo. Bitwarden nunca ve tus datos de inicio de sesión de $VENDOR$.",
+    "message": "Transferencia cifrada de extremo a extremo. JAM Vault nunca ve tus datos de inicio de sesión de $VENDOR$.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5934,7 +5934,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "archivo aquí a Bitwarden.",
+    "message": "archivo aquí a JAM Vault.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6503,7 +6503,7 @@
     "message": "Iniciar sesión con SSO"
   },
   "onePasswordSsoSwitchToSignInPage": {
-    "message": "Cambia a la página de inicio de sesión SSO para terminar la importación en Bitwarden."
+    "message": "Cambia a la página de inicio de sesión SSO para terminar la importación en JAM Vault."
   },
   "onePasswordSsoEncryptionKeyTransfer": {
     "message": "Transferencia de la clave de cifrado"
@@ -6728,7 +6728,7 @@
     "message": "Cuenta activa"
   },
   "bitwardenAccount": {
-    "message": "Cuenta de Bitwarden"
+    "message": "Cuenta de JAM Vault"
   },
   "availableAccounts": {
     "message": "Cuentas disponibles"
@@ -6774,8 +6774,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "La detección de coincidencias de URI es cómo Bitwarden identifica las sugerencias de autocompletado.",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "La detección de coincidencias de URI es cómo JAM Vault identifica las sugerencias de autocompletado.",
+    "description": "Explains to the user that URI match detection determines how JAM Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "\"Expresión regular\" es una opción avanzada con mayor riesgo de exponer credenciales.",
@@ -6818,24 +6818,24 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "¿Hacer de Bitwarden su administrador de contraseñas predeterminado?",
+    "message": "¿Hacer de JAM Vault su administrador de contraseñas predeterminado?",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "Pasar por alto esta opción puede causar conflictos entre el menú de autocompletar de Bitwarden y el de tu navegador.",
+    "message": "Pasar por alto esta opción puede causar conflictos entre el menú de autocompletar de JAM Vault y el de tu navegador.",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "Hacer de Bitwarden tu administrador de contraseñas predeterminado",
+    "message": "Hacer de JAM Vault tu administrador de contraseñas predeterminado",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "Mejore su experiencia de autocompletado",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set JAM Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "Se le pedirá que conceda permiso al navegador $BROWSER$ para convertir Bitwarden en su gestor de contraseñas predeterminado.",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "message": "Se le pedirá que conceda permiso al navegador $BROWSER$ para convertir JAM Vault en su gestor de contraseñas predeterminado.",
+    "description": "Description for the callout that prompts users to set JAM Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6844,11 +6844,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "No se puede establecer Bitwarden como el administrador de contraseñas predeterminado",
+    "message": "No se puede establecer JAM Vault como el administrador de contraseñas predeterminado",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "Debes otorgar permisos de privacidad del navegador a Bitwarden para establecerlo como administrador de contraseñas predeterminado.",
+    "message": "Debes otorgar permisos de privacidad del navegador a JAM Vault para establecerlo como administrador de contraseñas predeterminado.",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6856,11 +6856,11 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "Convierta Bitwarden en el gestor de contraseñas predeterminado de su navegador"
+    "message": "Convierta JAM Vault en el gestor de contraseñas predeterminado de su navegador"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "Convierta Bitwarden en su gestor de contraseñas predeterminado",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "message": "Convierta JAM Vault en su gestor de contraseñas predeterminado",
+    "description": "Label for the setting to make JAM Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "Desactive la configuración de autocompletado del navegador para evitar conflictos.",
@@ -6871,13 +6871,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "desde el mensaje del navegador para dar permiso a Bitwarden para cambiar su configuración."
+    "message": "desde el mensaje del navegador para dar permiso a JAM Vault para cambiar su configuración."
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "Desactivaremos el gestor de contraseñas integrado de su navegador para que pueda disfrutar de una experiencia de inicio de sesión segura."
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "Bitwarden se ha convertido en su gestor de contraseñas predeterminado del navegador"
+    "message": "JAM Vault se ha convertido en su gestor de contraseñas predeterminado del navegador"
   },
   "allow": {
     "message": "Permitir",
@@ -7255,16 +7255,16 @@
     "message": "Descargar Adjunto"
   },
   "downloadBitwarden": {
-    "message": "Descargar Bitwarden"
+    "message": "Descargar JAM Vault"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "Descargar Bitwarden en todos los dispositivos"
+    "message": "Descargar JAM Vault en todos los dispositivos"
   },
   "getTheMobileApp": {
     "message": "Obtén la aplicación móvil"
   },
   "getTheMobileAppDesc": {
-    "message": "Acceda a sus contraseñas sobre la marcha con la aplicación móvil de Bitwarden."
+    "message": "Acceda a sus contraseñas sobre la marcha con la aplicación móvil de JAM Vault."
   },
   "getTheDesktopApp": {
     "message": "Obtén la aplicación de escritorio"
@@ -7273,7 +7273,7 @@
     "message": "Acceda a su caja fuerte sin un navegador, luego configure el desbloqueo con biometría para agilizar el desbloqueo tanto en la aplicación de escritorio como en la extensión del navegador."
   },
   "downloadFromBitwardenNow": {
-    "message": "Descarga desde bitwarden.com ahora"
+    "message": "Descarga desde jamitd.co.uk ahora"
   },
   "getItOnGooglePlay": {
     "message": "Consíguela en Google Play"
@@ -7325,7 +7325,7 @@
     "message": "Clave de autenticador"
   },
   "authenticatorKeyDescription": {
-    "message": "Bitwarden stores authenticator keys, so they're safe even if your device is lost or stolen. With Premium, you get built-in TOTP code generation."
+    "message": "JAM Vault stores authenticator keys, so they're safe even if your device is lost or stolen. With Premium, you get built-in TOTP code generation."
   },
   "deleteAuthenticatorKey": {
     "message": "Delete authenticator key"
@@ -7384,7 +7384,7 @@
   },
   "unsupportedAppPairing": {
     "message": "Unsupported app pairing",
-    "description": "Shown instead of an application name when the saved desktop app pairing uses a format version that this version of Bitwarden doesn't support."
+    "description": "Shown instead of an application name when the saved desktop app pairing uses a format version that this version of JAM Vault doesn't support."
   },
   "websiteAdded": {
     "message": "Sitio web añadido"
@@ -7686,15 +7686,15 @@
   },
   "fileSends": {
     "message": "Sends de Archivo",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "textSends": {
     "message": "Sends de Texto",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "itemSends": {
     "message": "Sends de elementos",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "accountActions": {
     "message": "Acciones de cuenta"
@@ -7796,10 +7796,10 @@
     "message": "El desbloqueo biométrico no está disponible debido a archivos de sistema mal configurados."
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "El desbloqueo biométrico no está disponible porque la aplicación de escritorio de Bitwarden está cerrada."
+    "message": "El desbloqueo biométrico no está disponible porque la aplicación de escritorio de JAM Vault está cerrada."
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "El desbloqueo biométrico no está disponible porque no está habilitado para $EMAIL$ en la aplicación de escritorio Bitwarden.",
+    "message": "El desbloqueo biométrico no está disponible porque no está habilitado para $EMAIL$ en la aplicación de escritorio JAM Vault.",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7831,8 +7831,8 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "Guardar en Bitwarden",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "message": "Guardar en JAM Vault",
+    "description": "Confirmation message for saving a login to JAM Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "Espacio",
@@ -8069,13 +8069,13 @@
     "message": "Usa carpetas para organizar los elementos de tu caja fuerte. Son solo para ti: nadie más las verá ni las usará."
   },
   "introCarouselLabel": {
-    "message": "Bienvenido a Bitwarden"
+    "message": "Bienvenido a JAM Vault"
   },
   "securityPrioritized": {
     "message": "Seguridad, priorizada"
   },
   "securityPrioritizedBody": {
-    "message": "Guarde inicios de sesión, tarjetas e identidades en su caja fuerte segura. Bitwarden utiliza cifrado de extremo a extremo de conocimiento cero para proteger lo que es importante para usted."
+    "message": "Guarde inicios de sesión, tarjetas e identidades en su caja fuerte segura. JAM Vault utiliza cifrado de extremo a extremo de conocimiento cero para proteger lo que es importante para usted."
   },
   "quickLogin": {
     "message": "Inicio de sesión rápido y sencillo"
@@ -8093,7 +8093,7 @@
     "message": "Tus datos, dónde y cuándo los necesites"
   },
   "secureDevicesBody": {
-    "message": "Guarda contraseñas ilimitadas a través de dispositivos ilimitados con aplicaciones móviles, de navegador y de escritorio de Bitwarden."
+    "message": "Guarda contraseñas ilimitadas a través de dispositivos ilimitados con aplicaciones móviles, de navegador y de escritorio de JAM Vault."
   },
   "nudgeBadgeAria": {
     "message": "1 notificación"
@@ -8102,7 +8102,7 @@
     "message": "Importar contraseñas existentes"
   },
   "emptyVaultNudgeBody": {
-    "message": "Usa el importador para transferir rápidamente inicios de sesión a Bitwarden sin añadirlos manualmente."
+    "message": "Usa el importador para transferir rápidamente inicios de sesión a JAM Vault sin añadirlos manualmente."
   },
   "emptyVaultNudgeButton": {
     "message": "Importar ahora"
@@ -8138,7 +8138,7 @@
     "placeholders": {
       "product": {
         "content": "$1",
-        "example": "Bitwarden Phishing Blocker"
+        "example": "JAM Vault Phishing Blocker"
       }
     }
   },
@@ -8214,7 +8214,7 @@
     "message": "Acerca de este ajuste"
   },
   "permitCipherDetailsDescription": {
-    "message": "Bitwarden utilizará los URI de inicio de sesión guardados para identificar qué icono o URL de cambio de contraseña debe utilizarse para mejorar su experiencia. No se recopila ni guarda información cuando utiliza este servicio."
+    "message": "JAM Vault utilizará los URI de inicio de sesión guardados para identificar qué icono o URL de cambio de contraseña debe utilizarse para mejorar su experiencia. No se recopila ni guarda información cuando utiliza este servicio."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "Añada 3 botones de copia rápida junto a los elementos para copiar su nombre de usuario, contraseña o código de verificación al portapapeles."
@@ -8223,7 +8223,7 @@
     "message": "No tienes permisos para ver esta página. Intenta iniciar sesión con otra cuenta."
   },
   "wasmNotSupported": {
-    "message": "WebAssembly no está soportado por tu navegador o no está habilitado. WebAssembly es necesario para usar la aplicación de Bitwarden.",
+    "message": "WebAssembly no está soportado por tu navegador o no está habilitado. WebAssembly es necesario para usar la aplicación de JAM Vault.",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8326,7 +8326,7 @@
     "message": "Error: No se puede descifrar"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "Su organización ya no utiliza contraseñas maestras para iniciar sesión en Bitwarden. Para continuar, verifique la organización y el dominio."
+    "message": "Su organización ya no utiliza contraseñas maestras para iniciar sesión en JAM Vault. Para continuar, verifique la organización y el dominio."
   },
   "continueWithLogIn": {
     "message": "Continuar con el inicio de sesión"
@@ -8412,7 +8412,7 @@
     "message": "Establezca un método de desbloqueo para cambiar su acción de tiempo de espera"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "Gestionado por la aplicación de escritorio de Bitwarden. Abra la aplicación de escritorio para editar."
+    "message": "Gestionado por la aplicación de escritorio de JAM Vault. Abra la aplicación de escritorio para editar."
   },
   "percentageCompleted": {
     "message": "$PERCENT$% completado",
@@ -8505,20 +8505,20 @@
     "message": "Introduce varios correos electrónicos separándolos con una coma."
   },
   "emailPlaceholder": {
-    "message": "usuario@bitwarden.com , usuario@acme.com"
+    "message": "usuario@jamitd.co.uk , usuario@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "usuario@bitwarden.com, usuario@acme.com"
+    "message": "usuario@jamitd.co.uk, usuario@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "Descarga las aplicaciones de Bitwarden"
+    "message": "Descarga las aplicaciones de JAM Vault"
   },
   "emailProtected": {
     "message": "Correo electrónico protegido"
   },
   "sendPasswordHelperText": {
     "message": "Los individuos tendrán que introducir la contraseña para ver este Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "La verificación del usuario falló."
@@ -8530,7 +8530,7 @@
     "message": "Sincronizar el desbloqueo con la aplicación de escritorio"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "La extensión de Bitwarden para el navegador y la aplicación de escritorio se bloquean y desbloquean a la vez. Se usará la biometría si está disponible."
+    "message": "La extensión de JAM Vault para el navegador y la aplicación de escritorio se bloquean y desbloquean a la vez. Se usará la biometría si está disponible."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "El desbloqueo compartido no está disponible porque eligió no recordar este dispositivo. Para habilitar esta configuración, intente iniciar sesión de nuevo."
@@ -8539,13 +8539,13 @@
     "message": "Se necesita nuevo permiso"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "Para usar el desbloqueo compartido, Bitwarden necesita permiso para comunicarse con la aplicación de escritorio. Cuando continúe, su navegador le pedirá que lo apruebe."
+    "message": "Para usar el desbloqueo compartido, JAM Vault necesita permiso para comunicarse con la aplicación de escritorio. Cuando continúe, su navegador le pedirá que lo apruebe."
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "Bitwarden se bloqueará y recargará. Después de aprobar, la extensión se recarga y bloqueará su caja fuerte."
+    "message": "JAM Vault se bloqueará y recargará. Después de aprobar, la extensión se recarga y bloqueará su caja fuerte."
   },
   "biometricPermissionDesc": {
-    "message": "Para usar el desbloqueo biométrico, Bitwarden necesita permiso para comunicarse con la aplicación de escritorio. Cuando continúe, su navegador le pedirá que lo apruebe."
+    "message": "Para usar el desbloqueo biométrico, JAM Vault necesita permiso para comunicarse con la aplicación de escritorio. Cuando continúe, su navegador le pedirá que lo apruebe."
   },
   "enterMonth": {
     "message": "Introduzca el mes."
@@ -8668,7 +8668,7 @@
   },
   "sendCreated": {
     "message": "Send creado",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "La entrada debe ser numérica"
@@ -8703,26 +8703,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "No cumple con la política de Send de su organización",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "Para editar este Send, haga una copia. Si este Send puede caducar en la fecha de eliminación establecida, no se necesita ninguna acción",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "Hacer una copia"
   },
   "orgDoesNotAllowTextSends": {
     "message": "Los Sends de texto no están permitidos para su organización",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "Los Sends de archivo no están permitidos para su organización",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "Este Send caducará automáticamente en la fecha de eliminación establecida",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollectionV2": {
     "message": "No puedes importar en Mis elementos aquellos elementos que pertenecen a varias colecciones"
@@ -9048,15 +9048,15 @@
     "message": "No se ha podido determinar el ID del elemento"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden tiene un aspecto nuevo.",
+    "message": "JAM Vault tiene un aspecto nuevo.",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Una experiencia mejor, con la misma seguridad de confianza. Hemos rediseñado la caja fuerte de Bitwarden a partir de tus comentarios, para que todo sea más fácil de encontrar y funcione como esperas.",
+    "message": "Una experiencia mejor, con la misma seguridad de confianza. Hemos rediseñado la caja fuerte de JAM Vault a partir de tus comentarios, para que todo sea más fácil de encontrar y funcione como esperas.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "Vista previa de la caja fuerte de Bitwarden rediseñada.",
+    "message": "Vista previa de la caja fuerte de JAM Vault rediseñada.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {
@@ -9144,7 +9144,7 @@
   },
   "fillLoginPopUpPromptsUseBrowserInstead": {
     "message": "Usar el navegador",
-    "description": "Button that closes the Bitwarden window and shows the browser's own login pop-up prompt instead"
+    "description": "Button that closes the JAM Vault window and shows the browser's own login pop-up prompt instead"
   },
   "vaultItem": {
     "message": "Elemento de la caja fuerte"
@@ -9592,7 +9592,7 @@
   },
   "itemSendDeletedItemCalloutBody": {
     "message": "The item in this Send has been deleted, so the share link no longer works. This Send will be removed automatically in a few minutes.",
-    "description": "The body of the callout shown when an item-type Send's item has been deleted. 'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "The body of the callout shown when an item-type Send's item has been deleted. 'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "cancelAnytime": {
     "message": "Cancela cuando quieras",

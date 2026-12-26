@@ -102,8 +102,6 @@ import { ConfirmKeyConnectorDomainComponent } from "./key-management/key-connect
 import { FrontendLayoutComponent } from "./layouts/frontend-layout.component";
 import { UserLayoutComponent } from "./layouts/user-layout.component";
 import { PAM_ROUTES } from "./pam/pam-routes.token";
-import { RequestSMAccessComponent } from "./secrets-manager/secrets-manager-landing/request-sm-access.component";
-import { SMLandingComponent } from "./secrets-manager/secrets-manager-landing/sm-landing.component";
 import { AppearanceComponent } from "./settings/appearance.component";
 import { DomainRulesComponent } from "./settings/domain-rules.component";
 import { CredentialGeneratorComponent } from "./tools/credential-generator/credential-generator.component";
@@ -743,16 +741,6 @@ const routes: Routes = [
         canActivate: [vaultScopeGuard, vaultFilterRestoreGuard],
         data: { titleId: "vaults", vaultFilterScope: true } satisfies RouteDataProperties &
           VaultScopeRouteData,
-      },
-      {
-        path: "sm-landing",
-        component: SMLandingComponent,
-        data: { titleId: "moreProductsFromBitwarden" },
-      },
-      {
-        path: "request-sm-access",
-        component: RequestSMAccessComponent,
-        data: { titleId: "requestAccessToSecretsManager" },
       },
       {
         path: "create-organization",

@@ -1,17 +1,17 @@
 {
   "name": "@bitwarden/clients",
   "version": "0.0.0",
-  "description": "Bitwarden Client Applications",
+  "description": "JAM Vault Client Applications",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bitwarden/clients.git"
+    "url": "git+https://github.com/jamitd/JAM-Vault-Clients.git"
   },
-  "author": "Bitwarden Inc. <hello@bitwarden.com> (https://bitwarden.com)",
+  "author": "JAM IT & Design <hello@jamitd.co.uk> (https://jamitd.co.uk)",
   "license": "GPL-3.0",
   "bugs": {
-    "url": "https://github.com/bitwarden/clients/issues"
+    "url": "https://github.com/jamitd/JAM-Vault-Clients/issues"
   },
-  "homepage": "https://bitwarden.com",
+  "homepage": "https://jamitd.co.uk",
   "scripts": {
     "prepare": "husky",
     "lint": "eslint . --cache --cache-strategy content && prettier --check .",

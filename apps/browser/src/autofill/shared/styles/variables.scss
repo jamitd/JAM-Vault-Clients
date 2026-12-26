@@ -8,29 +8,29 @@ $text-color-light: #212529;
 $muted-text-color-light: #6c747c;
 $background-color-light: #ffffff;
 $background-offset-color-light: #f0f0f0;
-$brand-primary-light: #175ddc;
+$brand-primary-light: #57194b;
 $password-special-color-light: #b80017;
-$password-number-color-light: #1452c1;
+$password-number-color-light: #7a2f6b;
 $success-color-light: #017e45;
 $error-color-light: #c83522;
 
 $text-color-dark: #ffffff;
-$muted-text-color-dark: #bac0ce;
-$background-color-dark: #2f343d;
-$background-offset-color-dark: darken(#2f343d, 2.75%);
+$muted-text-color-dark: #bebebe;
+$background-color-dark: #333233;
+$background-offset-color-dark: darken(#333233, 2.75%);
 $border-color-dark: #ddd;
-$brand-primary-dark: #6f9df1;
+$brand-primary-dark: #f2b7c7;
 $password-special-color-dark: #ff8d85;
-$password-number-color-dark: #6f9df1;
+$password-number-color-dark: #f2b7c7;
 $success-color-dark: #8db89b;
 $error-color-dark: #ee9792;
 
-$muted-blue: #5a6d91;
-$muted-grey: #bac0ce;
+$muted-blue: #686868;
+$muted-grey: #bebebe;
 $border-color: #ced4dc;
 
 $border-radius: 3px;
-$focus-outline-color: #1252a3;
+$focus-outline-color: #43133a;
 
 $themes: (
   light: (
@@ -59,9 +59,9 @@ $themes: (
     buttonPrimaryColor: $brand-primary-dark,
     primaryColor: $brand-primary-dark,
     textContrast: $background-color-dark,
-    inputBorderColor: #4c525f,
+    inputBorderColor: #525052,
     inputBackgroundColor: $background-color-dark,
-    borderColor: #4c525f,
+    borderColor: #525052,
     focusOutlineColor: lighten($focus-outline-color, 25%),
     successColor: $success-color-dark,
     errorColor: $error-color-dark,

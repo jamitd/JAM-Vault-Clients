@@ -1126,7 +1126,7 @@ describe("OrganizationSubscriptionCloudComponent", () => {
     it("opens the contact page on the contact-support action", () => {
       createComponent();
       component.handleCardAction(SubscriptionCardActions.ContactSupport);
-      expect(platformUtilsService.launchUri).toHaveBeenCalledWith("https://bitwarden.com/contact/");
+      expect(platformUtilsService.launchUri).toHaveBeenCalledWith("https://jamitd.co.uk/contact/");
     });
   });
 
@@ -1699,7 +1699,7 @@ describe("OrganizationSubscriptionCloudComponent", () => {
           "#organization-subscription-cloud_button_privileged-controls-contact-sales-change",
         );
         expect(link.getAttribute("href")).toBe(
-          "https://bitwarden.com/contact-sales-privileged-controls/",
+          "https://jamitd.co.uk/contact-sales-privileged-controls/",
         );
         expect(link.getAttribute("target")).toBe("_blank");
         expect(changeElement().textContent).toContain("privilegedControlsChangeThroughSales");
@@ -1852,7 +1852,7 @@ describe("OrganizationSubscriptionCloudComponent", () => {
           "#organization-subscription-cloud_button_privileged-controls-contact-sales-add",
         );
         expect(link.getAttribute("href")).toBe(
-          "https://bitwarden.com/contact-sales-privileged-controls/",
+          "https://jamitd.co.uk/contact-sales-privileged-controls/",
         );
         expect(link.getAttribute("target")).toBe("_blank");
         expect(addElement().textContent).toContain("privilegedControlsAddThroughSales");

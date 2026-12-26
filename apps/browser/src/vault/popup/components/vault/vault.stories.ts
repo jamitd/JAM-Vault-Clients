@@ -138,7 +138,7 @@ const sequentialDigits = (length: number): string =>
 const WEBSITES = [
   { name: "GitHub", uri: "https://github.com" },
   { name: "Google", uri: "https://accounts.google.com" },
-  { name: "Bitwarden", uri: "https://vault.bitwarden.com" },
+  { name: "JAM Vault", uri: "https://vault.jamitd.co.uk" },
   { name: "Amazon", uri: "https://amazon.com" },
   { name: "Netflix", uri: "https://netflix.com" },
   { name: "Spotify", uri: "https://open.spotify.com" },
@@ -618,7 +618,7 @@ const buildProviders = (args: StoryArgs) => {
     { provide: RevealedCipherService, useClass: NoopRevealedCipherService },
     {
       provide: EnvironmentService,
-      useValue: { environment$: of({ getIconsUrl: () => "https://icons.bitwarden.net" }) },
+      useValue: { environment$: of({ getIconsUrl: () => "https://vault.jamitd.co.uk" }) },
     },
     {
       // Favicons off, so snapshots don't depend on remote favicon fetches.
@@ -724,11 +724,11 @@ const buildProviders = (args: StoryArgs) => {
           contactYourOrgAdmin: "Contact your organization administrator for assistance.",
           // Premium spotlight
           unlockAdvancedSecurity: "Unlock advanced security",
-          unlockAdvancedSecurityDesc: "Get more protection with Bitwarden Premium.",
+          unlockAdvancedSecurityDesc: "Get more protection with JAM Vault Premium.",
           explorePremium: "Explore Premium",
           // Empty-vault spotlight
           emptyVaultNudgeTitle: "Import your data",
-          emptyVaultNudgeBody: "Bring your existing passwords into Bitwarden.",
+          emptyVaultNudgeBody: "Bring your existing passwords into JAM Vault.",
           emptyVaultNudgeButton: "Import data",
           // Has-items spotlight
           hasItemsVaultNudgeTitle: "Get the most out of your vault",
@@ -831,7 +831,7 @@ const buildProviders = (args: StoryArgs) => {
           learnMore: "Learn more",
           coachmarkStepsIndicator: "__$1__ of __$2__",
           next: "Next",
-          bitwardenAccount: "Bitwarden account",
+          bitwardenAccount: "JAM Vault account",
           switchAccounts: "Switch accounts",
           // Banners whose host is always present even when their service reports nothing to show.
           autofillSuggestionsTip: "Autofill suggestions will appear here",
@@ -863,7 +863,7 @@ const buildProviders = (args: StoryArgs) => {
           noItemsInArchive: "No items in archive",
           noItemsInArchiveDesc:
             "Archived items will appear here and will be excluded from general search results and autofill suggestions.",
-          appLogoLabel: "Bitwarden logo",
+          appLogoLabel: "JAM Vault logo",
           emptyMyItems: "No items in My items",
           emptyMyItemsDescription:
             "My items is your private space for storing items that stay owned by $VAULT_NAME$ but aren't visible to other members.",

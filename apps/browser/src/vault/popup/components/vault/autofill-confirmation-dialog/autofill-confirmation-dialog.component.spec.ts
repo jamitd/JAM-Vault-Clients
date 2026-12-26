@@ -158,7 +158,7 @@ describe("AutofillConfirmationDialogComponent", () => {
 
   it("handles empty savedUris gracefully", async () => {
     const newParams: AutofillConfirmationDialogParams = {
-      currentUrl: "https://bitwarden.com/help",
+      currentUrl: "https://jamitd.co.uk/help",
       savedUris: [],
     };
 
@@ -328,7 +328,7 @@ describe("AutofillConfirmationDialogComponent", () => {
 
   it('hides the "show all" button when savedUrls is empty', async () => {
     const newParams: AutofillConfirmationDialogParams = {
-      currentUrl: "https://bitwarden.com/help",
+      currentUrl: "https://jamitd.co.uk/help",
       savedUris: [],
     };
 

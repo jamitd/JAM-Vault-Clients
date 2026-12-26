@@ -1,12 +1,12 @@
 {
   "appLogoLabel": {
-    "message": "Bitwarden logo"
+    "message": "JAM Vault logo"
   },
   "bitwarden": {
-    "message": "Bitwarden"
+    "message": "JAM Vault"
   },
   "bitwardenBeta": {
-    "message": "Bitwarden Beta",
+    "message": "JAM Vault Beta",
     "description": "Product name for the beta channel; shown in the tray tooltip and About dialog"
   },
   "filters": {
@@ -452,7 +452,7 @@
   },
   "deletionDateDescV2": {
     "message": "Permanenteng mabubura ang Send sa petsang ito.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "fileToShare": {
     "message": "File na ibabahagi"
@@ -485,7 +485,7 @@
   },
   "sendDetails": {
     "message": "Mga detalye ng Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendTypeTextToShare": {
     "message": "Tekstong ibabahagi"
@@ -508,7 +508,7 @@
   },
   "deleteSendPermanentConfirmation": {
     "message": "Sigurado ka bang gusto mong permanenteng burahin ang Send na ito?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "viewItemHeaderLoginSentenceCase": {
     "message": "Tingnan ang login",
@@ -742,10 +742,10 @@
     "message": "Paganahin ang SSH agent"
   },
   "enableSshAgentDesc": {
-    "message": "Paganahin ang SSH agent upang pumirma ng mga kahilingan sa SSH mula mismo sa iyong Bitwarden vault."
+    "message": "Paganahin ang SSH agent upang pumirma ng mga kahilingan sa SSH mula mismo sa iyong JAM Vault."
   },
   "enableSshAgentHelp": {
-    "message": "Ang SSH agent ay isang serbisyong para sa mga developer na nagbibigay-daan sa iyong pumirma ng mga kahilingan sa SSH nang direkta mula sa iyong Bitwarden vault."
+    "message": "Ang SSH agent ay isang serbisyong para sa mga developer na nagbibigay-daan sa iyong pumirma ng mga kahilingan sa SSH nang direkta mula sa iyong JAM Vault."
   },
   "sshAgentPromptBehavior": {
     "message": "Humingi ng pahintulot kapag gumagamit ng SSH agent"
@@ -775,12 +775,12 @@
     "message": "I-sync sa browser"
   },
   "acquireCookieSpeedbumpContent": {
-    "message": "Upang kumonekta sa $VAULTURL$, kailangan mong i-sync ang iyong default na browser sa Bitwarden app. Ibabalik ka sa app na ito kapag na-sync na ang iyong browser.",
+    "message": "Upang kumonekta sa $VAULTURL$, kailangan mong i-sync ang iyong default na browser sa JAM Vault app. Ibabalik ka sa app na ito kapag na-sync na ang iyong browser.",
     "description": "A speedbump message (dialog) shown when the user needs to sync with the browser to acquire an SSO cookie.",
     "placeholders": {
       "vaultUrl": {
         "content": "$1",
-        "example": "https://vault.bitwarden.com"
+        "example": "https://vault.jamitd.co.uk"
       }
     }
   },
@@ -797,10 +797,10 @@
     "message": "Error sa decryption"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Hindi ma-decrypt ng Bitwarden ang item sa vault na nakalista sa ibaba. Makipag-ugnayan sa Bitwarden Customer Support at ibigay ang item ID sa ibaba upang makita kung ito ay mababawi."
+    "message": "Hindi ma-decrypt ng JAM Vault ang item sa vault na nakalista sa ibaba. Makipag-ugnayan sa JAM Vault Customer Support at ibigay ang item ID sa ibaba upang makita kung ito ay mababawi."
   },
   "couldNotDecryptVaultItems": {
-    "message": "Hindi ma-decrypt ng Bitwarden ang mga item sa vault na nakalista sa ibaba. Makipag-ugnayan sa Bitwarden Customer Support at ibigay ang mga item ID sa ibaba upang makita kung mababawi ang mga ito."
+    "message": "Hindi ma-decrypt ng JAM Vault ang mga item sa vault na nakalista sa ibaba. Makipag-ugnayan sa JAM Vault Customer Support at ibigay ang mga item ID sa ibaba upang makita kung mababawi ang mga ito."
   },
   "itemId": {
     "message": "ID ng item",
@@ -953,7 +953,7 @@
     "message": "Authenticator key"
   },
   "authenticatorKeyDescription": {
-    "message": "Bitwarden stores authenticator keys, so they're safe even if your device is lost or stolen. With Premium, you get built-in TOTP code generation."
+    "message": "JAM Vault stores authenticator keys, so they're safe even if your device is lost or stolen. With Premium, you get built-in TOTP code generation."
   },
   "deleteAuthenticatorKey": {
     "message": "Delete authenticator key"
@@ -1012,7 +1012,7 @@
   },
   "unsupportedAppPairing": {
     "message": "Unsupported app pairing",
-    "description": "Shown instead of an application name when the saved desktop app pairing uses a format version that this version of Bitwarden doesn't support."
+    "description": "Shown instead of an application name when the saved desktop app pairing uses a format version that this version of JAM Vault doesn't support."
   },
   "websiteAdded": {
     "message": "Naidagdag ang website"
@@ -1509,7 +1509,7 @@
     "message": "Gumawa ng Account"
   },
   "newToBitwarden": {
-    "message": "Bago sa Bitwarden?"
+    "message": "Bago sa JAM Vault?"
   },
   "setAStrongPassword": {
     "message": "Magtakda ng matibay na password"
@@ -1521,7 +1521,7 @@
     "message": "Mag-log in"
   },
   "loginPageEmailEntryScreenTitle": {
-    "message": "Mag-log in sa Bitwarden"
+    "message": "Mag-log in sa JAM Vault"
   },
   "enterTheCodeSentToYourEmail": {
     "message": "Ilagay ang code na ipinadala sa iyong email"
@@ -1679,7 +1679,7 @@
     "message": "Hindi inaasahang error"
   },
   "closeThisBitwardenWindow": {
-    "message": "Isara ang Bitwarden window na ito at subukang muli."
+    "message": "Isara ang JAM Vault window na ito at subukang muli."
   },
   "itemInformation": {
     "message": "Impormasyon ng item"
@@ -1753,8 +1753,8 @@
     "message": "App ng Authenticator"
   },
   "authenticatorAppDescV2": {
-    "message": "Ilagay ang code na nabuo ng authenticator app tulad ng Bitwarden Authenticator.",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "Ilagay ang code na nabuo ng authenticator app tulad ng JAM Vault Authenticator.",
+    "description": "'JAM Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Yubico OTP security key"
@@ -1810,7 +1810,7 @@
     "message": "Kapaligirang self-hosted"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Tukuyin ang base URL ng iyong on-premises hosted Bitwarden installation. Halimbawa: https://bitwarden.company.com"
+    "message": "Tukuyin ang base URL ng iyong on-premises hosted JAM Vault installation. Halimbawa: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Para sa advanced na configuration, maaari mong tukuyin ang base URL ng bawat serbisyo nang hiwalay."
@@ -1901,7 +1901,7 @@
     "message": "Sigurado ka bang gusto mong i-rotate ang encryption key ng iyong account?"
   },
   "updateEncryptionKeyWarning": {
-    "message": "Pagkatapos i-update ang iyong encryption key, kailangan mong mag-log out at mag-log in muli sa lahat ng Bitwarden application na ginagamit mo (tulad ng mobile app o browser extension). Ang hindi pag-log out at pag-log in muli (na nagda-download ng iyong bagong encryption key) ay maaaring magresulta sa data corruption. Susubukan naming awtomatikong i-log out ka, gayunpaman, maaari itong maantala."
+    "message": "Pagkatapos i-update ang iyong encryption key, kailangan mong mag-log out at mag-log in muli sa lahat ng JAM Vault application na ginagamit mo (tulad ng mobile app o browser extension). Ang hindi pag-log out at pag-log in muli (na nagda-download ng iyong bagong encryption key) ay maaaring magresulta sa data corruption. Susubukan naming awtomatikong i-log out ka, gayunpaman, maaari itong maantala."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "Ang anumang account restricted export na na-save mo ay mawawalan ng bisa."
@@ -2040,7 +2040,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
@@ -2052,12 +2052,12 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.jamitd.co.uk"
       }
     }
   },
   "twoStepLoginConfirmation": {
-    "message": "Ang two-step login ay nagpapagaan sa iyong account sa pamamagitan ng pag-verify sa iyong login sa isa pang device tulad ng security key, authenticator app, SMS, tawag sa telepono o email. Ang two-step login ay maaaring magawa sa bitwarden.com web vault. Gusto mo bang bisitahin ang website ngayon?"
+    "message": "Ang two-step login ay nagpapagaan sa iyong account sa pamamagitan ng pag-verify sa iyong login sa isa pang device tulad ng security key, authenticator app, SMS, tawag sa telepono o email. Ang two-step login ay maaaring magawa sa jamitd.co.uk web vault. Gusto mo bang bisitahin ang website ngayon?"
   },
   "twoStepLogin": {
     "message": "Dalawahang-hakbang na Pag-login"
@@ -2140,19 +2140,19 @@
     "message": "Walang detalye na makokopya"
   },
   "runInBackground": {
-    "message": "Panatilihing tumatakbo ang Bitwarden sa background"
+    "message": "Panatilihing tumatakbo ang JAM Vault sa background"
   },
   "runInBackgroundDesc": {
-    "message": "Kapag isinara mo ang window, maa-access ang Bitwarden mula sa tray. Inirerekomenda kapag gumagamit ng SSH agent o browser integration."
+    "message": "Kapag isinara mo ang window, maa-access ang JAM Vault mula sa tray. Inirerekomenda kapag gumagamit ng SSH agent o browser integration."
   },
   "runInBackgroundDescMac": {
-    "message": "Kapag isinara mo ang window, maa-access ang Bitwarden mula sa menu bar. Inirerekomenda kapag gumagamit ng SSH agent o browser integration."
+    "message": "Kapag isinara mo ang window, maa-access ang JAM Vault mula sa menu bar. Inirerekomenda kapag gumagamit ng SSH agent o browser integration."
   },
   "openAtLogin": {
     "message": "Awtomatikong magsimula sa pag login"
   },
   "openAtLoginDesc": {
-    "message": "Awtomatikong simulan ang application ng desktop ng Bitwarden sa pag login."
+    "message": "Awtomatikong simulan ang application ng desktop ng JAM Vault sa pag login."
   },
   "language": {
     "message": "Wika"
@@ -2164,7 +2164,7 @@
     "message": "Passkey provider"
   },
   "passkeyProviderDesc": {
-    "message": "Use Bitwarden to save and sign in with passkeys in other apps."
+    "message": "Use JAM Vault to save and sign in with passkeys in other apps."
   },
   "turnedOn": {
     "message": "On"
@@ -2294,7 +2294,7 @@
     "message": "Pamahalaan ang pagiging miyembro"
   },
   "premiumManageAlert": {
-    "message": "Maaari mong pamahalaan ang iyong pagiging miyembro sa bitwarden.com web vault. Gusto mo bang bisitahin ang website ngayon?"
+    "message": "Maaari mong pamahalaan ang iyong pagiging miyembro sa jamitd.co.uk web vault. Gusto mo bang bisitahin ang website ngayon?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB naka encrypt na imbakan para sa mga attachment ng file."
@@ -2303,7 +2303,7 @@
     "message": "Bumili ng Premium"
   },
   "premiumPurchaseAlertV2": {
-    "message": "Maaari kang bumili ng Premium mula sa iyong mga setting ng account sa Bitwarden web app."
+    "message": "Maaari kang bumili ng Premium mula sa iyong mga setting ng account sa JAM Vault web app."
   },
   "month": {
     "message": "buwan"
@@ -2553,13 +2553,13 @@
     "description": "Bring all windows to front (foreground)"
   },
   "aboutBitwarden": {
-    "message": "Tungkol sa Bitwarden"
+    "message": "Tungkol sa JAM Vault"
   },
   "services": {
     "message": "Mga Serbisyo"
   },
   "hideBitwarden": {
-    "message": "Itago ang Bitwarden"
+    "message": "Itago ang JAM Vault"
   },
   "hideOthers": {
     "message": "Itago ang iba"
@@ -2568,7 +2568,7 @@
     "message": "Ipakita ang lahat"
   },
   "quitBitwarden": {
-    "message": "Tumigil sa Bitwarden"
+    "message": "Tumigil sa JAM Vault"
   },
   "valueCopied": {
     "message": "$VALUE$ kinopya",
@@ -2661,7 +2661,7 @@
   },
   "show": {
     "message": "Ipakita",
-    "description": "Tray menu item that brings the Bitwarden window to the foreground."
+    "description": "Tray menu item that brings the JAM Vault window to the foreground."
   },
   "hideToTray": {
     "message": "Magtago sa tray"
@@ -2714,13 +2714,13 @@
     "message": "Ang password na ito ay gagamitin upang i-export at i-import ang file na ito"
   },
   "accountRestrictedOptionDescription": {
-    "message": "Gamitin ang encryption key ng iyong account, na nagmula sa username at Master Password ng iyong account, upang i-encrypt ang export at limitahan ang import sa kasalukuyang Bitwarden account lamang."
+    "message": "Gamitin ang encryption key ng iyong account, na nagmula sa username at Master Password ng iyong account, upang i-encrypt ang export at limitahan ang import sa kasalukuyang JAM Vault account lamang."
   },
   "passwordProtected": {
     "message": "Protektado ng password"
   },
   "passwordProtectedOptionDescription": {
-    "message": "Magtakda ng file password upang i-encrypt ang export at i-import ito sa anumang Bitwarden account gamit ang password para sa decryption."
+    "message": "Magtakda ng file password upang i-encrypt ang export at i-import ito sa anumang JAM Vault account gamit ang password para sa decryption."
   },
   "exportTypeHeading": {
     "message": "Uri ng export"
@@ -2754,7 +2754,7 @@
     "message": "Ang export na ito ay naka-encrypt ng iyong data gamit ang encryption key ng iyong account. Kung kailanman mo i-rotate ang encryption key ng iyong account, dapat mong i-export muli dahil hindi mo na mababawasan ang export file na ito."
   },
   "encExportAccountWarningDesc": {
-    "message": "Ang encryption keys ng account ay isa-isa lamang sa bawat user account ng Bitwarden, kaya hindi mo ma-import ang naka-encrypt na export sa ibang account."
+    "message": "Ang encryption keys ng account ay isa-isa lamang sa bawat user account ng JAM Vault, kaya hindi mo ma-import ang naka-encrypt na export sa ibang account."
   },
   "noOrganizationsList": {
     "message": "Hindi ka kabilang sa anumang mga organisasyon. Pinapayagan ka ng mga organisasyon na ligtas na magbahagi ng mga item sa iba pang mga gumagamit."
@@ -2784,7 +2784,7 @@
     "message": "Mahina master password"
   },
   "weakMasterPasswordDesc": {
-    "message": "Ang master password na iyong pinili ay mahina. Dapat kang gumamit ng isang malakas na master password (o isang passphrase) upang maayos na protektahan ang iyong Bitwarden account. Sigurado ka bang gusto mong gamitin ang master password na ito?"
+    "message": "Ang master password na iyong pinili ay mahina. Dapat kang gumamit ng isang malakas na master password (o isang passphrase) upang maayos na protektahan ang iyong JAM Vault account. Sigurado ka bang gusto mong gamitin ang master password na ito?"
   },
   "pin": {
     "message": "PIN",
@@ -2794,7 +2794,7 @@
     "message": "I-unlock gamit ang PIN"
   },
   "setYourPinCode": {
-    "message": "Itakda ang iyong PIN code para sa pag-unlock ng Bitwarden. Ang iyong mga setting ng PIN ay ma-reset kung kailanman ay lubusang lumabas ka mula sa application."
+    "message": "Itakda ang iyong PIN code para sa pag-unlock ng JAM Vault. Ang iyong mga setting ng PIN ay ma-reset kung kailanman ay lubusang lumabas ka mula sa application."
   },
   "pinRequired": {
     "message": "Kailangan ang PIN code."
@@ -2812,7 +2812,7 @@
     "message": "I-unlock gamit ang system authentication"
   },
   "windowsHelloConsentMessage": {
-    "message": "Verify para sa Bitwarden."
+    "message": "Verify para sa JAM Vault."
   },
   "unlockWithTouchId": {
     "message": "I-unlock gamit ang Touch ID"
@@ -2836,10 +2836,10 @@
     "message": "Mangailangan ng master password sa pag-restart ng app"
   },
   "requireMasterPasswordOnAppRestartDesc": {
-    "message": "This setting provides an additional layer of protection by helping prevent other applications on your computer from unlocking Bitwarden."
+    "message": "This setting provides an additional layer of protection by helping prevent other applications on your computer from unlocking JAM Vault."
   },
   "requireMasterPasswordOnAppRestartWarning": {
-    "message": "Unchecking this means any application on your computer may unlock Bitwarden, and access all your saved passwords."
+    "message": "Unchecking this means any application on your computer may unlock JAM Vault, and access all your saved passwords."
   },
   "deleteAccount": {
     "message": "Tanggalin ang account"
@@ -3033,10 +3033,10 @@
     "message": "Gawing tuluy-tuloy ang 2-step verification"
   },
   "totpHelper": {
-    "message": "Maaaring mag-imbak at mag-fill ang Bitwarden ng mga 2-step verification code. Kopyahin at i-paste ang key sa field na ito."
+    "message": "Maaaring mag-imbak at mag-fill ang JAM Vault ng mga 2-step verification code. Kopyahin at i-paste ang key sa field na ito."
   },
   "totpHelperWithCapture": {
-    "message": "Maaaring mag-imbak at mag-fill ang Bitwarden ng mga 2-step verification code. Piliin ang icon ng camera upang kumuha ng screenshot ng authenticator QR code ng website na ito, o kopyahin at i-paste ang key sa field na ito."
+    "message": "Maaaring mag-imbak at mag-fill ang JAM Vault ng mga 2-step verification code. Piliin ang icon ng camera upang kumuha ng screenshot ng authenticator QR code ng website na ito, o kopyahin at i-paste ang key sa field na ito."
   },
   "premium": {
     "message": "Premium",
@@ -3122,7 +3122,7 @@
     "message": "Ang isa o higit pang patakaran ng organisasyon ay nangangailangan na ang master password ay tumugon sa mga sumusunod na kinakailangan:"
   },
   "receiveMarketingEmails": {
-    "message": "Makatanggap ng mga update mula sa Bitwarden sa iyong inbox."
+    "message": "Makatanggap ng mga update mula sa JAM Vault sa iyong inbox."
   },
   "unsubscribe": {
     "message": "Mag-unsubscribe"
@@ -3146,7 +3146,7 @@
     "message": "Payagan ang pagsasama ng browser ng DuckDuckGo"
   },
   "enableDuckDuckGoBrowserIntegrationDesc": {
-    "message": "Gamitin ang iyong Bitwarden vault kapag nagba browse sa DuckDuckGo."
+    "message": "Gamitin ang iyong JAM Vault kapag nagba browse sa DuckDuckGo."
   },
   "enableHardwareAcceleration": {
     "message": "Gumamit ng hardware acceleration"
@@ -3158,7 +3158,7 @@
     "message": "Aprubahan ang"
   },
   "verifyNativeMessagingConnectionTitle": {
-    "message": "Gusto $APPID$ kumonekta sa Bitwarden",
+    "message": "Gusto $APPID$ kumonekta sa JAM Vault",
     "placeholders": {
       "appid": {
         "content": "$1",
@@ -3213,11 +3213,11 @@
   },
   "send": {
     "message": "Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "allSends": {
     "message": "Lahat ng Mga Padala",
-    "description": "'Sends' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Sends' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendTypeFile": {
     "message": "Mag-file"
@@ -3227,11 +3227,11 @@
   },
   "searchSends": {
     "message": "Maghanap ng Mga Padala",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "editSend": {
     "message": "I-edit ang Ipadala",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "me": {
     "message": "Ako"
@@ -3247,14 +3247,14 @@
   },
   "deletionDateDesc": {
     "message": "Ang Ipadala ay tatanggalin nang permanente sa tinukoy na petsa at oras.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "Petsa ng pag-expire"
   },
   "expirationDateDesc": {
     "message": "Kung nakatakda, ang access sa Send na ito ay mag-expire sa tinukoy na petsa at oras.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "maxAccessCount": {
     "message": "Maximum na bilang ng access",
@@ -3262,61 +3262,61 @@
   },
   "maxAccessCountDesc": {
     "message": "Kung nakatakda, ang mga user ay hindi na maaaring ma-access ang Send na ito pagkatapos makarating sa maximum access count.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "currentAccessCount": {
     "message": "Kasalukuyang access count"
   },
   "disableSend": {
     "message": "Deactivate ang Send na ito para walang maka access dito.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendPasswordDesc": {
     "message": "Maipapayo na mag-require ng password para sa mga user na ma-access ang Send na ito.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendNotesDesc": {
     "message": "Pribadong mga tala tungkol sa Send na ito.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Magpadala ng link",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendLinkLabel": {
     "message": "Magpadala ng link",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "textHiddenByDefault": {
     "message": "Kapag na access ang Ipadala, itago ang teksto sa pamamagitan ng default",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Magpadala ng idinagdag",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Ipadala na nai-save",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deletedSend": {
     "message": "Ipadala ang tinanggal",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "newPassword": {
     "message": "Bagong password"
   },
   "whatTypeOfSend": {
     "message": "Anong type ng Send ito",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createSend": {
     "message": "Bagong Ipadala",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Lumikha ng Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendTextDesc": {
     "message": "Ang teksto na nais mong ipadala."
@@ -3341,30 +3341,30 @@
   },
   "deleteSend": {
     "message": "Delete Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "Sigurado ka bang gusto mo na i-delete ang Ipadala na ito?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "copySendLink": {
     "message": "Kopyahin ang Send link",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "copySendLinkToClipboard": {
     "message": "Kopyahin Ipadala ang link sa clipboard",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "copySendLinkOnSave": {
     "message": "Kopyahin ang link upang ibahagi ito Ipadala sa aking clipboard sa save."
   },
   "sendDisabled": {
     "message": "Ipadala ang tinanggal",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "Dahil sa isang enterprise policy, ikaw ay magagawang lamang na tanggalin ang umiiral na Ipadala.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "copyLink": {
     "message": "Kopyahin ang link"
@@ -3395,11 +3395,11 @@
   },
   "removeSendPasswordConfirmation": {
     "message": "Are you sure you want to remove the password requirement from this Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "removeSendEmailVerificationConfirmation": {
     "message": "Are you sure you want to remove the email verification requirement from this Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "Ang pinaka-access count ay nakaabot na"
@@ -3873,11 +3873,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Nabuo ng Bitwarden.",
+    "message": "Nabuo ng JAM Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "Website: $WEBSITE$. Nabuo ng Bitwarden.",
+    "message": "Website: $WEBSITE$. Nabuo ng JAM Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4040,7 +4040,7 @@
   },
   "vault": {
     "message": "Ayos",
-    "description": "'Vault' is a noun and refers to the Bitwarden Vault feature."
+    "description": "'Vault' is a noun and refers to the JAM Vault feature."
   },
   "rememberEmail": {
     "message": "Tandaan ang email"
@@ -4073,7 +4073,7 @@
     "message": "May notification na ipinadala sa iyong device"
   },
   "notificationSentDevicePart1": {
-    "message": "I-unlock ang Bitwarden sa iyong device o sa "
+    "message": "I-unlock ang JAM Vault sa iyong device o sa "
   },
   "notificationSentDeviceAnchor": {
     "message": "web app"
@@ -4094,7 +4094,7 @@
     "message": "Aabisuhan ka kapag naaprubahan ang kahilingan"
   },
   "needAnotherOption": {
-    "message": "Ang pag log in gamit ang device ay dapat na naka set up sa mga setting ng Bitwarden app. Kailangan mo ng ibang opsyon?"
+    "message": "Ang pag log in gamit ang device ay dapat na naka set up sa mga setting ng JAM Vault app. Kailangan mo ng ibang opsyon?"
   },
   "viewAllLogInOptions": {
     "message": "Tingnan ang lahat ng opsyon sa pag-log in"
@@ -4274,7 +4274,7 @@
     }
   },
   "windowsBiometricUpdateWarning": {
-    "message": "Inirerekomenda ng Bitwarden na i-update ang iyong biometric settings upang mangailangan ng iyong master password (o PIN) sa unang unlock. Gusto mo bang i-update ang iyong mga setting ngayon?"
+    "message": "Inirerekomenda ng JAM Vault na i-update ang iyong biometric settings upang mangailangan ng iyong master password (o PIN) sa unang unlock. Gusto mo bang i-update ang iyong mga setting ngayon?"
   },
   "windowsBiometricUpdateWarningTitle": {
     "message": "Inirerekomendang Update sa Settings"
@@ -4359,7 +4359,7 @@
     "message": "Ano ang isang device?"
   },
   "aDeviceIs": {
-    "message": "Ang device ay isang natatanging installation ng Bitwarden app kung saan ka nag-log in. Ang muling pag-install, pag-clear ng app data, o pag-clear ng iyong cookies ay maaaring magresulta sa device na lumilitaw nang maraming beses."
+    "message": "Ang device ay isang natatanging installation ng JAM Vault app kung saan ka nag-log in. Ang muling pag-install, pag-clear ng app data, o pag-clear ng iyong cookies ay maaaring magresulta sa device na lumilitaw nang maraming beses."
   },
   "deviceListDescriptionTemp": {
     "message": "Ang iyong account ay naka-log in sa bawat isa sa mga device sa ibaba."
@@ -4579,7 +4579,7 @@
     "message": "Import successful"
   },
   "importConfirmationBody": {
-    "message": "You’ve successfully imported $AMOUNT$ items into Bitwarden.",
+    "message": "You’ve successfully imported $AMOUNT$ items into JAM Vault.",
     "placeholders": {
       "amount": {
         "content": "$1",
@@ -4588,7 +4588,7 @@
     }
   },
   "importConfirmationBodySingular": {
-    "message": "You’ve successfully imported 1 item into Bitwarden."
+    "message": "You’ve successfully imported 1 item into JAM Vault."
   },
   "importConfirmationTipLabel": {
     "message": "Tip:"
@@ -4598,7 +4598,7 @@
     "placeholders": {
       "filename": {
         "content": "$1",
-        "example": "bitwarden_export.json"
+        "example": "jamvault_export.json"
       }
     }
   },
@@ -5122,7 +5122,7 @@
     "message": "Secure by design"
   },
   "importDataSecureByDesignBody": {
-    "message": "End-to-end encrypted handoff. Bitwarden never sees your $VENDOR$ login details.",
+    "message": "End-to-end encrypted handoff. JAM Vault never sees your $VENDOR$ login details.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5297,7 +5297,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "file dito sa Bitwarden.",
+    "message": "file dito sa JAM Vault.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -5809,7 +5809,7 @@
     "message": "Log in with SSO"
   },
   "onePasswordSsoSwitchToSignInPage": {
-    "message": "Switch to the SSO sign-in page to finish importing into Bitwarden."
+    "message": "Switch to the SSO sign-in page to finish importing into JAM Vault."
   },
   "onePasswordSsoEncryptionKeyTransfer": {
     "message": "Encryption key transfer"
@@ -6023,8 +6023,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "Ang URI match detection ay kung paano tinutukoy ng Bitwarden ang mga mungkahi sa autofill.",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "Ang URI match detection ay kung paano tinutukoy ng JAM Vault ang mga mungkahi sa autofill.",
+    "description": "Explains to the user that URI match detection determines how JAM Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "Ang \"Regular expression\" ay isang advanced na opsyon na may mas mataas na panganib na mailantad ang mga kredensyal.",
@@ -6062,8 +6062,8 @@
     "message": "I-download at ibahagi ang diagnostic report sa"
   },
   "bitwardenSupport": {
-    "message": "Suporta ng Bitwarden",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "Suporta ng JAM Vault",
+    "description": "Link text following the troubleshooting description sentence. 'JAM Vault' should not be translated."
   },
   "download": {
     "message": "I-download"
@@ -6165,7 +6165,7 @@
     "message": "Hindi available ang biometric unlock dahil sa maling configuration ng mga system file."
   },
   "biometricsStatusHelptextNotEnabledLocally": {
-    "message": "Hindi available ang biometric unlock dahil hindi ito naka-enable para sa $EMAIL$ sa Bitwarden desktop app.",
+    "message": "Hindi available ang biometric unlock dahil hindi ito naka-enable para sa $EMAIL$ sa JAM Vault desktop app.",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -6252,7 +6252,7 @@
     "message": "I-set up ang two-step login"
   },
   "newDeviceVerificationNoticeContentPage1": {
-    "message": "Magpapadala ang Bitwarden ng code sa email ng iyong account upang i-verify ang mga pag-log in mula sa mga bagong device simula Pebrero 2025."
+    "message": "Magpapadala ang JAM Vault ng code sa email ng iyong account upang i-verify ang mga pag-log in mula sa mga bagong device simula Pebrero 2025."
   },
   "newDeviceVerificationNoticeContentPage2": {
     "message": "Maaari kang mag-set up ng two-step login bilang alternatibong paraan upang protektahan ang iyong account o palitan ang iyong email sa isa na maa-access mo."
@@ -6332,16 +6332,16 @@
     "message": "No passkeys found for this application."
   },
   "passkeyNotAllowedForBitwardenVault": {
-    "message": "Passkeys for $DOMAIN$ can't be saved or used in Bitwarden.",
+    "message": "Passkeys for $DOMAIN$ can't be saved or used in JAM Vault.",
     "placeholders": {
       "domain": {
         "content": "$1",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
   "passkeyNotAllowedForBitwardenVaultDesc": {
-    "message": "Storing the passkey for your Bitwarden account in your vault could lock you out of your account."
+    "message": "Storing the passkey for your JAM Vault account in your vault could lock you out of your account."
   },
   "closeThisWindow": {
     "message": "Isara ang window na ito"
@@ -6350,7 +6350,7 @@
     "message": "Payagan ang screen capture"
   },
   "allowScreenshotsDesc": {
-    "message": "Payagan ang Bitwarden desktop application na makuha sa mga screenshot at matingnan sa mga remote desktop session. Ang pag-disable nito ay pipigil sa access sa ilang external display."
+    "message": "Payagan ang JAM Vault desktop application na makuha sa mga screenshot at matingnan sa mga remote desktop session. Ang pag-disable nito ay pipigil sa access sa ilang external display."
   },
   "confirmWindowStillVisibleTitle": {
     "message": "Kumpirmahin na nakikita pa rin ang window"
@@ -6422,18 +6422,18 @@
   },
   "sendsTitleNoItems": {
     "message": "Ligtas na magpadala ng sensitibong impormasyon",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsTitleNoItemsV2": {
     "message": "You have no Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsTitleNoSearchResults": {
     "message": "Walang resulta ng paghahanap na naibalik"
   },
   "sendsBodyNoItems": {
     "message": "Ibahagi ang mga file at data nang ligtas sa kahit sino, sa anumang platform. Ang iyong impormasyon ay mananatiling end-to-end encrypted habang nililimitahan ang pagkakalantad.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsBodyNoItemsV2": {
     "message": "Share text or files securely with anyone. Your information will be end-to-end encrypted."
@@ -6511,7 +6511,7 @@
     "message": "Tungkol sa setting na ito"
   },
   "permitCipherDetailsDescription": {
-    "message": "Gagamitin ng Bitwarden ang mga na-save na login URI upang matukoy kung aling icon o change password URL ang dapat gamitin upang mapabuti ang iyong karanasan. Walang impormasyong nakokolekta o nai-save kapag ginagamit mo ang serbisyong ito."
+    "message": "Gagamitin ng JAM Vault ang mga na-save na login URI upang matukoy kung aling icon o change password URL ang dapat gamitin upang mapabuti ang iyong karanasan. Walang impormasyong nakokolekta o nai-save kapag ginagamit mo ang serbisyong ito."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "Magdagdag ng 3 quick copy button sa tabi ng mga item upang kopyahin ang iyong username, password, o verification code sa clipboard."
@@ -6721,7 +6721,7 @@
     "message": "Ipakita ang mas kaunti"
   },
   "enableAutotypeDescription": {
-    "message": "Hindi nagva-validate ang Bitwarden ng mga lokasyon ng input, tiyakin na nasa tamang window at field ka bago gamitin ang shortcut."
+    "message": "Hindi nagva-validate ang JAM Vault ng mga lokasyon ng input, tiyakin na nasa tamang window at field ka bago gamitin ang shortcut."
   },
   "typeShortcut": {
     "message": "I-type ang shortcut"
@@ -6883,7 +6883,7 @@
     "message": "Mag-upgrade sa Premium"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "Hindi na gumagamit ang iyong organisasyon ng master password upang mag-log in sa Bitwarden. Upang magpatuloy, i-verify ang organisasyon at domain."
+    "message": "Hindi na gumagamit ang iyong organisasyon ng master password upang mag-log in sa JAM Vault. Upang magpatuloy, i-verify ang organisasyon at domain."
   },
   "continueWithLogIn": {
     "message": "Magpatuloy sa pag-log in"
@@ -7213,7 +7213,7 @@
   },
   "sendPasswordHelperText": {
     "message": "Kailangan ng mga indibidwal na ilagay ang password upang tingnan ang Send na ito",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "emailProtected": {
     "message": "Protektado ang email"
@@ -7240,10 +7240,10 @@
     "message": "Maglagay ng maraming email sa pamamagitan ng paghihiwalay gamit ang comma."
   },
   "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
+    "message": "user@jamitd.co.uk , user@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
+    "message": "user@jamitd.co.uk, user@acme.com"
   },
   "reorderToggleButton": {
     "message": "Muling ayusin ang $LABEL$. Gamitin ang arrow key upang ilipat ang item pataas o pababa.",
@@ -7279,7 +7279,7 @@
   },
   "sendTypes": {
     "message": "Mga uri ng Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "any": {
     "message": "Anuman"
@@ -7413,7 +7413,7 @@
   },
   "sendHasUnsavedEdits": {
     "message": "Ang Send ay may mga hindi na-save na pag-edit. Sigurado ka bang gusto mong umalis?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "viewTextSendHeader": {
     "message": "Tingnan ang teksto"
@@ -7423,7 +7423,7 @@
   },
   "sendCreated": {
     "message": "Nagawa ang Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "Ang input ay dapat na numeric"
@@ -7450,23 +7450,23 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "Hindi sumusunod sa patakaran ng Send ng iyong organisasyon",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "Upang i-edit ang Send na ito, gumawa ng kopya. Kung ang Send na ito ay maaaring mag-expire sa itinakdang petsa ng pagbura, walang aksyon na kailangan",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "orgDoesNotAllowTextSends": {
     "message": "Hindi pinapayagan ang mga Text Send para sa iyong organisasyon",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "Hindi pinapayagan ang mga File Send para sa iyong organisasyon",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "Ang Send na ito ay awtomatikong mag-expire sa itinakdang petsa ng pagbura",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "Gumawa ng kopya"
@@ -7549,7 +7549,7 @@
   },
   "confirmPasskeyRegistrationMfaMacOS": {
     "message": "create a new $RPID$ passkey for $USERNAME$. $RPID$ is requesting this check for MFA",
-    "description": "Prompt for the user to create a passkey. Shown in macOS Touch ID prompt as \"Bitwarden is trying to {message}.\", so the first sentence should omit capitalization and the final sentence should omit ending punctuation.",
+    "description": "Prompt for the user to create a passkey. Shown in macOS Touch ID prompt as \"JAM Vault is trying to {message}.\", so the first sentence should omit capitalization and the final sentence should omit ending punctuation.",
     "placeholders": {
       "rpId": {
         "content": "$1",
@@ -7563,7 +7563,7 @@
   },
   "confirmPasskeyOverwriteMfaMacOS": {
     "message": "overwrite a $RPID$ passkey for $USERNAME$. $RPID$ is requesting this check for MFA",
-    "description": "Prompt for the user to overwrite an existing passkey. Shown in macOS Touch ID prompt as \"Bitwarden is trying to {message}.\", so the first sentence should omit capitalization and the final sentence should omit ending punctuation.",
+    "description": "Prompt for the user to overwrite an existing passkey. Shown in macOS Touch ID prompt as \"JAM Vault is trying to {message}.\", so the first sentence should omit capitalization and the final sentence should omit ending punctuation.",
     "placeholders": {
       "rpId": {
         "content": "$1",
@@ -7577,7 +7577,7 @@
   },
   "confirmPasskeyAssertionMfaMacOS": {
     "message": "sign in as $USERNAME$ with your $RPID$ passkey. $RPID$ is requesting this check for MFA",
-    "description": "Prompt for the user to use a passkey. Shown in macOS Touch ID prompt as \"Bitwarden is trying to {message}.\", so the first sentence should omit capitalization and the final sentence should omit ending punctuation.",
+    "description": "Prompt for the user to use a passkey. Shown in macOS Touch ID prompt as \"JAM Vault is trying to {message}.\", so the first sentence should omit capitalization and the final sentence should omit ending punctuation.",
     "placeholders": {
       "rpId": {
         "content": "$1",
@@ -7731,15 +7731,15 @@
     "message": "Unable to determine item ID"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden has a new look",
+    "message": "JAM Vault has a new look",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Better experience, same trusted security. The Bitwarden vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
+    "message": "Better experience, same trusted security. The JAM Vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "A preview of the redesigned Bitwarden vault.",
+    "message": "A preview of the redesigned JAM Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {
@@ -7863,7 +7863,7 @@
   },
   "itemSendDeletedItemCalloutBody": {
     "message": "The item in this Send has been deleted, so the share link no longer works. This Send will be removed automatically in a few minutes.",
-    "description": "The body of the callout shown when an item-type Send's item has been deleted. 'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "The body of the callout shown when an item-type Send's item has been deleted. 'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "secureCheckoutViaStripe": {
     "message": "Secure checkout via Stripe",
@@ -7871,7 +7871,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "Copy and share this Send link. It can be viewed by the people you specified for the next $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -7881,7 +7881,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "Copy and share this Send link. The Send will be available to anyone with the link and password you set for the next $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -7891,7 +7891,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "Copy and share this Send link. The Send will be available to anyone with the link for the next $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -7901,7 +7901,7 @@
   },
   "sendCreatedSuccessfully": {
     "message": "Send created successfully!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "durationTimeHours": {
     "message": "$HOURS$ hours",

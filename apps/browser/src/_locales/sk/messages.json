@@ -1,16 +1,16 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "JAM Vault"
   },
   "appLogoLabel": {
-    "message": "Logo Bitwarden"
+    "message": "Logo JAM Vault"
   },
   "extName": {
-    "message": "Bitwarden – správca hesiel",
+    "message": "JAM Vault – správca hesiel",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Bitwarden – správca hesiel (Beta)",
+    "message": "JAM Vault – správca hesiel (Beta)",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDescV2": {
@@ -27,13 +27,13 @@
     "message": "Vytvoriť účet"
   },
   "welcomeToBitwarden": {
-    "message": "Vitajte v Bitwardene"
+    "message": "Vitajte v JAM Vaulte"
   },
   "createYourAccountOrLogIn": {
     "message": "Vytvorte si účet alebo sa prihláste"
   },
   "newToBitwarden": {
-    "message": "Ste noví na Bitwardene?"
+    "message": "Ste noví na JAM Vaulte?"
   },
   "logInWithPasskey": {
     "message": "Prihlásiť sa s prístupovým kľúčom"
@@ -330,19 +330,19 @@
     "message": "Pokračovať vo webovej aplikácii?"
   },
   "continueToWebAppDesc": {
-    "message": "Preskúmajte ďalšie funkcie svojho účtu na Bitwarden vo webovej aplikácii."
+    "message": "Preskúmajte ďalšie funkcie svojho účtu na JAM Vault vo webovej aplikácii."
   },
   "continueToHelpCenter": {
     "message": "Pokračovať v centre pomoci?"
   },
   "continueToHelpCenterDesc": {
-    "message": "Viac informácií o používaní Bitwardenu nájdete v centre pomoci."
+    "message": "Viac informácií o používaní JAM Vaultu nájdete v centre pomoci."
   },
   "continueToBrowserExtensionStore": {
     "message": "Pokračovať do obchodu s rozšíreniami pre prehliadače?"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "Pomôžte ostatným zistiť, či je Bitwarden pre nich vhodný. Navštívte obchod s rozšíreniami pre prehliadače a pridajte hodnotenie."
+    "message": "Pomôžte ostatným zistiť, či je JAM Vault pre nich vhodný. Navštívte obchod s rozšíreniami pre prehliadače a pridajte hodnotenie."
   },
   "fingerprintPhrase": {
     "message": "Fráza odtlačku",
@@ -359,43 +359,43 @@
     "message": "Odhlásiť sa"
   },
   "aboutBitwarden": {
-    "message": "O Bitwarden"
+    "message": "O JAM Vault"
   },
   "about": {
     "message": "O aplikácii"
   },
   "moreFromBitwarden": {
-    "message": "Viac od spoločnosti Bitwarden"
+    "message": "Viac od spoločnosti JAM Vault"
   },
   "continueToBitwardenDotCom": {
-    "message": "Pokračovať na bitwarden.com?"
+    "message": "Pokračovať na jamitd.co.uk?"
   },
   "bitwardenForBusiness": {
-    "message": "Bitwarden pre podniky"
+    "message": "JAM Vault pre podniky"
   },
   "bitwardenAuthenticator": {
-    "message": "Bitwarden Authenticator"
+    "message": "JAM Vault Authenticator"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "Bitwarden Authenticator umožňuje uložiť overovacie kľúče a generovať kódy TOTP pre dvojstupňové overovanie. Viac informácií nájdete na webovej stránke bitwarden.com"
+    "message": "JAM Vault Authenticator umožňuje uložiť overovacie kľúče a generovať kódy TOTP pre dvojstupňové overovanie. Viac informácií nájdete na webovej stránke jamitd.co.uk"
   },
   "bitwardenSecretsManager": {
-    "message": "Bitwarden Secrets Manager"
+    "message": "JAM Vault Secrets Manager"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "Bezpečne ukladajte, spravujte a zdieľajte vývojárske tajomstvá s Bitwarden Secrets Manager. Viac sa môžete dozvedieť na stránke bitwarden.com."
+    "message": "Bezpečne ukladajte, spravujte a zdieľajte vývojárske tajomstvá s JAM Vault Secrets Manager. Viac sa môžete dozvedieť na stránke jamitd.co.uk."
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Vytvorte plynulé a bezpečné prihlásenie bez tradičných hesiel s Passwordless.dev. Viac sa môžete dozvedieť na stránke bitwarden.com."
+    "message": "Vytvorte plynulé a bezpečné prihlásenie bez tradičných hesiel s Passwordless.dev. Viac sa môžete dozvedieť na stránke jamitd.co.uk."
   },
   "freeBitwardenFamilies": {
-    "message": "Bitwarden pre Rodiny zadarmo"
+    "message": "JAM Vault pre Rodiny zadarmo"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "Máte nárok na bezplatnú službu Bitwarden pre Rodiny. Využite túto ponuku ešte dnes vo webovej aplikácii."
+    "message": "Máte nárok na bezplatnú službu JAM Vault pre Rodiny. Využite túto ponuku ešte dnes vo webovej aplikácii."
   },
   "version": {
     "message": "Verzia"
@@ -475,13 +475,13 @@
     "message": "Pomoc a spätná väzba"
   },
   "helpCenter": {
-    "message": "Centrum pomoci Bitwarden"
+    "message": "Centrum pomoci JAM Vault"
   },
   "communityForums": {
-    "message": "Prehliadať komunitné fóra Bitwardenu"
+    "message": "Prehliadať komunitné fóra JAM Vaultu"
   },
   "contactSupport": {
-    "message": "Kontaktovať podporu Bitwardenu"
+    "message": "Kontaktovať podporu JAM Vaultu"
   },
   "sync": {
     "message": "Synchronizácia"
@@ -503,7 +503,7 @@
     "message": "Automaticky generovať silné a unikátne heslá k prihlasovacím údajom."
   },
   "bitWebVaultApp": {
-    "message": "Webová aplikácia Bitwarden"
+    "message": "Webová aplikácia JAM Vault"
   },
   "select": {
     "message": "Vybrať"
@@ -899,8 +899,8 @@
     "message": "Stiahnite si diagnostickú správu, a potom ju zdieľajte s"
   },
   "bitwardenSupport": {
-    "message": "podporou Bitwardenu",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "podporou JAM Vaultu",
+    "description": "Link text following the troubleshooting description sentence. 'JAM Vault' should not be translated."
   },
   "download": {
     "message": "Stiahnuť"
@@ -941,7 +941,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "jamitd.co.uk"
       }
     }
   },
@@ -953,7 +953,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.jamitd.co.uk"
       }
     }
   },
@@ -1116,10 +1116,10 @@
     "message": "Spravte dvojstupňové overenie bezproblémovým"
   },
   "totpHelper": {
-    "message": "Bitwarden umožňuje uložiť a vyplniť kódy dvojstupňového overenia. Skopírujte a vložte kľúč do tohto poľa."
+    "message": "JAM Vault umožňuje uložiť a vyplniť kódy dvojstupňového overenia. Skopírujte a vložte kľúč do tohto poľa."
   },
   "totpHelperWithCapture": {
-    "message": "Bitwarden umožňuje uložiť a vyplniť kódy dvojstupňového overenia. Vyberte ikonu fotoaparátu a zosnímajte obrazovku QR kódu overovacej aplikácie tejto webovej stránky alebo skopírujte a vložte kľúč do tohto poľa."
+    "message": "JAM Vault umožňuje uložiť a vyplniť kódy dvojstupňového overenia. Vyberte ikonu fotoaparátu a zosnímajte obrazovku QR kódu overovacej aplikácie tejto webovej stránky alebo skopírujte a vložte kľúč do tohto poľa."
   },
   "learnMoreAboutAuthenticators": {
     "message": "Viac informácií o overovateľoch"
@@ -1206,10 +1206,10 @@
     "message": "Zadajte názov."
   },
   "twoStepLoginConfirmation": {
-    "message": "Dvojstupňové prihlásenie zvyšuje bezpečnosť vášho účtu tým, že vyžaduje overenie prihlásenia pomocou iného zariadenia, napríklad bezpečnostného kľúča, overovacej aplikácie, SMS, telefonického hovoru alebo e-mailu. Dvojstupňové prihlásenie môžete nastaviť na bitwarden.com. Chcete stránku navštíviť teraz?"
+    "message": "Dvojstupňové prihlásenie zvyšuje bezpečnosť vášho účtu tým, že vyžaduje overenie prihlásenia pomocou iného zariadenia, napríklad bezpečnostného kľúča, overovacej aplikácie, SMS, telefonického hovoru alebo e-mailu. Dvojstupňové prihlásenie môžete nastaviť na jamitd.co.uk. Chcete stránku navštíviť teraz?"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "Zabezpečte svoj účet nastavením dvojstupňového prihlasovania vo webovej aplikácii Bitwarden."
+    "message": "Zabezpečte svoj účet nastavením dvojstupňového prihlasovania vo webovej aplikácii JAM Vault."
   },
   "twoStepLoginConfirmationTitle": {
     "message": "Pokračovať vo webovej aplikácii?"
@@ -1260,7 +1260,7 @@
   },
   "addDomain": {
     "message": "Pridať doménu",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'jamitd.co.uk') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "Položka bola pridaná"
@@ -1368,7 +1368,7 @@
     "message": "Prejsť na nastavenia"
   },
   "notificationAddDesc": {
-    "message": "Má si Bitwarden zapamätať toto heslo?"
+    "message": "Má si JAM Vault zapamätať toto heslo?"
   },
   "notificationAddSave": {
     "message": "Uložiť"
@@ -1404,11 +1404,11 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "uložené do Bitwardenu.",
+    "message": "uložené do JAM Vaultu.",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "aktualizované v Bitwardene.",
+    "message": "aktualizované v JAM Vaulte.",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -1506,13 +1506,13 @@
     "message": "Požiadať o uloženie nových prístupových kľúčov alebo prihlásenie s prístupovými kľúčmi uloženými v trezore. Platí pre všetky prihlásené účty."
   },
   "notificationChangeDesc": {
-    "message": "Chcete aktualizovať toto heslo v Bitwarden?"
+    "message": "Chcete aktualizovať toto heslo v JAM Vault?"
   },
   "notificationChangeSave": {
     "message": "Aktualizovať"
   },
   "notificationUnlockDesc": {
-    "message": "Odomknite svoj Bitwarden trezor a dokončite žiadosť o automatické vyplnenie."
+    "message": "Odomknite svoj JAM Vault trezor a dokončite žiadosť o automatické vyplnenie."
   },
   "notificationUnlock": {
     "message": "Odomknúť"
@@ -1536,7 +1536,7 @@
     "message": "Automatické vypĺňanie teraz funguje na viacerých weboch"
   },
   "fillAssistDefaultOnDialogBody": {
-    "message": "„Pomoc pri vypĺňaní je teraz zapnutá. Využíva pravidlá vytvorené pre prihlasovacie stránky populárnych webov, aby pomohla Bitwardenu spoľahlivejšie automaticky vypĺňať údaje. Túto funkciu môžete kedykoľvek vypnúť v nastaveniach."
+    "message": "„Pomoc pri vypĺňaní je teraz zapnutá. Využíva pravidlá vytvorené pre prihlasovacie stránky populárnych webov, aby pomohla JAM Vaultu spoľahlivejšie automaticky vypĺňať údaje. Túto funkciu môžete kedykoľvek vypnúť v nastaveniach."
   },
   "goToSettings": {
     "message": "Prejsť do nastavení"
@@ -1813,10 +1813,10 @@
     "message": "Toto heslo sa použije na export a import tohto súboru"
   },
   "accountRestrictedOptionDescription": {
-    "message": "Na zašifrovanie exportu a obmedzenie importu len na aktuálny účet Bitwarden použite šifrovací kľúč účtu odvodený z používateľského mena a hlavného hesla účtu."
+    "message": "Na zašifrovanie exportu a obmedzenie importu len na aktuálny účet JAM Vault použite šifrovací kľúč účtu odvodený z používateľského mena a hlavného hesla účtu."
   },
   "passwordProtectedOptionDescription": {
-    "message": "Nastavte heslo súboru na zašifrovanie exportu a importujte ho do akéhokoľvek účtu Bitwarden pomocou hesla na dešifrovanie."
+    "message": "Nastavte heslo súboru na zašifrovanie exportu a importujte ho do akéhokoľvek účtu JAM Vault pomocou hesla na dešifrovanie."
   },
   "exportTypeHeading": {
     "message": "Typ exportu"
@@ -1849,7 +1849,7 @@
     "message": "Tento export zašifruje vaše údaje pomocou šifrovacieho kľúča vášho účtu. Ak niekedy budete rotovať šifrovací kľúč svojho účtu, mali by ste exportovať znova, pretože nebudete môcť dešifrovať tento exportovaný súbor."
   },
   "encExportAccountWarningDesc": {
-    "message": "Šifrovacie kľúče účtu sú jedinečné pre každý používateľský účet Bitwarden, takže nemôžete importovať šifrovaný export do iného účtu."
+    "message": "Šifrovacie kľúče účtu sú jedinečné pre každý používateľský účet JAM Vault, takže nemôžete importovať šifrovaný export do iného účtu."
   },
   "exportMasterPassword": {
     "message": "Zadajte vaše hlavné heslo pre export údajov trezoru."
@@ -1873,7 +1873,7 @@
     "message": "Pridať zdieľaný priečinok"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "Bitwarden pre podniky vám umožňuje zdieľať položky trezoru s ostatnými pomocou organizácie. Viac informácií nájdete na webovej stránke bitwarden.com."
+    "message": "JAM Vault pre podniky vám umožňuje zdieľať položky trezoru s ostatnými pomocou organizácie. Viac informácií nájdete na webovej stránke jamitd.co.uk."
   },
   "movedItemToOrg": {
     "message": "$ITEMNAME$ presunuté do $ORGNAME$",
@@ -2033,7 +2033,7 @@
     "message": "Spravovať členstvo"
   },
   "premiumManageAlert": {
-    "message": "Svoje členstvo môžete spravovať vo webovom trezore bitwarden.com. Chcete navštíviť túto stránku teraz?"
+    "message": "Svoje členstvo môžete spravovať vo webovom trezore jamitd.co.uk. Chcete navštíviť túto stránku teraz?"
   },
   "premiumRefresh": {
     "message": "Obnoviť členstvo"
@@ -2081,7 +2081,7 @@
     "message": "Zakúpiť Prémiový účet"
   },
   "premiumPurchaseAlertV2": {
-    "message": "Prémiové členstvo si môžete zakúpiť v nastaveniach svojho účtu vo webovej aplikácii Bitwarden."
+    "message": "Prémiové členstvo si môžete zakúpiť v nastaveniach svojho účtu vo webovej aplikácii JAM Vault."
   },
   "premiumFeatures": {
     "message": "Inovujte na prémium a získajte:"
@@ -2187,8 +2187,8 @@
     "message": "Overovacia aplikácia"
   },
   "authenticatorAppDescV2": {
-    "message": "Zadajte kód vygenerovaný overovacou aplikáciou akou je napríklad Bitwarden Authenticator.",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "Zadajte kód vygenerovaný overovacou aplikáciou akou je napríklad JAM Vault Authenticator.",
+    "description": "'JAM Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Bezpečnostný kľúč Yubico OTP"
@@ -2220,7 +2220,7 @@
     "message": "Prostredie s vlastným hostingom"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Zadajte základnú URL adresu lokálne hosťovanej inštalácie Bitwarden. Napríklad: https://bitwarden.company.com"
+    "message": "Zadajte základnú URL adresu lokálne hosťovanej inštalácie JAM Vault. Napríklad: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Pre rozšírenú konfiguráciu môžete zadať základnú adresu URL každej služby nezávisle."
@@ -2273,7 +2273,7 @@
     "message": "Jednoduché vyhľadávanie návrhov na automatické vypĺňanie"
   },
   "autofillSpotlightDesc": {
-    "message": "Vypnite nastavenia automatického vypĺňania v prehliadači, aby nedošlo ku konfliktu s Bitwardenom."
+    "message": "Vypnite nastavenia automatického vypĺňania v prehliadači, aby nedošlo ku konfliktu s JAM Vaultom."
   },
   "turnOffBrowserAutofill": {
     "message": "Vypnúť automatické vypĺňanie v $BROWSER$",
@@ -2333,7 +2333,7 @@
     "message": "Filtrovať návrhy podľa zadaných hodnôt"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "Ako Bitwarden chráni vaše údaje pred phishingom?"
+    "message": "Ako JAM Vault chráni vaše údaje pred phishingom?"
   },
   "currentWebsite": {
     "message": "Aktuálna webstránka"
@@ -3281,7 +3281,7 @@
     "message": "Slabé hlavné heslo"
   },
   "weakMasterPasswordDesc": {
-    "message": "Hlavné heslo, ktoré ste zadali, je slabé. Mali by ste použiť silné heslo (alebo frázu), aby ste spoľahlivo ochránili váš Bitwarden účet. Naozaj chcete použiť toto heslo?"
+    "message": "Hlavné heslo, ktoré ste zadali, je slabé. Mali by ste použiť silné heslo (alebo frázu), aby ste spoľahlivo ochránili váš JAM Vault účet. Naozaj chcete použiť toto heslo?"
   },
   "rotateAccountEncKey": {
     "message": "Rotovať aj šifrovací kľúč účtu"
@@ -3293,7 +3293,7 @@
     "message": "Naozaj chcete rotovať šifrovací kľúč k účtu?"
   },
   "updateEncryptionKeyWarning": {
-    "message": "Po aktualizácii šifrovacieho kľúča budete požiadaný o opätovné prihlásenie sa do všetkých aplikácií Bitwardenu, ktoré momentálne používate (napríklad mobilné aplikácie, alebo rozšírenia v prehliadači). Ak sa opätovne neodhlásite (stiahnu sa nové šifrovacie kľúče), mohlo by to viesť k poškodeniu uložených údajov. Pokúsime sa vás odhlásiť automaticky, ale môže to chvíľu trvať."
+    "message": "Po aktualizácii šifrovacieho kľúča budete požiadaný o opätovné prihlásenie sa do všetkých aplikácií JAM Vaultu, ktoré momentálne používate (napríklad mobilné aplikácie, alebo rozšírenia v prehliadači). Ak sa opätovne neodhlásite (stiahnu sa nové šifrovacie kľúče), mohlo by to viesť k poškodeniu uložených údajov. Pokúsime sa vás odhlásiť automaticky, ale môže to chvíľu trvať."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "Všetky exporty s obmedzeným prístupom, ktoré ste uložili, sa stanú neplatnými."
@@ -3321,10 +3321,10 @@
     "message": "Nastaviť PIN"
   },
   "setYourPinCode": {
-    "message": "Nastaviť kód PIN na odomykanie Bitwardenu. Nastavenie PIN sa vynuluje, ak sa úplne odhlásite z aplikácie."
+    "message": "Nastaviť kód PIN na odomykanie JAM Vaultu. Nastavenie PIN sa vynuluje, ak sa úplne odhlásite z aplikácie."
   },
   "setPinCode": {
-    "message": "Tento PIN môžete použiť na odomknutie Bitwardenu. PIN sa resetuje, ak sa úplne odhlásite z aplikácie."
+    "message": "Tento PIN môžete použiť na odomknutie JAM Vaultu. PIN sa resetuje, ak sa úplne odhlásite z aplikácie."
   },
   "pinRequired": {
     "message": "Kód PIN je povinný."
@@ -3345,7 +3345,7 @@
     "message": "Čaká sa na potvrdenie z desktopu"
   },
   "awaitDesktopDesc": {
-    "message": "Ak chcete povoliť biometriu pre prehliadač, potvrďte použitie biometrie v aplikácii Bitwarden Desktop."
+    "message": "Ak chcete povoliť biometriu pre prehliadač, potvrďte použitie biometrie v aplikácii JAM Vault Desktop."
   },
   "lockWithMasterPassOnRestart": {
     "message": "Pri reštarte prehliadača zamknúť s hlavným heslom"
@@ -3460,7 +3460,7 @@
     "message": "Formulár je umiestnený na inej doméne ako URI vašich prihlasovacích údajov. Vyberte OK, ak chcete aj tak použiť automatické vyplnenie, alebo Zrušiť, ak chcete automatické vyplnenie zastaviť."
   },
   "autofillIframeWarningTip": {
-    "message": "Ak chcete tomuto upozorneniu v budúcnosti zabrániť, uložte URI, $HOSTNAME$, do položky prihlásenia Bitwardenu pre túto stránku.",
+    "message": "Ak chcete tomuto upozorneniu v budúcnosti zabrániť, uložte URI, $HOSTNAME$, do položky prihlásenia JAM Vaultu pre túto stránku.",
     "placeholders": {
       "hostname": {
         "content": "$1",
@@ -3469,7 +3469,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "Táto stránka narúša zážitok z Bitwardenu. Inline ponuka Bitwardenu bola dočasne vypnutá ako bezpečnostné opatrenie."
+    "message": "Táto stránka narúša zážitok z JAM Vaultu. Inline ponuka JAM Vaultu bola dočasne vypnutá ako bezpečnostné opatrenie."
   },
   "setMasterPassword": {
     "message": "Nastaviť hlavné heslo"
@@ -3526,7 +3526,7 @@
     "message": "Vaše nové heslo nespĺňa pravidlá."
   },
   "receiveMarketingEmails": {
-    "message": "Dostávať aktualizácie od Bitwardenu do e-mailovej schránky."
+    "message": "Dostávať aktualizácie od JAM Vaultu do e-mailovej schránky."
   },
   "unsubscribe": {
     "message": "Odhlásiť sa z odberu"
@@ -3571,13 +3571,13 @@
     "message": "Integrácia v prehliadači nie je povolená"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "Integrácia v prehliadači nie je povolená v aplikácii Bitwarden Desktop. Prosím, povoľte ju v nastaveniach desktopovej aplikácie."
+    "message": "Integrácia v prehliadači nie je povolená v aplikácii JAM Vault Desktop. Prosím, povoľte ju v nastaveniach desktopovej aplikácie."
   },
   "startDesktopTitle": {
-    "message": "Spustiť desktopovú aplikáciu Bitwarden Desktop"
+    "message": "Spustiť desktopovú aplikáciu JAM Vault Desktop"
   },
   "startDesktopDesc": {
-    "message": "Aplikácia Bitwarden Desktop musí byť spustená pred použitím odomknutia pomocou biometrických údajov."
+    "message": "Aplikácia JAM Vault Desktop musí byť spustená pred použitím odomknutia pomocou biometrických údajov."
   },
   "errorEnableBiometricTitle": {
     "message": "Nie je možné povoliť biometrické údaje"
@@ -3631,13 +3631,13 @@
     "message": "Biometria zlyhala"
   },
   "biometricsFailedDesc": {
-    "message": "Biometria nebola dokončená. Zvážte použitie hlavného hesla, alebo sa odhláste. Ak tento problém pretrváva, kontaktujte podporu Bitwarden."
+    "message": "Biometria nebola dokončená. Zvážte použitie hlavného hesla, alebo sa odhláste. Ak tento problém pretrváva, kontaktujte podporu JAM Vault."
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "Povolenie nebolo udelené"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "Bez povolenia na komunikáciu s aplikáciou Bitwarden Desktop nemôžeme v rozšírení prehliadača poskytovať biometrické údaje. Skúste to znova."
+    "message": "Bez povolenia na komunikáciu s aplikáciou JAM Vault Desktop nemôžeme v rozšírení prehliadača poskytovať biometrické údaje. Skúste to znova."
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "Chyba žiadosti o povolenie"
@@ -3674,7 +3674,7 @@
     "message": "Vylúčené domény"
   },
   "excludedDomainsDesc": {
-    "message": "Bitwarden nebude požadovať ukladanie prihlasovacích údajov pre tieto domény. Aby sa zmeny prejavili, musíte stránku obnoviť."
+    "message": "JAM Vault nebude požadovať ukladanie prihlasovacích údajov pre tieto domény. Aby sa zmeny prejavili, musíte stránku obnoviť."
   },
   "blockedDomainsDesc": {
     "message": "Automatické vypĺňanie a ďalšie súvisiace funkcie sa na týchto webových stránkach nebudú ponúkať. Aby sa zmeny prejavili, musíte stránku obnoviť."
@@ -3806,24 +3806,24 @@
     "message": "Príklady zoznamu prihlásení, ktoré sú ohrozené."
   },
   "welcomeDialogGraphicAlt": {
-    "message": "Ilustrácia rozloženia stránky trezoru Bitwarden."
+    "message": "Ilustrácia rozloženia stránky trezoru JAM Vault."
   },
   "generatePasswordSlideDesc": {
-    "message": "Rýchlo generujte silné, jedinečné heslo pomocu ponuky automatického vypĺňania Bitwardenu na ohrozených stránkach.",
+    "message": "Rýchlo generujte silné, jedinečné heslo pomocu ponuky automatického vypĺňania JAM Vaultu na ohrozených stránkach.",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "Príklad ponuky automatického vypĺňania Bitwardenu zobrazujúca vygenerované heslo."
+    "message": "Príklad ponuky automatického vypĺňania JAM Vaultu zobrazujúca vygenerované heslo."
   },
   "updateInBitwarden": {
-    "message": "Aktualizovať v Bitwardene"
+    "message": "Aktualizovať v JAM Vaulte"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "Bitwarden vás vyzve na aktualizáciu hesla v správcovi hesiel.",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "message": "JAM Vault vás vyzve na aktualizáciu hesla v správcovi hesiel.",
+    "description": "Description of the update in JAM Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "Príklad upozornenia Bitwardenu na aktualizovanie prihlasovacích údajov."
+    "message": "Príklad upozornenia JAM Vaultu na aktualizovanie prihlasovacích údajov."
   },
   "turnOnAutofill": {
     "message": "Zapnúť automatické vypĺňanie"
@@ -3877,11 +3877,11 @@
   },
   "send": {
     "message": "Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "Podrobnosti o Sende",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "Text"
@@ -3894,18 +3894,18 @@
   },
   "fileSendUpgradeTitle": {
     "message": "Posielajte súbory bez rizika",
-    "description": "Title of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'Bitwarden Send'. It should be translated."
+    "description": "Title of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'JAM Vault Send'. It should be translated."
   },
   "fileSendUpgradeDescription": {
     "message": "Bezpečne posielajte súbory, ako sú daňové priznania, zmluvy a doklady totožnosti a vyhnite sa rizikovým prílohám v e-mailoch.",
-    "description": "Body of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'Bitwarden Send'. It should be translated. 'IDs' means identity documents."
+    "description": "Body of the Premium upgrade prompt shown when a user without Premium starts creating a File Send. In this message 'Send' is a verb, not the feature name 'JAM Vault Send'. It should be translated. 'IDs' means identity documents."
   },
   "item": {
     "message": "Položka"
   },
   "sendsCount": {
     "message": "$COUNT$ Sendov",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "count": {
         "content": "$1",
@@ -3915,11 +3915,11 @@
   },
   "oneSendCount": {
     "message": "1 Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsTitleNoItemsV2": {
     "message": "Nemáte žiadne Sendy",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsBodyNoItemsV2": {
     "message": "Bezpečne zdieľajte súbory alebo text s kýmkoľvek. Vaše informácie budú kompletne šifrované."
@@ -3929,7 +3929,7 @@
   },
   "allSends": {
     "message": "Všetky Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "Bol dosiahnutý maximálny počet prístupov",
@@ -3949,7 +3949,7 @@
   },
   "copySendLink": {
     "message": "Kopírovať odkaz na Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "removeAuth": {
     "message": "Odstrániť overenie heslom alebo e-mailom"
@@ -3962,11 +3962,11 @@
   },
   "deletedSend": {
     "message": "Send bol odstránený",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Odkaz na Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "disabled": {
     "message": "Zakázané"
@@ -3988,34 +3988,34 @@
   },
   "removeSendPasswordConfirmation": {
     "message": "Naozaj chcete z tohto Sendu odstrániť žiadosť na zadanie hesla?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "removeSendEmailVerificationConfirmation": {
     "message": "Naozaj chcete z tohto Sendu odstrániť žiadosť na overenie e-mailom?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSend": {
     "message": "Odstrániť Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "Ste si istý, že chcete odstrániť Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "Naozaj chcete natrvalo odstrániť tento Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "editSend": {
     "message": "Upraviť Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "Dátum odstránenia"
   },
   "deletionDateDescV2": {
     "message": "Send bude natrvalo odstránený v tento deň.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "Dátum exspirácie"
@@ -4037,38 +4037,38 @@
   },
   "createSend": {
     "message": "Nový Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Vytvoriť Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "newPassword": {
     "message": "Nové heslo"
   },
   "sendDisabled": {
     "message": "Send bol odstránený",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "Z dôvodu podnikovej politiky môžete odstrániť iba existujúci Send.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Send bol vytvorený",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "Send bol úspešne vytvorený!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "Send bude k dispozícii každému s odkazom nasledujúcu hodinu.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "Send bude k dispozícii každému s odkazom po dobu $HOURS$ hod.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -4078,11 +4078,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "Send bude k dispozícii každému s odkazom nasledujúci deň.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "Send bude k dispozícii každému s odkazom po dobu $DAYS$ dní.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -4101,7 +4101,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "Skopírujte a zdieľajte tento odkaz na Send. Send bude dostupný každému, kto má odkaz, počas nasledujúceho obdobia: $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -4111,7 +4111,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "Skopírujte a zdieľajte tento odkaz na Send. Send bude dostupný každému, kto má odkaz a heslo od vás, počas nasledujúcich $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -4121,7 +4121,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "Skopírujte a zdieľajte tento odkaz na Send. Zobraziť ho môžu ľudia, ktorých ste vybrali, počas nasledujúcich $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -4131,11 +4131,11 @@
   },
   "sendLinkCopied": {
     "message": "Skopírovaný odkaz na Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Send bol upravený",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "popOut": {
     "message": "Zobraziť v novom okne"
@@ -4393,10 +4393,10 @@
     "message": "Chyba pri získavaní údajov automatického vypĺňania"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Bitwarden nedokázal dešifrovať nižšie uvedenú položku v trezore. Obráťte sa na zákaznícku podporu Bitwarden a uveďte nižšie uvedené ID položky, aby sa zistilo, či je možné ju obnoviť."
+    "message": "JAM Vault nedokázal dešifrovať nižšie uvedenú položku v trezore. Obráťte sa na zákaznícku podporu JAM Vault a uveďte nižšie uvedené ID položky, aby sa zistilo, či je možné ju obnoviť."
   },
   "couldNotDecryptVaultItems": {
-    "message": "Bitwarden nedokázal dešifrovať nižšie uvedené položky v trezore. Obráťte sa na zákaznícku podporu Bitwarden a uveďte nižšie uvedené ID položiek, aby sa zistilo, či je možné ich obnoviť."
+    "message": "JAM Vault nedokázal dešifrovať nižšie uvedené položky v trezore. Obráťte sa na zákaznícku podporu JAM Vault a uveďte nižšie uvedené ID položiek, aby sa zistilo, či je možné ich obnoviť."
   },
   "itemId": {
     "message": "ID položky",
@@ -4506,11 +4506,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Vygenerované Bitwardenom.",
+    "message": "Vygenerované JAM Vaultom.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "Webstránka: $WEBSITE$. Vygenerované Bitwardenom.",
+    "message": "Webstránka: $WEBSITE$. Vygenerované JAM Vaultom.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4732,7 +4732,7 @@
     "message": "Do vášho zariadenia bolo odoslané upozornenie."
   },
   "notificationSentDevicePart1": {
-    "message": "Odomknúť Bitwarden vo svojom zariadení alebo vo"
+    "message": "Odomknúť JAM Vault vo svojom zariadení alebo vo"
   },
   "notificationSentDeviceAnchor": {
     "message": "webovej aplikácii"
@@ -5090,11 +5090,11 @@
   },
   "sendsTitleNoItems": {
     "message": "Send, citlivé informácie bezpečne",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "Bezpečne zdieľajte súbory a údaje s kýmkoľvek a na akejkoľvek platforme. Vaše informácie zostanú end-to-end zašifrované a zároveň sa obmedzí ich odhalenie.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "Vstup je povinný."
@@ -5232,15 +5232,15 @@
     "message": "Preskočiť na obsah"
   },
   "bitwardenOverlayButton": {
-    "message": "Tlačidlo ponuky automatického vypĺňania Bitwardenu",
+    "message": "Tlačidlo ponuky automatického vypĺňania JAM Vaultu",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "Prepnúť ponuku automatického vypĺňania Bitwardenu",
+    "message": "Prepnúť ponuku automatického vypĺňania JAM Vaultu",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "Ponuka automatického vypĺňania Bitwardenu",
+    "message": "Ponuka automatického vypĺňania JAM Vaultu",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5316,7 +5316,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "K dispozícii je ponuka automatického vyplňovania Bitwardenu. Stlačte tlačidlo so šípkou nadol a vyberte.",
+    "message": "K dispozícii je ponuka automatického vyplňovania JAM Vaultu. Stlačte tlačidlo so šípkou nadol a vyberte.",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5353,7 +5353,7 @@
     "message": "Import prebehol úspešne"
   },
   "importConfirmationBody": {
-    "message": "Do Bitwardenu ste úspešne importovali položky: $AMOUNT$.",
+    "message": "Do JAM Vaultu ste úspešne importovali položky: $AMOUNT$.",
     "placeholders": {
       "amount": {
         "content": "$1",
@@ -5362,7 +5362,7 @@
     }
   },
   "importConfirmationBodySingular": {
-    "message": "Do Bitwardenu ste úspešne importovali 1 položku."
+    "message": "Do JAM Vaultu ste úspešne importovali 1 položku."
   },
   "importConfirmationTipLabel": {
     "message": "Tip:"
@@ -5372,7 +5372,7 @@
     "placeholders": {
       "filename": {
         "content": "$1",
-        "example": "bitwarden_export.json"
+        "example": "jamvault_export.json"
       }
     }
   },
@@ -5407,18 +5407,18 @@
     "message": "Niečo sa pokazilo…"
   },
   "openingExtensionError": {
-    "message": "Mali sme problémy s otvorením rozšírenia Bitwarden pre prehliadač. Kliknite na tlačidlo a otvorte ho teraz."
+    "message": "Mali sme problémy s otvorením rozšírenia JAM Vault pre prehliadač. Kliknite na tlačidlo a otvorte ho teraz."
   },
   "openExtension": {
     "message": "Otvoriť rozšírenie"
   },
   "openingExtensionToolbarErrorPart1": {
-    "message": "Mali sme problémy s otvorením rozšírenia Bitwarden pre prehliadač. Otvorte ikonu Bitwarden ",
-    "description": "This will be used as part of a larger sentence, broken up to include the Bitwarden icon. The full sentence will read 'We had trouble opening the Bitwarden browser extension. Open the Bitwarden icon [Bitwarden Icon] from the toolbar.'"
+    "message": "Mali sme problémy s otvorením rozšírenia JAM Vault pre prehliadač. Otvorte ikonu JAM Vault ",
+    "description": "This will be used as part of a larger sentence, broken up to include the JAM Vault icon. The full sentence will read 'We had trouble opening the JAM Vault browser extension. Open the JAM Vault icon [JAM Vault Icon] from the toolbar.'"
   },
   "openingExtensionToolbarErrorPart2": {
     "message": " z panela nástrojov.",
-    "description": "This will be used as part of a larger sentence, broken up to include the Bitwarden icon. The full sentence will read 'We had trouble opening the Bitwarden browser extension. Open the Bitwarden icon [Bitwarden Icon] from the toolbar.'"
+    "description": "This will be used as part of a larger sentence, broken up to include the JAM Vault icon. The full sentence will read 'We had trouble opening the JAM Vault browser extension. Open the JAM Vault icon [JAM Vault Icon] from the toolbar.'"
   },
   "tryAgain": {
     "message": "Skúsiť znova"
@@ -5759,7 +5759,7 @@
     "message": "Bezpečnosť už v návrhu"
   },
   "importDataSecureByDesignBody": {
-    "message": "Odovzdávanie údajov je šifrované end-to-end. Bitwarden nikdy nevidí vaše prihlasovacie údaje z $VENDOR$.",
+    "message": "Odovzdávanie údajov je šifrované end-to-end. JAM Vault nikdy nevidí vaše prihlasovacie údaje z $VENDOR$.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5934,7 +5934,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "sem do Bitwardenu.",
+    "message": "sem do JAM Vaultu.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6503,7 +6503,7 @@
     "message": "Prihlásiť sa cez SSO"
   },
   "onePasswordSsoSwitchToSignInPage": {
-    "message": "Prepnite sa na prihlasovaciu stránku SSO a dokončite import do Bitwardenu."
+    "message": "Prepnite sa na prihlasovaciu stránku SSO a dokončite import do JAM Vaultu."
   },
   "onePasswordSsoEncryptionKeyTransfer": {
     "message": "Prenos šifrovacieho kľúča"
@@ -6728,7 +6728,7 @@
     "message": "Aktívny účet"
   },
   "bitwardenAccount": {
-    "message": "Účet Bitwarden"
+    "message": "Účet JAM Vault"
   },
   "availableAccounts": {
     "message": "Dostupné účty"
@@ -6774,8 +6774,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "Zisťovanie zhody URI je spôsob, akým Bitwarden identifikuje návrhy na automatické vypĺňanie.",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "Zisťovanie zhody URI je spôsob, akým JAM Vault identifikuje návrhy na automatické vypĺňanie.",
+    "description": "Explains to the user that URI match detection determines how JAM Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "\"Regulárny výraz\" je pokročilá možnosť so zvýšeným rizikom odhalenia prihlasovacích údajov.",
@@ -6818,24 +6818,24 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "Nastaviť Bitwarden ako predvoleného správcu hesiel?",
+    "message": "Nastaviť JAM Vault ako predvoleného správcu hesiel?",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "Ak nenastavíte túto možnosť, môže to spôsobiť konflikty medzi ponukou automatického vypĺňania Bitwardenu a ponukou vášho prehliadača.",
+    "message": "Ak nenastavíte túto možnosť, môže to spôsobiť konflikty medzi ponukou automatického vypĺňania JAM Vaultu a ponukou vášho prehliadača.",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "Nastaviť Bitwarden ako predvoleného správcu hesiel",
+    "message": "Nastaviť JAM Vault ako predvoleného správcu hesiel",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "Vylepšite si automatické vypĺňanie",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set JAM Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "Budete požiadaní, aby ste prehliadaču $BROWSER$ udelili povolenie na nastavenie Bitwardenu ako predvoleného správcu hesiel.",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "message": "Budete požiadaní, aby ste prehliadaču $BROWSER$ udelili povolenie na nastavenie JAM Vaultu ako predvoleného správcu hesiel.",
+    "description": "Description for the callout that prompts users to set JAM Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6844,11 +6844,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "Nie je možné nastaviť Bitwarden ako predvoleného správcu hesiel",
+    "message": "Nie je možné nastaviť JAM Vault ako predvoleného správcu hesiel",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "Ak chcete nastaviť Bitwarden ako predvoleného správcu hesiel, musíte mu udeliť oprávnenia na ochranu súkromia v prehliadači.",
+    "message": "Ak chcete nastaviť JAM Vault ako predvoleného správcu hesiel, musíte mu udeliť oprávnenia na ochranu súkromia v prehliadači.",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6856,11 +6856,11 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "Nastaviť Bitwarden ako predvolený správca hesiel v prehliadači"
+    "message": "Nastaviť JAM Vault ako predvolený správca hesiel v prehliadači"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "Nastaviť Bitwarden ako predvoleného správcu hesiel",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "message": "Nastaviť JAM Vault ako predvoleného správcu hesiel",
+    "description": "Label for the setting to make JAM Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "Vypnite nastavenia automatického vypĺňania v prehliadači, aby ste predišli konfliktom.",
@@ -6871,13 +6871,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "z výzvy prehliadača, v ktorej sa žiada o udelenie povolenia pre Bitwarden na zmenu vašich nastavení."
+    "message": "z výzvy prehliadača, v ktorej sa žiada o udelenie povolenia pre JAM Vault na zmenu vašich nastavení."
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "Vypneme integrovaného správcu hesiel v prehliadači, aby ste sa mohli bezpečne prihlásiť."
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "Nastavili ste si Bitwarden ako predvolený správca hesiel v prehliadači"
+    "message": "Nastavili ste si JAM Vault ako predvolený správca hesiel v prehliadači"
   },
   "allow": {
     "message": "Povoliť",
@@ -7255,16 +7255,16 @@
     "message": "Stiahnuť prílohu"
   },
   "downloadBitwarden": {
-    "message": "Stiahnuť Bitwarden"
+    "message": "Stiahnuť JAM Vault"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "Stiahnuť Bitwarden na všetky zariadenia"
+    "message": "Stiahnuť JAM Vault na všetky zariadenia"
   },
   "getTheMobileApp": {
     "message": "Získať mobilnú aplikáciu"
   },
   "getTheMobileAppDesc": {
-    "message": "Majte prístup k heslám na cestách pomocou mobilnej aplikácie Bitwarden."
+    "message": "Majte prístup k heslám na cestách pomocou mobilnej aplikácie JAM Vault."
   },
   "getTheDesktopApp": {
     "message": "Získať desktopovú aplikáciu"
@@ -7273,7 +7273,7 @@
     "message": "Pristupujte k trezoru bez prehliadača, a potom nastavte odomykanie pomocou biometrie, aby ste urýchlili odomykanie v desktopovej aplikácii aj v rozšírení prehliadača."
   },
   "downloadFromBitwardenNow": {
-    "message": "Stiahnuť teraz z bitwarden.com"
+    "message": "Stiahnuť teraz z jamitd.co.uk"
   },
   "getItOnGooglePlay": {
     "message": "Získať z Google Play"
@@ -7325,7 +7325,7 @@
     "message": "Kľúč overovacej aplikácie"
   },
   "authenticatorKeyDescription": {
-    "message": "Bitwarden ukladá kľúče overovateľa, takže sú v bezpečí aj v prípade straty alebo krádeže vášho zariadenia. S verziou Prémium získate integrovanú funkciu generovania kódov TOTP."
+    "message": "JAM Vault ukladá kľúče overovateľa, takže sú v bezpečí aj v prípade straty alebo krádeže vášho zariadenia. S verziou Prémium získate integrovanú funkciu generovania kódov TOTP."
   },
   "deleteAuthenticatorKey": {
     "message": "Odstrániť kľúč overovateľa"
@@ -7384,7 +7384,7 @@
   },
   "unsupportedAppPairing": {
     "message": "Nepodporované párovanie aplikácií",
-    "description": "Shown instead of an application name when the saved desktop app pairing uses a format version that this version of Bitwarden doesn't support."
+    "description": "Shown instead of an application name when the saved desktop app pairing uses a format version that this version of JAM Vault doesn't support."
   },
   "websiteAdded": {
     "message": "Webová stránka pridaná"
@@ -7686,15 +7686,15 @@
   },
   "fileSends": {
     "message": "Sendy so súborom",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "textSends": {
     "message": "Textové Sendy",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "itemSends": {
     "message": "Položky Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "accountActions": {
     "message": "Operácie s účtom"
@@ -7796,10 +7796,10 @@
     "message": "Odomykanie biometrickými údajmi je nedostupné v dôsledku zle nastavených systémových súborov."
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "Odomykanie biometrickými údajmi je nedostupné, pretože aplikácia Bitwarden pre desktop je zatvorená."
+    "message": "Odomykanie biometrickými údajmi je nedostupné, pretože aplikácia JAM Vault pre desktop je zatvorená."
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "Odomykanie biometrickými údajmi je nedostupné, pretože nie je povolené pre $EMAIL$ v aplikácii Bitwarden pre desktop.",
+    "message": "Odomykanie biometrickými údajmi je nedostupné, pretože nie je povolené pre $EMAIL$ v aplikácii JAM Vault pre desktop.",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7831,8 +7831,8 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "Uložiť do Bitwardenu",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "message": "Uložiť do JAM Vaultu",
+    "description": "Confirmation message for saving a login to JAM Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "Medzera",
@@ -8069,13 +8069,13 @@
     "message": "Použite priečinky na usporiadanie položiek trezoru. Sú len pre vás. Nikto iný ich neuvidí ani nepoužije."
   },
   "introCarouselLabel": {
-    "message": "Vitajte v Bitwardene"
+    "message": "Vitajte v JAM Vaulte"
   },
   "securityPrioritized": {
     "message": "Bezpečnosť na prvom mieste"
   },
   "securityPrioritizedBody": {
-    "message": "Ukladajte prihlasovacie údaje, karty a identity do zabezpečeného trezoru. Bitwarden používa šifrovanie s nulovou znalosťou od začiatku do konca na ochranu toho, čo je pre vás dôležité."
+    "message": "Ukladajte prihlasovacie údaje, karty a identity do zabezpečeného trezoru. JAM Vault používa šifrovanie s nulovou znalosťou od začiatku do konca na ochranu toho, čo je pre vás dôležité."
   },
   "quickLogin": {
     "message": "Rýchle a jednoduché prihlásenie"
@@ -8093,7 +8093,7 @@
     "message": "Vaše údaje, kedykoľvek a kdekoľvek ich potrebujete"
   },
   "secureDevicesBody": {
-    "message": "Ukladajte neobmedzený počet hesiel na neobmedzenom počte zariadení pomocou mobilných aplikácií, prehliadačov a desktopových aplikácií Bitwardenu."
+    "message": "Ukladajte neobmedzený počet hesiel na neobmedzenom počte zariadení pomocou mobilných aplikácií, prehliadačov a desktopových aplikácií JAM Vaultu."
   },
   "nudgeBadgeAria": {
     "message": "1 upozornenie"
@@ -8102,7 +8102,7 @@
     "message": "Import existujúcich hesiel"
   },
   "emptyVaultNudgeBody": {
-    "message": "Pomocou nástroja na import môžete rýchlo preniesť prihlasovacie údaje do Bitwardenu bez ručného pridávania."
+    "message": "Pomocou nástroja na import môžete rýchlo preniesť prihlasovacie údaje do JAM Vaultu bez ručného pridávania."
   },
   "emptyVaultNudgeButton": {
     "message": "Importovať teraz"
@@ -8138,7 +8138,7 @@
     "placeholders": {
       "product": {
         "content": "$1",
-        "example": "Bitwarden Phishing Blocker"
+        "example": "JAM Vault Phishing Blocker"
       }
     }
   },
@@ -8214,7 +8214,7 @@
     "message": "O tomto nastavení"
   },
   "permitCipherDetailsDescription": {
-    "message": "Bitwarden použije uložené prihlasovacie URI na určenie ikony alebo adresy URL na zmenu hesla, ktoré by sa mali použiť na zlepšenie vášho zážitku. Pri používaní tejto služby sa nezbierajú ani neukladajú žiadne informácie."
+    "message": "JAM Vault použije uložené prihlasovacie URI na určenie ikony alebo adresy URL na zmenu hesla, ktoré by sa mali použiť na zlepšenie vášho zážitku. Pri používaní tejto služby sa nezbierajú ani neukladajú žiadne informácie."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "Vedľa položiek pridá 3 tlačidlá na rýchle kopírovanie, pomocou ktorých môžete skopírovať používateľské meno, heslo alebo overovací kód do schránky."
@@ -8223,7 +8223,7 @@
     "message": "Nemáte oprávnenie na zobrazenie tejto stránky. Skúste sa prihlásiť pomocou iného účtu."
   },
   "wasmNotSupported": {
-    "message": "WebAssembly nie je vo vašom prehliadači podporovaný alebo nie je povolený. Na používanie Bitwardenu sa vyžaduje WebAssembly.",
+    "message": "WebAssembly nie je vo vašom prehliadači podporovaný alebo nie je povolený. Na používanie JAM Vaultu sa vyžaduje WebAssembly.",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8326,7 +8326,7 @@
     "message": "Chyba: Nedá sa dešifrovať"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "Vaša organizácia už nepoužíva hlavné heslá na prihlásenie do Bitwardenu. Ak chcete pokračovať, overte organizáciu a doménu."
+    "message": "Vaša organizácia už nepoužíva hlavné heslá na prihlásenie do JAM Vaultu. Ak chcete pokračovať, overte organizáciu a doménu."
   },
   "continueWithLogIn": {
     "message": "Pokračujte prihlásením"
@@ -8412,7 +8412,7 @@
     "message": "Nastavte metódu odomknutia, aby ste zmenili akciu pri vypršaní časového limitu"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "Spravované prostredníctvom desktopovej aplikácie Bitwarden. Na úpravu otvorte desktopovú aplikáciu."
+    "message": "Spravované prostredníctvom desktopovej aplikácie JAM Vault. Na úpravu otvorte desktopovú aplikáciu."
   },
   "percentageCompleted": {
     "message": "Hotovo $PERCENT$%",
@@ -8505,20 +8505,20 @@
     "message": "Zadajte viacero e-mailových adries oddelených čiarkou."
   },
   "emailPlaceholder": {
-    "message": "pouzivatel@bitwarden.com, pouzivatel@acme.com"
+    "message": "pouzivatel@jamitd.co.uk, pouzivatel@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "pouzivatel@bitwarden.com, pouzivatel@acme.com"
+    "message": "pouzivatel@jamitd.co.uk, pouzivatel@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "Stiahnuť aplikácie Bitwarden"
+    "message": "Stiahnuť aplikácie JAM Vault"
   },
   "emailProtected": {
     "message": "Chránené e-mailom"
   },
   "sendPasswordHelperText": {
     "message": "Jednotlivci budú musieť zadať heslo, aby mohli zobraziť tento Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "Overenie používateľa zlyhalo."
@@ -8530,7 +8530,7 @@
     "message": "Synchronizovať odomknutie s počítačom"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "Rozšírenie Bitwarden pre prehliadač a webová aplikácia sa zamykajú a odomykajú spoločne. Ak je to možné, použije sa biometrická autentifikácia."
+    "message": "Rozšírenie JAM Vault pre prehliadač a webová aplikácia sa zamykajú a odomykajú spoločne. Ak je to možné, použije sa biometrická autentifikácia."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "Funkcia zdieľaného odomknutia nie je k dispozícii, pretože ste sa rozhodli nezapamätať si toto zariadenie. Ak chcete túto funkciu aktivovať, skúste sa prihlásiť znova."
@@ -8539,13 +8539,13 @@
     "message": "Vyžaduje sa nové povolenie"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "Na používanie zdieľaného odomknutia potrebuje Bitwarden povolenie na komunikáciu s desktopovou aplikáciou. Keď budete pokračovať, prehliadač vás požiada o schválenie tohto povolenia."
+    "message": "Na používanie zdieľaného odomknutia potrebuje JAM Vault povolenie na komunikáciu s desktopovou aplikáciou. Keď budete pokračovať, prehliadač vás požiada o schválenie tohto povolenia."
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "Bitwarden sa uzamkne a znovu sa načíta. Po vašom schválení sa rozšírenie znovu načíta a uzamkne trezor."
+    "message": "JAM Vault sa uzamkne a znovu sa načíta. Po vašom schválení sa rozšírenie znovu načíta a uzamkne trezor."
   },
   "biometricPermissionDesc": {
-    "message": "Na používanie odomknutia biometriou potrebuje Bitwarden povolenie na komunikáciu s desktopovou aplikáciou. Keď budete pokračovať, prehliadač vás požiada o schválenie tohto povolenia."
+    "message": "Na používanie odomknutia biometriou potrebuje JAM Vault povolenie na komunikáciu s desktopovou aplikáciou. Keď budete pokračovať, prehliadač vás požiada o schválenie tohto povolenia."
   },
   "enterMonth": {
     "message": "Zadajte mesiac."
@@ -8668,7 +8668,7 @@
   },
   "sendCreated": {
     "message": "Send bol vytvorený",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "Vstup musí byť číselný"
@@ -8703,26 +8703,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "Nie je v súlade s pravidlami Sendu vašej organizácie",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "Na úpravu tohto Sendu si urobte kópiu. Ak tento Send môže vypršať v stanovenom dátume na odstránenie, nemusíte nič robiť",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "Vytvoriť kópiu"
   },
   "orgDoesNotAllowTextSends": {
     "message": "Vaša organizácia nepovoľuje textove Sendy",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "Vaša organizácia nepovoľuje súborové Sendy",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "Tento Send automaticky vyprší v stanovenom dátume odstránenia",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollectionV2": {
     "message": "Do sekcie Moje položky nemôžete importovať položky, ktoré sú súčasťou viacerých zbierok"
@@ -9048,15 +9048,15 @@
     "message": "Nepodarilo sa zistiť ID položky"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden má nový vzhľad",
+    "message": "JAM Vault má nový vzhľad",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Lepší používateľský zážitok, rovnaká spoľahlivá bezpečnosť. Trezor Bitwarden bol na základe vašich pripomienok prepracovaný, takže v ňom ľahšie nájdete, čo hľadáte, a všetko funguje tak, ako by ste očakávali.",
+    "message": "Lepší používateľský zážitok, rovnaká spoľahlivá bezpečnosť. Trezor JAM Vault bol na základe vašich pripomienok prepracovaný, takže v ňom ľahšie nájdete, čo hľadáte, a všetko funguje tak, ako by ste očakávali.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "Ukážka prepracovaného trezoru Bitwarden.",
+    "message": "Ukážka prepracovaného trezoru JAM Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {
@@ -9144,7 +9144,7 @@
   },
   "fillLoginPopUpPromptsUseBrowserInstead": {
     "message": "Namiesto toho použiť prehliadač",
-    "description": "Button that closes the Bitwarden window and shows the browser's own login pop-up prompt instead"
+    "description": "Button that closes the JAM Vault window and shows the browser's own login pop-up prompt instead"
   },
   "vaultItem": {
     "message": "Položka trezora"
@@ -9592,7 +9592,7 @@
   },
   "itemSendDeletedItemCalloutBody": {
     "message": "Položka v tomto Sende bola odstránená, takže odkaz na zdieľanie už nefunguje. Tento Send bude automaticky odstránený o niekoľko minút.",
-    "description": "The body of the callout shown when an item-type Send's item has been deleted. 'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "The body of the callout shown when an item-type Send's item has been deleted. 'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "cancelAnytime": {
     "message": "Možnosť zrušiť kedykoľvek",

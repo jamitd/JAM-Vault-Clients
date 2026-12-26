@@ -46,7 +46,7 @@ import {
 
 import { ImportDestinationComponent } from "./import-destination.component";
 
-const POLICY_URL = "https://bitwarden.com/help/policies/#manage-item-types";
+const POLICY_URL = "https://jamitd.co.uk/help/policies/#manage-item-types";
 
 function folder(id: string, orgId: string, name: string, type: CollectionType = 0): CollectionView {
   const view = new CollectionView({

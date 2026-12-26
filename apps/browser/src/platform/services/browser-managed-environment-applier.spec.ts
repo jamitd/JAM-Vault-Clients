@@ -94,7 +94,7 @@ describe("BrowserManagedEnvironmentApplier", () => {
     applier.init();
     await settle();
 
-    await environmentService.setEnvironment(Region.EU);
+    await environmentService.setEnvironment(Region.US);
 
     // A second applier over the same state stands in for the next service worker, which re-pushes
     // the unchanged profile from managed storage.
@@ -102,7 +102,7 @@ describe("BrowserManagedEnvironmentApplier", () => {
     await settle();
 
     const environment = await firstValueFrom(environmentService.environment$);
-    expect(environment.getRegion()).toBe(Region.EU);
+    expect(environment.getRegion()).toBe(Region.US);
   });
 
   it("leaves the applied environment in place when the administrator withdraws the policy", async () => {

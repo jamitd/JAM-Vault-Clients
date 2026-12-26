@@ -176,7 +176,7 @@ describe("NativeMessagingMain", () => {
   });
 
   describe("generateManifests on linux", () => {
-    const manifestName = "com.8bit.bitwarden.json";
+    const manifestName = "uk.co.jamitd.jamvault.json";
     const platform = process.platform;
 
     let home: string;
@@ -235,7 +235,7 @@ describe("NativeMessagingMain", () => {
   });
 
   describe("on macOS", () => {
-    const manifestName = "com.8bit.bitwarden.json";
+    const manifestName = "uk.co.jamitd.jamvault.json";
     const platform = process.platform;
 
     let home: string;
@@ -278,9 +278,9 @@ describe("NativeMessagingMain", () => {
 
         expect(manifestIn(mozilla)).toEqual(
           expect.objectContaining({
-            name: "com.8bit.bitwarden",
+            name: "uk.co.jamitd.jamvault",
             path: binary,
-            allowed_extensions: ["{446900e4-71c2-419f-a6a7-df9c091e268b}"],
+            allowed_extensions: ["jamvault@jamitd.co.uk"],
           }),
         );
       });
@@ -309,10 +309,19 @@ describe("NativeMessagingMain", () => {
 
         expect(manifestIn(chrome)).toEqual(
           expect.objectContaining({
-            allowed_origins: expect.arrayContaining([
-              "chrome-extension://nngceckbapebfimnlniiiahkandclblb/",
-            ]),
+            allowed_origins: expect.any(Array),
           }),
+        );
+      });
+
+      it("does not let Bitwarden's own extensions connect", async () => {
+        mkdirSync(chrome, { recursive: true });
+
+        await sut.generateManifests();
+
+        const { allowed_origins } = manifestIn(chrome) as { allowed_origins: string[] };
+        expect(allowed_origins).not.toContain(
+          "chrome-extension://nngceckbapebfimnlniiiahkandclblb/",
         );
       });
 
@@ -371,11 +380,9 @@ describe("NativeMessagingMain", () => {
 
         expect(manifestIn(ddg)).toEqual(
           expect.objectContaining({
-            name: "com.8bit.bitwarden",
+            name: "uk.co.jamitd.jamvault",
             path: binary,
-            allowed_origins: expect.arrayContaining([
-              "chrome-extension://nngceckbapebfimnlniiiahkandclblb/",
-            ]),
+            allowed_origins: expect.any(Array),
           }),
         );
       });
@@ -450,7 +457,7 @@ describe("NativeMessagingMain", () => {
 });
 
 describe("NativeMessagingMain.generateManifests on Windows", () => {
-  const chromeKey = "SOFTWARE\\Google\\Chrome\\NativeMessagingHosts\\com.8bit.bitwarden";
+  const chromeKey = "SOFTWARE\\Google\\Chrome\\NativeMessagingHosts\\uk.co.jamitd.jamvault";
   const originalPlatform = process.platform;
   const originalResourcesPath = process.resourcesPath;
   const originalLocalAppData = process.env.LOCALAPPDATA;
@@ -529,8 +536,8 @@ describe("NativeMessagingMain.generateManifests on Windows", () => {
 
   it("registers a manifest in the package folder pointing at the proxy's execution alias in the Appx", async () => {
     await runFromAppx(
-      "8bitSolutionsLLC.bitwardendesktop_1.0.0.0_x64__h4e712dmw3xyy",
-      "8bitSolutionsLLC.bitwardendesktop_h4e712dmw3xyy",
+      "JAMITDesign.JAMVault_1.0.0.0_x64__h4e712dmw3xyy",
+      "JAMITDesign.JAMVault_h4e712dmw3xyy",
     );
 
     await sut.generateManifests();
@@ -541,21 +548,21 @@ describe("NativeMessagingMain.generateManifests on Windows", () => {
       path.join(
         localAppData,
         "Packages",
-        "8bitSolutionsLLC.bitwardendesktop_h4e712dmw3xyy",
+        "JAMITDesign.JAMVault_h4e712dmw3xyy",
         "LocalState",
         "browsers",
         "chrome.json",
       ),
     );
     expect(readRegisteredChromeManifest().path).toBe(
-      path.join(localAppData, "Microsoft", "WindowsApps", "bitwarden_desktop_proxy.exe"),
+      path.join(localAppData, "Microsoft", "WindowsApps", "jamvault_desktop_proxy.exe"),
     );
   });
 
   it("registers a manifest in the package folder pointing at the Beta proxy's execution alias in the Beta Appx", async () => {
     await runFromAppx(
-      "8bitSolutionsLLC.BitwardenBeta_1.0.0.0_x64__h4e712dmw3xyy",
-      "8bitSolutionsLLC.BitwardenBeta_h4e712dmw3xyy",
+      "JAMITDesign.JAMVaultBeta_1.0.0.0_x64__h4e712dmw3xyy",
+      "JAMITDesign.JAMVaultBeta_h4e712dmw3xyy",
     );
 
     await sut.generateManifests();
@@ -566,14 +573,14 @@ describe("NativeMessagingMain.generateManifests on Windows", () => {
       path.join(
         localAppData,
         "Packages",
-        "8bitSolutionsLLC.BitwardenBeta_h4e712dmw3xyy",
+        "JAMITDesign.JAMVaultBeta_h4e712dmw3xyy",
         "LocalState",
         "browsers",
         "chrome.json",
       ),
     );
     expect(readRegisteredChromeManifest().path).toBe(
-      path.join(localAppData, "Microsoft", "WindowsApps", "bitwarden_beta_desktop_proxy.exe"),
+      path.join(localAppData, "Microsoft", "WindowsApps", "jamvault_beta_desktop_proxy.exe"),
     );
   });
 });

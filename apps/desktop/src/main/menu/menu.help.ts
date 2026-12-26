@@ -11,6 +11,9 @@ import { isMacAppStore, isWindowsStore } from "../platform-utils.main";
 import { AboutMenu } from "./menu.about";
 import { IMenubarMenu } from "./menubar";
 
+// JAM Vault has no store listings yet, so every download entry opens this page.
+const DOWNLOAD_PAGE_URL = "https://jamitd.co.uk/download/";
+
 export class HelpMenu implements IMenubarMenu {
   readonly id: string = "help";
 
@@ -54,7 +57,7 @@ export class HelpMenu implements IMenubarMenu {
     return {
       id: "helpAndFeedback",
       label: this.localize("helpAndFeedback"),
-      click: () => this.shell.openExternal("https://bitwarden.com/help", UrlType.WebUrl),
+      click: () => this.shell.openExternal("https://jamitd.co.uk/help", UrlType.WebUrl),
     };
   }
 
@@ -63,7 +66,10 @@ export class HelpMenu implements IMenubarMenu {
       id: "fileBugReport",
       label: this.localize("fileBugReport"),
       click: () =>
-        this.shell.openExternal("https://github.com/bitwarden/clients/issues", UrlType.WebUrl),
+        this.shell.openExternal(
+          "https://github.com/jamitd/JAM-Vault-Clients/issues",
+          UrlType.WebUrl,
+        ),
     };
   }
 
@@ -81,12 +87,12 @@ export class HelpMenu implements IMenubarMenu {
       {
         id: "termsOfService",
         label: this.localize("termsOfService"),
-        click: () => this.shell.openExternal("https://bitwarden.com/terms/", UrlType.WebUrl),
+        click: () => this.shell.openExternal("https://jamitd.co.uk/terms/", UrlType.WebUrl),
       },
       {
         id: "privacyPolicy",
         label: this.localize("privacyPolicy"),
-        click: () => this.shell.openExternal("https://bitwarden.com/privacy/", UrlType.WebUrl),
+        click: () => this.shell.openExternal("https://jamitd.co.uk/privacy/", UrlType.WebUrl),
       },
     ];
   }
@@ -108,27 +114,12 @@ export class HelpMenu implements IMenubarMenu {
       {
         id: "blog",
         label: this.localize("blog"),
-        click: () => this.shell.openExternal("https://blog.bitwarden.com", UrlType.WebUrl),
-      },
-      {
-        id: "twitter",
-        label: "Twitter",
-        click: () => this.shell.openExternal("https://twitter.com/bitwarden", UrlType.WebUrl),
-      },
-      {
-        id: "facebook",
-        label: "Facebook",
-        click: () => this.shell.openExternal("https://www.facebook.com/bitwarden/", UrlType.WebUrl),
+        click: () => this.shell.openExternal("https://jamitd.co.uk/blog/", UrlType.WebUrl),
       },
       {
         id: "github",
         label: "GitHub",
-        click: () => this.shell.openExternal("https://github.com/bitwarden", UrlType.WebUrl),
-      },
-      {
-        id: "mastodon",
-        label: "Mastodon",
-        click: () => this.shell.openExternal("https://fosstodon.org/@bitwarden", UrlType.WebUrl),
+        click: () => this.shell.openExternal("https://github.com/jamitd", UrlType.WebUrl),
       },
     ];
   }
@@ -155,21 +146,13 @@ export class HelpMenu implements IMenubarMenu {
       {
         id: "iOS",
         label: "iOS",
-        click: () =>
-          this.shell.openExternal(
-            "https://itunes.apple.com/app/" + "bitwarden-free-password-manager/id1137397744?mt=8",
-            UrlType.WebUrl,
-          ),
+        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
       },
       {
         id: "android",
         label: "Android",
         visible: !isMacAppStore(), // Apple Guideline 2.3.10 - Accurate Metadata
-        click: () =>
-          this.shell.openExternal(
-            "https://play.google.com/store/apps/" + "details?id=com.x8bit.bitwarden",
-            UrlType.WebUrl,
-          ),
+        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
       },
     ];
   }
@@ -188,45 +171,27 @@ export class HelpMenu implements IMenubarMenu {
       {
         id: "chrome",
         label: "Chrome",
-        click: () =>
-          this.shell.openExternal(
-            "https://chromewebstore.google.com/detail/" +
-              "bitwarden-free-password-m/nngceckbapebfimnlniiiahkandclblb",
-            UrlType.WebUrl,
-          ),
+        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
       },
       {
         id: "firefox",
         label: "Firefox",
-        click: () =>
-          this.shell.openExternal(
-            "https://addons.mozilla.org/firefox/addon/" + "bitwarden-password-manager/",
-            UrlType.WebUrl,
-          ),
+        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
       },
       {
         id: "firefox",
         label: "Opera",
-        click: () =>
-          this.shell.openExternal(
-            "https://addons.opera.com/extensions/details/" + "bitwarden-free-password-manager/",
-            UrlType.WebUrl,
-          ),
+        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
       },
       {
         id: "firefox",
         label: "Edge",
-        click: () =>
-          this.shell.openExternal(
-            "https://microsoftedge.microsoft.com/addons/" +
-              "detail/jbkfoedolllekgbhcbcoahefnbanhhlh",
-            UrlType.WebUrl,
-          ),
+        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
       },
       {
         id: "safari",
         label: "Safari",
-        click: () => this.shell.openExternal("https://bitwarden.com/download/", UrlType.WebUrl),
+        click: () => this.shell.openExternal(DOWNLOAD_PAGE_URL, UrlType.WebUrl),
       },
     ];
   }

@@ -60,79 +60,49 @@ describe("common connector utilities", () => {
     }
 
     describe("when deeplinkScheme=https", () => {
-      it("returns https://bitwarden.com for .com vaults", () => {
+      it("returns https://jamitd.co.uk for the JAM Vault server", () => {
         setLocation(
-          "https://vault.bitwarden.com/connector?deeplinkScheme=https",
-          "vault.bitwarden.com",
+          "https://vault.jamitd.co.uk/connector?deeplinkScheme=https",
+          "vault.jamitd.co.uk",
         );
         expect(buildMobileDeeplinkUriFromParam("webauthn")).toBe(
-          "https://bitwarden.com/webauthn-callback",
+          "https://jamitd.co.uk/webauthn-callback",
         );
       });
 
-      it("returns https://bitwarden.eu for .eu vaults", () => {
-        setLocation(
-          "https://vault.bitwarden.eu/connector?deeplinkScheme=https",
-          "vault.bitwarden.eu",
-        );
-        expect(buildMobileDeeplinkUriFromParam("webauthn")).toBe(
-          "https://bitwarden.eu/webauthn-callback",
-        );
-      });
-
-      it("returns https://bitwarden.pw for .pw vaults", () => {
-        setLocation(
-          "https://vault.bitwarden.pw/connector?deeplinkScheme=https",
-          "vault.bitwarden.pw",
-        );
-        expect(buildMobileDeeplinkUriFromParam("webauthn")).toBe(
-          "https://bitwarden.pw/webauthn-callback",
-        );
-      });
-
-      it("returns https://bitwarden-gov.com for bitwarden-gov vaults", () => {
-        setLocation(
-          "https://vault.bitwarden-gov.com/connector?deeplinkScheme=https",
-          "vault.bitwarden-gov.com",
-        );
-        expect(buildMobileDeeplinkUriFromParam("webauthn")).toBe(
-          "https://bitwarden-gov.com/webauthn-callback",
-        );
-      });
-
-      it("defaults to bitwarden.com for unknown hostnames", () => {
+      it("defaults to jamitd.co.uk for unknown hostnames", () => {
         setLocation(
           "https://self-hosted.example.com/connector?deeplinkScheme=https",
           "self-hosted.example.com",
         );
         expect(buildMobileDeeplinkUriFromParam("webauthn")).toBe(
-          "https://bitwarden.com/webauthn-callback",
+          "https://jamitd.co.uk/webauthn-callback",
         );
       });
     });
 
     describe("when deeplinkScheme is not https", () => {
-      it("returns bitwarden:// for bitwarden scheme", () => {
+      it("returns jamvault:// for bitwarden scheme", () => {
         setLocation(
-          "https://vault.bitwarden.com/connector?deeplinkScheme=bitwarden",
-          "vault.bitwarden.com",
+          "https://vault.jamitd.co.uk/connector?deeplinkScheme=bitwarden",
+          "vault.jamitd.co.uk",
         );
-        expect(buildMobileDeeplinkUriFromParam("webauthn")).toBe("bitwarden://webauthn-callback");
+        expect(buildMobileDeeplinkUriFromParam("webauthn")).toBe("jamvault://webauthn-callback");
       });
 
-      it("returns bitwarden:// when deeplinkScheme is absent", () => {
-        setLocation("https://vault.bitwarden.com/connector", "vault.bitwarden.com");
-        expect(buildMobileDeeplinkUriFromParam("webauthn")).toBe("bitwarden://webauthn-callback");
+      it("returns jamvault:// when deeplinkScheme is absent", () => {
+        setLocation("https://vault.jamitd.co.uk/connector", "vault.jamitd.co.uk");
+        expect(buildMobileDeeplinkUriFromParam("webauthn")).toBe("jamvault://webauthn-callback");
       });
     });
 
     describe("duo kind", () => {
       it("builds correct path for duo callbacks", () => {
         setLocation(
-          "https://vault.bitwarden.com/connector?deeplinkScheme=https",
-          "vault.bitwarden.com",
+          "https://vault.jamitd.co.uk/connector?deeplinkScheme=https",
+          "vault.jamitd.co.uk",
         );
-        expect(buildMobileDeeplinkUriFromParam("duo")).toBe("https://bitwarden.com/duo-callback");
+        expect(buildMobileDeeplinkUriFromParam("duo")).toBe("https://jamitd.co.uk/duo-callback");
       });
     });
   });
@@ -146,12 +116,10 @@ describe("common connector utilities", () => {
       });
     }
 
-    describe("recognizes Bitwarden-managed domains", () => {
+    describe("recognizes JAM Vault-managed domains", () => {
       it.each([
-        ["vault.bitwarden.com", "production .com subdomain"],
-        ["vault.bitwarden.eu", "production .eu subdomain"],
-        ["vault.qa.bitwarden.pw", "multi-level .pw subdomain"],
-        ["vault.bitwarden-gov.com", "production -gov subdomain"],
+        ["vault.jamitd.co.uk", "production subdomain"],
+        ["vault.qa.jamitd.co.uk", "multi-level subdomain"],
       ])("returns true for %s (%s)", (hostname) => {
         setLocation(`https://${hostname}/connector`, hostname);
         expect(isKnownCloudOrigin()).toBe(true);
@@ -170,24 +138,19 @@ describe("common connector utilities", () => {
       });
 
       it("returns false for a domain that contains but does not end with a managed TLD", () => {
-        setLocation("https://not-bitwarden.com/connector", "not-bitwarden.com");
-        expect(isKnownCloudOrigin()).toBe(false);
-      });
-
-      it("returns false for a domain that contains but does not end with the managed gov suffix", () => {
-        setLocation("https://not-bitwarden-gov.com/connector", "not-bitwarden-gov.com");
+        setLocation("https://not-jamitd.co.uk/connector", "not-jamitd.co.uk");
         expect(isKnownCloudOrigin()).toBe(false);
       });
 
       it("returns false for the bare marketing domain", () => {
-        setLocation("https://bitwarden.com/connector", "bitwarden.com");
+        setLocation("https://jamitd.co.uk/connector", "jamitd.co.uk");
         expect(isKnownCloudOrigin()).toBe(false);
       });
 
       it("returns false when a managed TLD appears as a non-terminal segment", () => {
         setLocation(
-          "https://vault.bitwarden.com.not-bitwarden.com/connector",
-          "vault.bitwarden.com.not-bitwarden.com",
+          "https://vault.jamitd.co.uk.not-jamitd.co.uk/connector",
+          "vault.jamitd.co.uk.not-jamitd.co.uk",
         );
         expect(isKnownCloudOrigin()).toBe(false);
       });
@@ -208,36 +171,36 @@ describe("common connector utilities", () => {
       });
     }
 
-    describe("on Bitwarden-managed domains", () => {
+    describe("on JAM Vault-managed domains", () => {
       it("returns window.location.origin when parent is a web URL", () => {
-        setLocation("vault.bitwarden.com", "https://vault.bitwarden.com");
-        expect(resolvePostMessageOrigin("https://vault.bitwarden.com/some-page")).toBe(
-          "https://vault.bitwarden.com",
+        setLocation("vault.jamitd.co.uk", "https://vault.jamitd.co.uk");
+        expect(resolvePostMessageOrigin("https://vault.jamitd.co.uk/some-page")).toBe(
+          "https://vault.jamitd.co.uk",
         );
       });
 
       it("returns window.location.origin regardless of the provided parent URL", () => {
-        setLocation("vault.bitwarden.com", "https://vault.bitwarden.com");
+        setLocation("vault.jamitd.co.uk", "https://vault.jamitd.co.uk");
         expect(resolvePostMessageOrigin("https://unrelated.example.com")).toBe(
-          "https://vault.bitwarden.com",
+          "https://vault.jamitd.co.uk",
         );
       });
 
       it("preserves a file:// parent URL for desktop compatibility", () => {
-        setLocation("vault.bitwarden.com", "https://vault.bitwarden.com");
+        setLocation("vault.jamitd.co.uk", "https://vault.jamitd.co.uk");
         expect(resolvePostMessageOrigin("file:///path/to/electron/index.html")).toBe(
           "file:///path/to/electron/index.html",
         );
       });
 
       it("returns window.location.origin when parent URL is null", () => {
-        setLocation("vault.bitwarden.com", "https://vault.bitwarden.com");
-        expect(resolvePostMessageOrigin(null)).toBe("https://vault.bitwarden.com");
+        setLocation("vault.jamitd.co.uk", "https://vault.jamitd.co.uk");
+        expect(resolvePostMessageOrigin(null)).toBe("https://vault.jamitd.co.uk");
       });
 
       it("returns window.location.origin when parent URL is invalid", () => {
-        setLocation("vault.bitwarden.com", "https://vault.bitwarden.com");
-        expect(resolvePostMessageOrigin("not-a-url")).toBe("https://vault.bitwarden.com");
+        setLocation("vault.jamitd.co.uk", "https://vault.jamitd.co.uk");
+        expect(resolvePostMessageOrigin("not-a-url")).toBe("https://vault.jamitd.co.uk");
       });
     });
 

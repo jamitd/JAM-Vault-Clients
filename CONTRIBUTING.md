@@ -1,3 +1,3 @@
-# How to Contribute
+# How to contribute
 
-Our [Contributing Guidelines](https://contributing.bitwarden.com/contributing/) are located in our [Contributing Documentation](https://contributing.bitwarden.com/). The documentation also includes recommended tooling, code style tips, and lots of other great information to get you started.
+Please open pull requests against the `main` branch. JAM Vault follows the code style and tooling of the upstream project, described in the [Bitwarden contributing documentation](https://contributing.bitwarden.com/).

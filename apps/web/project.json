@@ -46,44 +46,12 @@
             "ENV": "selfhosted"
           }
         },
-        "oss-qa": {
-          "mode": "production",
-          "outputPath": "dist/apps/web/oss-qa",
-          "env": {
-            "NODE_ENV": "production",
-            "ENV": "qa"
-          }
-        },
         "oss-cloud": {
           "mode": "production",
           "outputPath": "dist/apps/web/oss-cloud",
           "env": {
             "NODE_ENV": "production",
             "ENV": "cloud"
-          }
-        },
-        "oss-euprd": {
-          "mode": "production",
-          "outputPath": "dist/apps/web/oss-euprd",
-          "env": {
-            "NODE_ENV": "production",
-            "ENV": "euprd"
-          }
-        },
-        "oss-euqa": {
-          "mode": "production",
-          "outputPath": "dist/apps/web/oss-euqa",
-          "env": {
-            "NODE_ENV": "production",
-            "ENV": "euqa"
-          }
-        },
-        "oss-usdev": {
-          "mode": "production",
-          "outputPath": "dist/apps/web/oss-usdev",
-          "env": {
-            "NODE_ENV": "production",
-            "ENV": "usdev"
           }
         },
         "oss-ee": {

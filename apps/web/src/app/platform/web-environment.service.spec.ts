@@ -35,16 +35,16 @@ describe("WebEnvironmentService", () => {
     describe("US Region", () => {
       const mockInitialProdUSUrls = {
         base: null,
-        api: "https://api.bitwarden.com",
-        identity: "https://identity.bitwarden.com",
-        icons: "https://icons.bitwarden.net",
-        webVault: "https://vault.bitwarden.com",
-        notifications: "https://notifications.bitwarden.com",
-        events: "https://events.bitwarden.com",
-        scim: "https://scim.bitwarden.com",
+        api: "https://vault.jamitd.co.uk/api",
+        identity: "https://vault.jamitd.co.uk/identity",
+        icons: "https://vault.jamitd.co.uk/icons",
+        webVault: "https://vault.jamitd.co.uk",
+        notifications: "https://vault.jamitd.co.uk/notifications",
+        events: "https://vault.jamitd.co.uk/events",
+        scim: "https://vault.jamitd.co.uk/scim",
       } as Urls;
 
-      const mockProdUSBaseUrl = "https://vault.bitwarden.com";
+      const mockProdUSBaseUrl = "https://vault.jamitd.co.uk";
 
       const PROD_US_REGION = PRODUCTION_REGIONS.find((r) => r.key === Region.US);
 
@@ -56,7 +56,7 @@ describe("WebEnvironmentService", () => {
       };
 
       const expectedModifiedScimUrl = expectedProdUSUrls.scim + "/v2";
-      const expectedSendUrl = PROD_US_REGION.urls.send + "/#";
+      const expectedSendUrl = PROD_US_REGION.urls.send + "/#/send/";
 
       const prodUSEnv = new WebCloudEnvironment(PROD_US_REGION, {
         ...expectedProdUSUrls,
@@ -131,10 +131,21 @@ describe("WebEnvironmentService", () => {
           const routeAndQueryParams = "/signup?example=1&another=2";
           (router as any).url = routeAndQueryParams;
 
-          const newRegion = Region.EU;
-          const newRegionConfig = PRODUCTION_REGIONS.find((r) => r.key === newRegion);
+          const newRegionConfig = {
+            key: "OTHER",
+            domain: "vault.example.com",
+            urls: { webVault: "https://vault.example.com" },
+          } as WebRegionConfig;
+          service = new WebEnvironmentService(
+            window,
+            stateProvider,
+            accountService,
+            [newRegionConfig],
+            router,
+            mockInitialProdUSUrls,
+          );
 
-          await service.setEnvironment(newRegion);
+          await service.setEnvironment(newRegionConfig.key);
 
           expect(window.location.href).toEqual(
             newRegionConfig.urls.webVault + "/#" + routeAndQueryParams,
@@ -143,193 +154,12 @@ describe("WebEnvironmentService", () => {
       });
 
       it("envUrls.send takes precedence over config.urls.send when both are set", async () => {
-        const customSendUrl = "https://vault.bitwarden.com/#/send/";
+        const customSendUrl = "https://send.example.com/#/send/";
         const env = new WebCloudEnvironment(PROD_US_REGION, {
           ...expectedProdUSUrls,
           send: customSendUrl,
         });
         expect(env.getSendUrl()).toEqual(customSendUrl);
-      });
-    });
-
-    describe("EU Region", () => {
-      const mockInitialProdEUUrls = {
-        base: null,
-        api: "https://api.bitwarden.eu",
-        identity: "https://identity.bitwarden.eu",
-        icons: "https://icons.bitwarden.eu",
-        webVault: "https://vault.bitwarden.eu",
-        notifications: "https://notifications.bitwarden.eu",
-        events: "https://events.bitwarden.eu",
-        scim: "https://scim.bitwarden.eu",
-      } as Urls;
-
-      const mockProdEUBaseUrl = "https://vault.bitwarden.eu";
-
-      const prodEURegionConfig = PRODUCTION_REGIONS.find((r) => r.key === Region.EU);
-
-      const expectedProdEUUrls: Urls = {
-        ...mockInitialProdEUUrls,
-        base: mockProdEUBaseUrl,
-        send: prodEURegionConfig.urls.send,
-        keyConnector: undefined,
-      };
-
-      const expectedModifiedScimUrl = expectedProdEUUrls.scim + "/v2";
-      const expectedSendUrl = prodEURegionConfig.urls.send + "/#";
-
-      const prodEUEnv = new WebCloudEnvironment(prodEURegionConfig, {
-        ...expectedProdEUUrls,
-        send: prodEURegionConfig.urls.send,
-      });
-
-      beforeEach(() => {
-        window = mock<Window>();
-
-        window.location = {
-          origin: mockProdEUBaseUrl,
-          href: mockProdEUBaseUrl + "/#/example",
-        } as Location;
-
-        accountService = mockAccountServiceWith(mockUserId);
-        stateProvider = new FakeStateProvider(accountService);
-        router = mock<Router>();
-
-        service = new WebEnvironmentService(
-          window,
-          stateProvider,
-          accountService,
-          [], // no additional region configs required for prod envs
-          router,
-          mockInitialProdEUUrls,
-        );
-      });
-
-      it("initializes the environment to be the prod EU environment", async () => {
-        const env = await firstValueFrom(service.environment$);
-
-        expect(env).toEqual(prodEUEnv);
-        expect(env.getRegion()).toEqual(Region.EU);
-        expect(env.getUrls()).toEqual(expectedProdEUUrls);
-        expect(env.isCloud()).toBeTruthy();
-
-        expect(env.getApiUrl()).toEqual(expectedProdEUUrls.api);
-        expect(env.getIdentityUrl()).toEqual(expectedProdEUUrls.identity);
-        expect(env.getIconsUrl()).toEqual(expectedProdEUUrls.icons);
-        expect(env.getWebVaultUrl()).toEqual(expectedProdEUUrls.webVault);
-        expect(env.getNotificationsUrl()).toEqual(expectedProdEUUrls.notifications);
-        expect(env.getEventsUrl()).toEqual(expectedProdEUUrls.events);
-
-        expect(env.getScimUrl()).toEqual(expectedModifiedScimUrl);
-        expect(env.getSendUrl()).toEqual(expectedSendUrl + "/send/");
-
-        expect(env.getHostname()).toEqual(prodEURegionConfig.domain);
-      });
-
-      describe("setEnvironment", () => {
-        it("throws an error when trying to set the environment to self-hosted", async () => {
-          await expect(service.setEnvironment(Region.SelfHosted)).rejects.toThrow(
-            "setEnvironment does not work in web for self-hosted.",
-          );
-        });
-
-        it("only returns the current env's urls when trying to set the environment to the current region", async () => {
-          const urls = await service.setEnvironment(Region.EU);
-          expect(urls).toEqual(expectedProdEUUrls);
-        });
-
-        it("errors if the selected region is unknown", async () => {
-          await expect(service.setEnvironment("unknown" as Region)).rejects.toThrow(
-            "The selected region is not known as an available region.",
-          );
-        });
-
-        it("sets the window location to a new region's web vault url and preserves any query params", async () => {
-          const routeAndQueryParams = "/signup?example=1&another=2";
-          (router as any).url = routeAndQueryParams;
-
-          const newRegion = Region.US;
-          const newRegionConfig = PRODUCTION_REGIONS.find((r) => r.key === newRegion);
-
-          await service.setEnvironment(newRegion);
-
-          expect(window.location.href).toEqual(
-            newRegionConfig.urls.webVault + "/#" + routeAndQueryParams,
-          );
-        });
-      });
-    });
-
-    describe("Gov Region", () => {
-      const mockInitialProdGovUrls = {
-        base: null,
-        api: "https://api.bitwarden-gov.com",
-        identity: "https://identity.bitwarden-gov.com",
-        icons: "https://icons.bitwarden-gov.com",
-        webVault: "https://vault.bitwarden-gov.com",
-        notifications: "https://notifications.bitwarden-gov.com",
-        events: "https://events.bitwarden-gov.com",
-        scim: "https://scim.bitwarden-gov.com",
-        send: "https://send.bitwarden-gov.com",
-      } as Urls;
-
-      const mockProdGovBaseUrl = "https://vault.bitwarden-gov.com";
-
-      const prodGovRegionConfig = PRODUCTION_REGIONS.find((r) => r.key === Region.Gov);
-
-      const expectedProdGovUrls: Urls = {
-        ...mockInitialProdGovUrls,
-        base: mockProdGovBaseUrl,
-      };
-
-      const expectedModifiedScimUrl = expectedProdGovUrls.scim + "/v2";
-      const expectedSendUrl = expectedProdGovUrls.send + "/#/send/";
-
-      const prodGovEnv = new WebCloudEnvironment(prodGovRegionConfig, expectedProdGovUrls);
-
-      beforeEach(() => {
-        window = mock<Window>();
-
-        window.location = {
-          origin: mockProdGovBaseUrl,
-          href: mockProdGovBaseUrl + "/#/example",
-        } as Location;
-
-        accountService = mockAccountServiceWith(mockUserId);
-        stateProvider = new FakeStateProvider(accountService);
-        router = mock<Router>();
-
-        (router as any).url = "";
-
-        service = new WebEnvironmentService(
-          window,
-          stateProvider,
-          accountService,
-          [], // no additional region configs required for prod envs
-          router,
-          mockInitialProdGovUrls,
-        );
-      });
-
-      it("initializes the environment with the Gov production urls", async () => {
-        const env = await firstValueFrom(service.environment$);
-
-        expect(env).toEqual(prodGovEnv);
-        expect(env.getRegion()).toEqual(Region.Gov);
-        expect(env.getUrls()).toEqual(expectedProdGovUrls);
-        expect(env.isCloud()).toBeTruthy();
-
-        expect(env.getApiUrl()).toEqual(expectedProdGovUrls.api);
-        expect(env.getIdentityUrl()).toEqual(expectedProdGovUrls.identity);
-        expect(env.getIconsUrl()).toEqual(expectedProdGovUrls.icons);
-        expect(env.getWebVaultUrl()).toEqual(expectedProdGovUrls.webVault);
-        expect(env.getNotificationsUrl()).toEqual(expectedProdGovUrls.notifications);
-        expect(env.getEventsUrl()).toEqual(expectedProdGovUrls.events);
-
-        expect(env.getScimUrl()).toEqual(expectedModifiedScimUrl);
-        expect(env.getSendUrl()).toEqual(expectedSendUrl);
-
-        expect(env.getHostname()).toEqual(prodGovRegionConfig.domain);
       });
     });
   });

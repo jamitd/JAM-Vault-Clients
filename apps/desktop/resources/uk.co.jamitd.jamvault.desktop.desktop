@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=JAM Vault
+Exec=jamvault %u
+Terminal=false
+Type=Application
+Icon=uk.co.jamitd.jamvault.desktop
+StartupWMClass=uk.co.jamitd.jamvault.desktop
+GenericName=Password Manager
+Comment=A secure and free password manager for all of your devices.
+MimeType=x-scheme-handler/jamvault;
+Categories=System;Security;

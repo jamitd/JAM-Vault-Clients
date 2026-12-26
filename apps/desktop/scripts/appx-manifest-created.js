@@ -46,12 +46,12 @@ const NAMESPACES = {
   virtualization: "http://schemas.microsoft.com/appx/manifest/virtualization/windows10",
 };
 const NATIVE_MESSAGING_HOST_KEYS = [
-  "SOFTWARE\\Mozilla\\NativeMessagingHosts\\com.8bit.bitwarden",
-  "SOFTWARE\\Google\\Chrome\\NativeMessagingHosts\\com.8bit.bitwarden",
-  "SOFTWARE\\Chromium\\NativeMessagingHosts\\com.8bit.bitwarden",
-  "SOFTWARE\\Microsoft\\Edge\\NativeMessagingHosts\\com.8bit.bitwarden",
-  "SOFTWARE\\Vivaldi\\NativeMessagingHosts\\com.8bit.bitwarden",
-  "SOFTWARE\\BraveSoftware\\Brave-Browser\\NativeMessagingHosts\\com.8bit.bitwarden",
+  "SOFTWARE\\Mozilla\\NativeMessagingHosts\\uk.co.jamitd.jamvault",
+  "SOFTWARE\\Google\\Chrome\\NativeMessagingHosts\\uk.co.jamitd.jamvault",
+  "SOFTWARE\\Chromium\\NativeMessagingHosts\\uk.co.jamitd.jamvault",
+  "SOFTWARE\\Microsoft\\Edge\\NativeMessagingHosts\\uk.co.jamitd.jamvault",
+  "SOFTWARE\\Vivaldi\\NativeMessagingHosts\\uk.co.jamitd.jamvault",
+  "SOFTWARE\\BraveSoftware\\Brave-Browser\\NativeMessagingHosts\\uk.co.jamitd.jamvault",
 ];
 
 function readClsid(configFile) {

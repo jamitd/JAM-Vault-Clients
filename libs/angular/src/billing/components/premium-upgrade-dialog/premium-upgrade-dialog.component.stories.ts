@@ -92,9 +92,9 @@ export default {
         {
           provide: EnvironmentService,
           useValue: {
-            cloudWebVaultUrl$: of("https://vault.bitwarden.com"),
+            cloudWebVaultUrl$: of("https://vault.jamitd.co.uk"),
             environment$: of({
-              getWebVaultUrl: () => "https://vault.bitwarden.com",
+              getWebVaultUrl: () => "https://vault.jamitd.co.uk",
               isCloud: () => true,
             }),
           },

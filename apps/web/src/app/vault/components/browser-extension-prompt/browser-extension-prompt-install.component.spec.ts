@@ -74,15 +74,15 @@ describe("BrowserExtensionInstallComponent", () => {
       expect(errorText.textContent).toBe("doNotHaveExtension");
     });
 
-    it("links to bitwarden installation page by default", () => {
+    it("links to JAM Vault installation page by default", () => {
       const link = fixture.debugElement.query(By.css("a")).nativeElement;
 
       expect(link.getAttribute("href")).toBe(
-        "https://bitwarden.com/download/#downloads-web-browser",
+        "https://jamitd.co.uk/download/#downloads-web-browser",
       );
     });
 
-    it("links to bitwarden installation page for Chrome", () => {
+    it("links to JAM Vault installation page for Chrome", () => {
       getDevice.mockReturnValue(DeviceType.ChromeBrowser);
       component.ngOnInit();
       fixture.detectChanges();
@@ -90,11 +90,11 @@ describe("BrowserExtensionInstallComponent", () => {
       const link = fixture.debugElement.query(By.css("a")).nativeElement;
 
       expect(link.getAttribute("href")).toBe(
-        "https://chrome.google.com/webstore/detail/bitwarden-password-manage/nngceckbapebfimnlniiiahkandclblb",
+        "https://jamitd.co.uk/download/#downloads-web-browser",
       );
     });
 
-    it("links to bitwarden installation page for Firefox", () => {
+    it("links to JAM Vault installation page for Firefox", () => {
       getDevice.mockReturnValue(DeviceType.FirefoxBrowser);
       component.ngOnInit();
       fixture.detectChanges();
@@ -102,11 +102,11 @@ describe("BrowserExtensionInstallComponent", () => {
       const link = fixture.debugElement.query(By.css("a")).nativeElement;
 
       expect(link.getAttribute("href")).toBe(
-        "https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/",
+        "https://jamitd.co.uk/download/#downloads-web-browser",
       );
     });
 
-    it("links to bitwarden installation page for Safari", () => {
+    it("links to JAM Vault installation page for Safari", () => {
       getDevice.mockReturnValue(DeviceType.SafariBrowser);
       component.ngOnInit();
       fixture.detectChanges();
@@ -114,11 +114,11 @@ describe("BrowserExtensionInstallComponent", () => {
       const link = fixture.debugElement.query(By.css("a")).nativeElement;
 
       expect(link.getAttribute("href")).toBe(
-        "https://apps.apple.com/us/app/bitwarden/id1352778147?mt=12",
+        "https://jamitd.co.uk/download/#downloads-web-browser",
       );
     });
 
-    it("links to bitwarden installation page for Opera", () => {
+    it("links to JAM Vault installation page for Opera", () => {
       getDevice.mockReturnValue(DeviceType.OperaBrowser);
       component.ngOnInit();
       fixture.detectChanges();
@@ -126,11 +126,11 @@ describe("BrowserExtensionInstallComponent", () => {
       const link = fixture.debugElement.query(By.css("a")).nativeElement;
 
       expect(link.getAttribute("href")).toBe(
-        "https://addons.opera.com/extensions/details/bitwarden-free-password-manager/",
+        "https://jamitd.co.uk/download/#downloads-web-browser",
       );
     });
 
-    it("links to bitwarden installation page for Edge", () => {
+    it("links to JAM Vault installation page for Edge", () => {
       getDevice.mockReturnValue(DeviceType.EdgeBrowser);
       component.ngOnInit();
       fixture.detectChanges();
@@ -138,7 +138,7 @@ describe("BrowserExtensionInstallComponent", () => {
       const link = fixture.debugElement.query(By.css("a")).nativeElement;
 
       expect(link.getAttribute("href")).toBe(
-        "https://microsoftedge.microsoft.com/addons/detail/jbkfoedolllekgbhcbcoahefnbanhhlh",
+        "https://jamitd.co.uk/download/#downloads-web-browser",
       );
     });
   });

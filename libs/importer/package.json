@@ -9,7 +9,7 @@
   "homepage": "https://bitwarden.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/bitwarden/clients"
+    "url": "https://github.com/jamitd/JAM-Vault-Clients"
   },
   "license": "GPL-3.0",
   "sideEffects": false,

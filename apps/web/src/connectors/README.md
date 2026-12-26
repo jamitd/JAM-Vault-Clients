@@ -36,9 +36,9 @@ authenticatorData, clientDataJSON, signature) to JSON with base64url encoding.
 3. Connector displays "read security key" button
 4. User interacts with security key
 5. Connector calls `navigator.credentials.get({ publicKey })` and serializes the assertion via `buildDataString()`
-6. Connector builds callback URI via `buildMobileDeeplinkUriFromParam("webauthn")` (`common.ts`): `deeplinkScheme=https` → `https://bitwarden.com/webauthn-callback` (host varies by region: `.eu`, `.pw`); otherwise → `bitwarden://webauthn-callback`
+6. Connector builds callback URI via `buildMobileDeeplinkUriFromParam("webauthn")` (`common.ts`): `deeplinkScheme=https` → `https://bitwarden.com/webauthn-callback` (host varies by region: `.eu`, `.pw`); otherwise → `jamvault://webauthn-callback`
 7. Renders an enabled "Return" button that navigates to `callbackUri + "?data=" + encodedData`, and redirects automatically via `document.location.replace(...)` unless that redirect is expected to be ignored (`canAutoReturnToApp()`, `webauthn.ts`):
-   - **Custom-scheme callback** (`bitwarden://`): always redirects automatically.
+   - **Custom-scheme callback** (`jamvault://`): always redirects automatically.
    - **`https` callback** (App Link): redirects automatically when the app opened the connector in an Auth Tab and says so with `tab=authtab` (the exact value; the browser matches the redirect itself there, so no user activation is needed). Otherwise it redirects automatically only while the page still has transient user activation (`navigator.userActivation.isActive`), or when the browser doesn't expose `navigator.userActivation`. Some browsers (e.g. Firefox for Android) only open an App Link for a user-initiated navigation, and the user activation from the button click expires a few seconds later (for example, during a slow PIN entry or key touch). In that case the connector skips the redirect and the user clicks "Return", which supplies fresh user activation.
 8. Mobile OS intercepts the URL and returns control to the app
 9. Mobile app receives the WebAuthn assertion data
@@ -95,7 +95,7 @@ All clients ultimately construct a 2FA token as `code|state` (`Duo2faResult.toke
 3. Mobile app navigates to the Duo authentication URL
 4. User completes Duo 2FA (push, SMS, etc.)
 5. Duo redirects to `duo-redirect-connector.html?client=mobile&code=...&state=...&deeplinkScheme=...`
-6. Connector calls `buildMobileDeeplinkUriFromParam("duo")` (`common.ts`): `deeplinkScheme=https` → `https://bitwarden.com/duo-callback` (host varies by region: `.eu`, `.pw`); otherwise → `bitwarden://duo-callback`. Redirects via `document.location.replace(uri + "?code=...&state=...")` (`duo-redirect.ts`)
+6. Connector calls `buildMobileDeeplinkUriFromParam("duo")` (`common.ts`): `deeplinkScheme=https` → `https://bitwarden.com/duo-callback` (host varies by region: `.eu`, `.pw`); otherwise → `jamvault://duo-callback`. Redirects via `document.location.replace(uri + "?code=...&state=...")` (`duo-redirect.ts`)
 7. Mobile OS intercepts the URL and returns control to the app
 8. Mobile app receives Duo code/state and completes authentication
 
@@ -123,8 +123,8 @@ All clients ultimately construct a 2FA token as `code|state` (`Duo2faResult.toke
 1. Desktop navigates to `duo-redirect-connector.html?duoFramelessUrl=<encoded-duo-auth-url>&handOffMessage=<encoded-json>` (`desktop-two-factor-auth-duo-component.service.ts`)
 2. Connector validates the Duo URL and redirects to Duo (`duo-redirect.ts`)
 3. After Duo auth, callback returns to `duo-redirect-connector.html?client=desktop&code=...&state=...`
-4. Connector displays a handoff message, then redirects to `bitwarden://duo-callback?code=...&state=...` (hardcoded `mobileDesktopCallback`, `duo-redirect.ts`)
-5. `processDeepLink()` (`app.component.ts`) detects the `bitwarden://duo-callback` URI, extracts `code` and `state`, and sends a `"duoCallback"` message via `messagingService`
+4. Connector displays a handoff message, then redirects to `jamvault://duo-callback?code=...&state=...` (hardcoded `mobileDesktopCallback`, `duo-redirect.ts`)
+5. `processDeepLink()` (`app.component.ts`) detects the `jamvault://duo-callback` URI, extracts `code` and `state`, and sends a `"duoCallback"` message via `messagingService`
 6. `DesktopTwoFactorAuthDuoComponentService` listens for `DUO_2FA_RESULT_COMMAND` (`"duoCallback"`) via `messageListener.messages$()` and maps it to a `Duo2faResult` (`desktop-two-factor-auth-duo-component.service.ts`)
 
 ## SSO Flow
@@ -165,9 +165,9 @@ The browser extension also sets `redirect_uri` to `{webVaultUrl}/sso-connector.h
 
 Desktop has two callback mechanisms, selected based on platform support (`desktop-login-component.service.ts`):
 
-**Deep link (default):** Uses `bitwarden://sso-callback` as the `redirect_uri` (the `DESKTOP_SSO_CALLBACK` constant exported from `sso-url.service.ts`).
+**Deep link (default):** Uses `jamvault://sso-callback` as the `redirect_uri` (the `DESKTOP_SSO_CALLBACK` constant exported from `sso-url.service.ts`).
 
-1. After IdP authentication, IdentityServer redirects to `bitwarden://sso-callback?code={code}&state={state}`
+1. After IdP authentication, IdentityServer redirects to `jamvault://sso-callback?code={code}&state={state}`
 2. OS intercepts the custom protocol URL and routes it to Electron
 3. `processDeepLink()` in `app.component.ts` parses the URL, extracts `code` and `state`
 4. Sends a `ssoCallback` message via `messagingService`

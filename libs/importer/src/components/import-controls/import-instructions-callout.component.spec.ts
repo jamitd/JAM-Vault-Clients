@@ -23,14 +23,14 @@ describe("ImportInstructionsCalloutComponent", () => {
   });
 
   it("names the help site, not the help center, and links to it", () => {
-    fixture.componentRef.setInput("instructionLink", "https://bitwarden.com/help/x");
+    fixture.componentRef.setInput("instructionLink", "https://jamitd.co.uk/help/x");
     fixture.detectChanges();
 
     expect(text()).toContain("importHelpSiteInstructions");
     expect(text()).toContain("importHelpSiteLinkText");
     expect(text()).not.toContain("importHelpCenter");
     const link = fixture.nativeElement.querySelector("a") as HTMLAnchorElement;
-    expect(link.getAttribute("href")).toBe("https://bitwarden.com/help/x");
+    expect(link.getAttribute("href")).toBe("https://jamitd.co.uk/help/x");
   });
 
   it("shows nothing when there is neither an instruction nor a link", () => {

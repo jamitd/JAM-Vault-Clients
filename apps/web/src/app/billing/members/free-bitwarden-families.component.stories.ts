@@ -61,7 +61,7 @@ const mockAvatarService = { avatarColor$: of("#175DDC") };
 const mockConfigService = { getFeatureFlag$: () => of(false) } as unknown as ConfigService;
 
 export default {
-  title: "Billing/Members/Free Bitwarden Families",
+  title: "Billing/Members/Free JAM Vault Families",
   component: FreeBitwardenFamiliesComponent,
   decorators: [
     moduleMetadata({

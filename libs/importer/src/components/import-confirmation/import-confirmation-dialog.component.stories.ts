@@ -43,8 +43,8 @@ export default {
             new I18nMockService({
               importSuccessful: "Import successful",
               importConfirmationBody: (count?: string) =>
-                `You’ve successfully imported ${count} items into Bitwarden.`,
-              importConfirmationBodySingular: "You’ve successfully imported 1 item into Bitwarden.",
+                `You’ve successfully imported ${count} items into JAM Vault.`,
+              importConfirmationBodySingular: "You’ve successfully imported 1 item into JAM Vault.",
               importConfirmationTipLabel: "Tip:",
               importDeleteFileTip: (name?: string) =>
                 `Don't forget to delete ${name}. It contains sensitive data and may be unencrypted.`,

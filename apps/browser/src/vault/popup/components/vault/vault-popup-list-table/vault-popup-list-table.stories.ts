@@ -130,7 +130,7 @@ const sequentialDigits = (length: number): string =>
 const WEBSITES = [
   { name: "GitHub", uri: "https://github.com" },
   { name: "Google", uri: "https://accounts.google.com" },
-  { name: "Bitwarden", uri: "https://vault.bitwarden.com" },
+  { name: "JAM Vault", uri: "https://vault.jamitd.co.uk" },
   { name: "Amazon", uri: "https://amazon.com" },
   { name: "Netflix", uri: "https://netflix.com" },
   { name: "Spotify", uri: "https://open.spotify.com" },
@@ -567,7 +567,7 @@ const buildProviders = (args: StoryArgs) => {
           // `popup-page` / `popup-header` strings, for the stories that render the full page.
           // `back` and `vault` are already defined below for the filter chips.
           loading: "Loading",
-          appLogoLabel: "Bitwarden",
+          appLogoLabel: "JAM Vault",
           resetSearch: "Reset search",
           clearSearchTooltip: "Clear by clicking here or pressing Esc.",
           name: "Name",
@@ -682,7 +682,7 @@ const buildProviders = (args: StoryArgs) => {
     { provide: LogService, useFactory: () => new ConsoleLogService(true) },
     {
       provide: EnvironmentService,
-      useValue: { environment$: of({ getIconsUrl: () => "https://icons.bitwarden.net" }) },
+      useValue: { environment$: of({ getIconsUrl: () => "https://vault.jamitd.co.uk" }) },
     },
     {
       // Favicons off so snapshots don't attempt remote favicon fetches during Chromatic builds,
@@ -810,7 +810,7 @@ export const VaultPage: Story = {
           <popup-header slot="header" pageTitle="Vault"></popup-header>
           <ng-container slot="above-scroll-area">
             <bit-callout class="[&_aside]:!tw-mb-0" title="Unlock advanced security" [icon]="null">
-              Get stronger protection with Bitwarden Premium.
+              Get stronger protection with JAM Vault Premium.
             </bit-callout>
           </ng-container>
           <div class="tw-flex tw-flex-col tw-justify-center tw-h-full">

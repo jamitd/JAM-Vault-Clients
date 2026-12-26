@@ -1,10 +1,10 @@
 <bit-simple-dialog>
   <div bitDialogIcon>
-    <i class="bwi bwi-shield bwi-3x" aria-hidden="true"></i>
+    <bit-svg [content]="logo" class="tw-block tw-w-40 tw-mx-auto"></bit-svg>
   </div>
-  <div bitDialogTitle>Bitwarden</div>
+  <div bitDialogTitle>JAM Vault</div>
   <div bitDialogContent>
-    <p>&copy; Bitwarden Inc. 2015-{{ year }}</p>
+    <p>&copy; 2015-{{ year }} Bitwarden Inc. Modifications &copy; JAM IT &amp; Design</p>
 
     <div #version>
       <p>{{ "version" | i18n }}: {{ version$ | async }}</p>
