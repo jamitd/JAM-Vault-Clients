@@ -103,6 +103,8 @@ export class LoginComponent implements OnInit, OnDestroy {
   isKnownDevice = false;
   loginUiState: LoginUiState = LoginUiState.EMAIL_ENTRY;
   ssoRequired = false;
+  /** Single sign-on is not part of the open source edition. Set to true to show its button again. */
+  protected readonly ssoLoginAvailable: boolean = false;
 
   formGroup = this.formBuilder.group(
     {
