@@ -48,9 +48,16 @@ export class UpdaterMain {
     // we need to do to properly support this. Due to capacity, we decided to
     // temporarily disable AppImage auto updates. See PM-41518.
     const linuxCanUpdate = false;
+    // Windows and Mac updates stay off until JAM Vault installers are signed. An unsigned update
+    // cannot be checked against its publisher, so "Check for updates" opens the downloads instead.
+    const installersAreSigned = false;
     const windowsCanUpdate =
-      process.platform === "win32" && !isWindowsStore() && !isWindowsPortable();
-    const macCanUpdate = process.platform === "darwin" && !isMacAppStore();
+      installersAreSigned &&
+      process.platform === "win32" &&
+      !isWindowsStore() &&
+      !isWindowsPortable();
+    const macCanUpdate =
+      installersAreSigned && process.platform === "darwin" && !isMacAppStore();
     this.canUpdate =
       !this.userDisabledUpdates() && (linuxCanUpdate || windowsCanUpdate || macCanUpdate);
   }
