@@ -19,27 +19,14 @@ export class PremiumSubscriptionRoutingService {
   ) {}
 
   getSubscriptionRoute$(): Observable<string | null> {
+    if (this.platformUtilsService.isSelfHost()) {
+      // This page shows the plan that covers the user, and sends people without one to the upgrade page
+      return of("settings/subscription/user-subscription");
+    }
+
     const hasPremiumFromAnyOrganization$ = this.ifAccountExistsCheck((userId) =>
       this.billingAccountProfileStateService.hasPremiumFromAnyOrganization$(userId),
     );
-
-    if (this.platformUtilsService.isSelfHost()) {
-      const hasPremiumPersonally$ = this.ifAccountExistsCheck((userId) =>
-        this.billingAccountProfileStateService.hasPremiumPersonally$(userId),
-      );
-
-      return combineLatest([hasPremiumFromAnyOrganization$, hasPremiumPersonally$]).pipe(
-        map(([hasPremiumFromAnyOrganization, hasPremiumPersonally]) => {
-          if (hasPremiumPersonally) {
-            return "settings/subscription/user-subscription";
-          }
-          if (!hasPremiumFromAnyOrganization) {
-            return "settings/subscription/premium";
-          }
-          return null;
-        }),
-      );
-    }
 
     const hasSubscription$ = this.ifAccountExistsCheck(() =>
       from(this.subscriptionPreviewService.hasAccountSubscription()).pipe(

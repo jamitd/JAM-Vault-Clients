@@ -4,10 +4,10 @@ import { applicationConfig, Meta, moduleMetadata, StoryObj } from "@storybook/an
 import { of } from "rxjs";
 
 import { AccountService } from "@bitwarden/common/auth/abstractions/account.service";
-import { BillingAccountProfileStateService } from "@bitwarden/common/billing/abstractions";
 import { PlatformUtilsService } from "@bitwarden/common/platform/abstractions/platform-utils.service";
 
 import { PreloadedEnglishI18nModule } from "../../../core/tests";
+import { AccountPlansService } from "../../services/account-plans.service";
 
 import { SelfHostedPremiumComponent } from "./self-hosted-premium.component";
 
@@ -22,8 +22,8 @@ export default {
           useValue: { activeAccount$: of({ id: "user-1", email: "user@example.com" }) },
         },
         {
-          provide: BillingAccountProfileStateService,
-          useValue: { hasPremiumPersonally$: () => of(false) },
+          provide: AccountPlansService,
+          useValue: { getPlans: () => Promise.resolve([]) },
         },
         { provide: PlatformUtilsService, useValue: { launchUri: () => {} } },
       ],

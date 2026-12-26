@@ -22793,5 +22793,38 @@
   },
   "serverSourceCode": {
     "message": "Source code for the server"
+  },
+  "yourPlan": {
+    "message": "Your plan"
+  },
+  "lastDayOfPlan": {
+    "message": "Last day"
+  },
+  "noEndDate": {
+    "message": "No end date"
+  },
+  "ended": {
+    "message": "Ended"
+  },
+  "viewOnly": {
+    "message": "View only"
+  },
+  "planEndedGrace": {
+    "message": "Your plan has ended. Everything keeps working until the end of $DATE$. After that you can only view and export your items.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "14 July 2027"
+      }
+    }
+  },
+  "planViewOnlyDesc": {
+    "message": "This plan has stopped. You can still view and export the items it covered, but you can't add or change them."
+  },
+  "changeOrRenewPlanEmail": {
+    "message": "To change or renew your plan, email"
+  },
+  "planManagedByOwner": {
+    "message": "The owner looks after this plan. Ask them if you need to change something."
   }
 }
