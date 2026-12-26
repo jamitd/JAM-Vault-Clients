@@ -7,9 +7,26 @@
   <div>{{ "legalNoticesNoWarranty" | i18n }}</div>
   <div>
     <div>{{ "legalNoticesLicense" | i18n }}</div>
-    <a bitLink [href]="licenseUrl" target="_blank" rel="noreferrer" endIcon="bwi-external-link">{{
-      "readTheLicense" | i18n
-    }}</a>
+    <button
+      type="button"
+      bitLink
+      [endIcon]="licenseShown() ? 'bwi-angle-up' : 'bwi-angle-down'"
+      [attr.aria-expanded]="licenseShown()"
+      (click)="toggleLicense()"
+    >
+      {{ "readTheLicense" | i18n }}
+    </button>
+    @if (licenseShown()) {
+      <div
+        bitTypography="body2"
+        class="tw-mt-2 tw-max-h-96 tw-overflow-y-auto tw-whitespace-pre-wrap tw-break-words tw-rounded-lg tw-border tw-border-solid tw-border-secondary-300 tw-p-3"
+        role="region"
+        tabindex="0"
+        lang="en"
+        [attr.aria-label]="'readTheLicense' | i18n"
+        [textContent]="licenseText"
+      ></div>
+    }
   </div>
   <div>
     <div>{{ "legalNoticesSourceCode" | i18n }}</div>

@@ -72,17 +72,35 @@ describe("Legal notices", () => {
 
     const links = Array.from(harness.routeNativeElement!.querySelectorAll("a"), (a) => a.href);
     expect(links).toEqual([
-      "https://www.gnu.org/licenses/gpl-3.0.html",
       "https://github.com/jamitd/JAM-Vault-Clients",
       "https://github.com/jamitd/JAM-Vault-Server",
     ]);
+  });
+
+  it("shows and hides the full license text", async () => {
+    const harness = await RouterTestingHarness.create("/legal-notices");
+    const page = harness.routeNativeElement!;
+    const button = page.querySelector<HTMLButtonElement>("button[bitLink]")!;
+    expect(page.textContent).not.toContain("TERMS AND CONDITIONS");
+
+    button.click();
+    harness.detectChanges();
+    expect(button.getAttribute("aria-expanded")).toBe("true");
+    expect(page.querySelector("[role=region]")!.textContent).toMatch(
+      /^GNU GENERAL PUBLIC LICENSE\nVersion 3, 29 June 2007\n/,
+    );
+    expect(page.textContent).toContain("END OF TERMS AND CONDITIONS");
+
+    button.click();
+    harness.detectChanges();
+    expect(page.textContent).not.toContain("TERMS AND CONDITIONS");
   });
 
   it("goes back to the page the user came from", async () => {
     const harness = await RouterTestingHarness.create("/login");
     await harness.navigateByUrl("/legal-notices");
 
-    harness.routeNativeElement!.querySelector("button")!.click();
+    harness.routeNativeElement!.querySelector<HTMLButtonElement>("button[bitButton]")!.click();
     await harness.fixture.whenStable();
 
     expect(TestBed.inject(Location).path()).toBe("/login");
@@ -91,7 +109,7 @@ describe("Legal notices", () => {
   it("goes to the start page when it was the first page opened", async () => {
     const harness = await RouterTestingHarness.create("/legal-notices");
 
-    harness.routeNativeElement!.querySelector("button")!.click();
+    harness.routeNativeElement!.querySelector<HTMLButtonElement>("button[bitButton]")!.click();
     await harness.fixture.whenStable();
 
     expect(TestBed.inject(Location).path()).toBe("/");
@@ -101,6 +119,6 @@ describe("Legal notices", () => {
     platformUtilsService.getClientType.mockReturnValue(ClientType.Browser);
     const harness = await RouterTestingHarness.create("/legal-notices");
 
-    expect(harness.routeNativeElement!.querySelector("button")).toBeNull();
+    expect(harness.routeNativeElement!.querySelector("button[bitButton]")).toBeNull();
   });
 });
