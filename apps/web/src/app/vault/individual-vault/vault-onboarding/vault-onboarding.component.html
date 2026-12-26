@@ -24,7 +24,8 @@
       <app-onboarding-task
         [title]="'onboardingInstallTheBrowserExtensionTitle' | i18n"
         [subtitle]="'onboardingInstallExtensionSubtitle' | i18n"
-        [ctaText]="'onboardingInstallExtensionCta' | i18n"
+        [ctaText]="(extensionUrl() ? 'onboardingInstallExtensionCta' : 'comingSoon') | i18n"
+        [isDisabled]="!extensionUrl()"
         ctaIcon="bwi-puzzle"
         (ctaClick)="navigateToExtension()"
         [completed]="onboardingTasks.installExtension"

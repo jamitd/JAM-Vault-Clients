@@ -11,39 +11,9 @@
     <span bitTypography="body2">
       {{ "getTheMobileAppDesc" | i18n }}
     </span>
-    <div class="tw-flex tw-items-center tw-justify-center tw-my-4">
-      <img
-        src="../../../images/download-qr.png"
-        alt=""
-        class="tw-w-[110px] tw-border-solid tw-border tw-border-secondary-300 tw-rounded-lg"
-      />
-    </div>
-    <div class="tw-flex tw-justify-center tw-gap-4">
-      <a
-        class="tw-w-[145px] !tw-py-0"
-        target="_blank"
-        href="https://jamitd.co.uk/download/"
-        bitLink
-      >
-        <img
-          class="tw-w-full"
-          src="../../../images/app-store.png"
-          alt="{{ 'downloadOnTheAppStore' | i18n }}"
-        />
-      </a>
-      <a
-        class="tw-w-[145px] !tw-py-0"
-        target="_blank"
-        href="https://jamitd.co.uk/download/"
-        bitLink
-      >
-        <img
-          class="tw-w-full"
-          src="../../../images/google-play.png"
-          alt="{{ 'getItOnGooglePlay' | i18n }}"
-        />
-      </a>
-    </div>
+    <p bitTypography="body2" class="tw-text-muted tw-mb-0 tw-mt-4">
+      {{ "comingSoon" | i18n }}
+    </p>
   </bit-card>
 
   <h2 class="tw-mt-6" bitTypography="h6">
@@ -54,12 +24,39 @@
     <br />
     <a
       class="tw-text-primary-600 tw-mt-4 tw-flex tw-no-underline tw-gap-2 tw-items-center"
-      href="https://jamitd.co.uk/download/#downloads-desktop"
+      [href]="downloads.Windows"
       bitLink
       target="_blank"
-      endIcon="bwi-external-link"
+      endIcon="bwi-download"
     >
-      {{ "downloadFromBitwardenNow" | i18n }}
+      {{ "downloadTestVersionFor" | i18n: "Windows" }}
+    </a>
+    <a
+      class="tw-text-primary-600 tw-mt-4 tw-flex tw-no-underline tw-gap-2 tw-items-center"
+      [href]="downloads.LinuxDeb"
+      bitLink
+      target="_blank"
+      endIcon="bwi-download"
+    >
+      {{ "downloadTestVersionFor" | i18n: "Linux (.deb)" }}
+    </a>
+    <a
+      class="tw-text-primary-600 tw-mt-4 tw-flex tw-no-underline tw-gap-2 tw-items-center"
+      [href]="downloads.LinuxRpm"
+      bitLink
+      target="_blank"
+      endIcon="bwi-download"
+    >
+      {{ "downloadTestVersionFor" | i18n: "Linux (.rpm)" }}
+    </a>
+    <a
+      class="tw-text-primary-600 tw-mt-4 tw-flex tw-no-underline tw-gap-2 tw-items-center"
+      [href]="downloads.LinuxAppImage"
+      bitLink
+      target="_blank"
+      endIcon="bwi-download"
+    >
+      {{ "downloadTestVersionFor" | i18n: "Linux (AppImage)" }}
     </a>
   </bit-card>
 </popup-page>

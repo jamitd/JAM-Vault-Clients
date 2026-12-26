@@ -7,6 +7,7 @@ import { JslibModule } from "@bitwarden/angular/jslib.module";
 import { NudgesService, NudgeType } from "@bitwarden/angular/vault";
 import { AccountService } from "@bitwarden/common/auth/abstractions/account.service";
 import { getUserId } from "@bitwarden/common/auth/services/account.service";
+import { AppDownloads } from "@bitwarden/common/platform/misc/app-downloads";
 import { CardComponent, LinkModule, TypographyModule } from "@bitwarden/components";
 
 import { PopOutComponent } from "../../../platform/popup/components/pop-out.component";
@@ -30,6 +31,8 @@ import { PopupPageComponent } from "../../../platform/popup/layout/popup-page.co
   ],
 })
 export class DownloadBitwardenComponent implements OnInit {
+  protected readonly downloads = AppDownloads;
+
   constructor(
     private nudgesService: NudgesService,
     private accountService: AccountService,

@@ -9,10 +9,13 @@ import {
   VaultTimeoutSettingsService,
 } from "@bitwarden/common/key-management/vault-timeout";
 import { PlatformUtilsService } from "@bitwarden/common/platform/abstractions/platform-utils.service";
+import { DialogService } from "@bitwarden/components";
 import { LockService, LockSource } from "@bitwarden/unlock";
 
 import { DynamicAvatarComponent } from "../../components/dynamic-avatar.component";
 import { SharedModule } from "../../shared";
+
+import { GetAppsDialogComponent } from "./get-apps-dialog.component";
 
 @Component({
   selector: "app-account-menu",
@@ -32,6 +35,7 @@ export class AccountMenuComponent {
   private readonly accountService = inject(AccountService);
   private readonly logoutService = inject(LogoutService);
   private readonly lockService = inject(LockService);
+  private readonly dialogService = inject(DialogService);
 
   protected readonly account = toSignal(this.accountService.activeAccount$);
 
@@ -40,6 +44,10 @@ export class AccountMenuComponent {
     .pipe(map((actions) => actions.includes(VaultTimeoutAction.Lock)));
   protected readonly selfHosted = this.platformUtilsService.isSelfHost();
   protected readonly hostname = globalThis.location.hostname;
+
+  protected getApps() {
+    GetAppsDialogComponent.open(this.dialogService);
+  }
 
   protected async lock() {
     const userId = this.account()?.id;

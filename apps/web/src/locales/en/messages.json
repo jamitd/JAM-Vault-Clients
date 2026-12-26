@@ -22688,5 +22688,38 @@
   },
   "serverSourceCode": {
     "message": "Source code for the server"
+  },
+  "comingSoon": {
+    "message": "Coming soon"
+  },
+  "getAppsTestVersionsTitle": {
+    "message": "These are test versions"
+  },
+  "getAppsTestVersionsDesc": {
+    "message": "They have not had their security review yet, so do not keep real passwords in them. Windows shows an \"unknown publisher\" warning when you run the installer."
+  },
+  "getAppsDownload": {
+    "message": "Download"
+  },
+  "getAppsWindows": {
+    "message": "Windows"
+  },
+  "getAppsLinux": {
+    "message": "Linux"
+  },
+  "getAppsCommandLine": {
+    "message": "Command line"
+  },
+  "getAppsBrowserExtension": {
+    "message": "Browser extension"
+  },
+  "getAppsAndroid": {
+    "message": "Android"
+  },
+  "getAppsIphone": {
+    "message": "iPhone and iPad"
+  },
+  "getAppsMac": {
+    "message": "Mac"
   }
 }
