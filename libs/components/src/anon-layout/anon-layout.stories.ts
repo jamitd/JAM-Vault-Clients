@@ -44,6 +44,7 @@ export default {
             new I18nMockService({
               accessing: "Accessing",
               appLogoLabel: "app logo label",
+              legalNotices: "Legal notices",
             }),
         },
         {

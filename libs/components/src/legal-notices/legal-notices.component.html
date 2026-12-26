@@ -1,0 +1,57 @@
+<div bitTypography="body1" class="tw-flex tw-flex-col tw-gap-4">
+  <div>
+    <div>&copy; 2015-{{ year }} Bitwarden Inc.</div>
+    <div>Modifications &copy; {{ year }} JAM IT &amp; Design Ltd</div>
+  </div>
+  <div>{{ "legalNoticesModified" | i18n }}</div>
+  <div>{{ "legalNoticesNoWarranty" | i18n }}</div>
+  <div>
+    <div>{{ "legalNoticesLicense" | i18n }}</div>
+    <button
+      type="button"
+      bitLink
+      [endIcon]="licenseShown() ? 'bwi-angle-up' : 'bwi-angle-down'"
+      [attr.aria-expanded]="licenseShown()"
+      (click)="toggleLicense()"
+    >
+      {{ "readTheLicense" | i18n }}
+    </button>
+    @if (licenseShown()) {
+      <div
+        bitTypography="body2"
+        class="tw-mt-2 tw-max-h-96 tw-overflow-y-auto tw-whitespace-pre-wrap tw-break-words tw-rounded-lg tw-border tw-border-solid tw-border-secondary-300 tw-p-3"
+        role="region"
+        tabindex="0"
+        lang="en"
+        [attr.aria-label]="'readTheLicense' | i18n"
+        [textContent]="licenseText"
+      ></div>
+    }
+  </div>
+  <div>
+    <div>{{ "legalNoticesSourceCode" | i18n }}</div>
+    <div class="tw-flex tw-flex-col tw-items-start">
+      <a
+        bitLink
+        [href]="appSourceUrl"
+        target="_blank"
+        rel="noreferrer"
+        endIcon="bwi-external-link"
+        >{{ "appSourceCode" | i18n }}</a
+      >
+      <a
+        bitLink
+        [href]="serverSourceUrl"
+        target="_blank"
+        rel="noreferrer"
+        endIcon="bwi-external-link"
+        >{{ "serverSourceCode" | i18n }}</a
+      >
+    </div>
+  </div>
+  @if (showBackButton) {
+    <button type="button" bitButton buttonType="secondary" block (click)="goBack()">
+      {{ "back" | i18n }}
+    </button>
+  }
+</div>
