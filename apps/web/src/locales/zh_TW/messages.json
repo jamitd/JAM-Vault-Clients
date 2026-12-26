@@ -5914,13 +5914,13 @@
     "message": "您的試用方案包含 Privileged Controls。"
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "聯絡銷售團隊"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -7709,7 +7709,7 @@
     "message": "按一下此處來新增付款方式。"
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "請聯絡您的 JAM Vault 業務代表以設定帳單。"
+    "message": "請聯絡您的 JAM IT & Design 業務代表以設定帳單。"
   },
   "joinOrganization": {
     "message": "加入組織"
@@ -8288,7 +8288,7 @@
     "message": "您未選取任何内容。"
   },
   "receiveMarketingEmails": {
-    "message": "在您的收件匣中接收來自 JAM Vault 的更新資訊。"
+    "message": "在您的收件匣中接收來自 JAM IT & Design 的更新資訊。"
   },
   "subscribe": {
     "message": "訂閱"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault 密鑰管理"
   },
   "moreProductsFromBitwarden": {
-    "message": "更多來自 JAM Vault 的產品"
+    "message": "更多來自 JAM IT & Design 的產品"
   },
   "requestAccessToSecretsManager": {
     "message": "請求存取 Secrets Manager"
@@ -13014,7 +13014,7 @@
     "message": "更多設定"
   },
   "moreFromBitwarden": {
-    "message": "來自 JAM Vault 的更多產品"
+    "message": "來自 JAM IT & Design 的更多產品"
   },
   "switchProducts": {
     "message": "切換產品"

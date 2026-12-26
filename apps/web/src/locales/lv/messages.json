@@ -2506,7 +2506,7 @@
     "message": "Kas ir ierīce?"
   },
   "aDeviceIs": {
-    "message": "Ierīce ir atsevišķa uzstādīta Bitwarde lietotne, kurā ir veikta pieteikšanās. Atkārtota uzstādīšana, lietotnes datu vai sīkdatņu notīrīšana var beigties ar ierīces vairākkārtīgu parādīšanos."
+    "message": "Ierīce ir atsevišķa uzstādīta JAM Vault lietotne, kurā ir veikta pieteikšanās. Atkārtota uzstādīšana, lietotnes datu vai sīkdatņu notīrīšana var beigties ar ierīces vairākkārtīgu parādīšanos."
   },
   "logInInitiated": {
     "message": "Uzsākta pieteikšanās"
@@ -5914,13 +5914,13 @@
     "message": "Your trial includes Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -7709,7 +7709,7 @@
     "message": "Klikšķināt šeit, lai pievienotu maksājuma veidu."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contact your JAM Vault sales representative to set up billing."
+    "message": "Contact your JAM IT & Design sales representative to set up billing."
   },
   "joinOrganization": {
     "message": "Pievienoties apvienībai"
@@ -8288,7 +8288,7 @@
     "message": "Nekas nav atlasīts."
   },
   "receiveMarketingEmails": {
-    "message": "Receive updates from JAM Vault in your inbox."
+    "message": "Receive updates from JAM IT & Design in your inbox."
   },
   "subscribe": {
     "message": "Abonēt"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault noslēpumu pārvaldnieks"
   },
   "moreProductsFromBitwarden": {
-    "message": "Vairāk izstrādājumu no JAM Vault"
+    "message": "Vairāk izstrādājumu no JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Pieprasīt piekļuvi Noslēpumu pārvaldniekam"
@@ -11327,7 +11327,7 @@
     "message": "Pielāgota vide"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Jānorāda sava pašizvietotā Bitward servera pamata URL. Piemērs: https://vault.uznemums.lv"
+    "message": "Jānorāda sava pašizvietotā JAM Vault servera pamata URL. Piemērs: https://vault.uznemums.lv"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Papildu konfigurācijā ir iespējams norādīt URL katram pakalpojumam atsevišķi."
@@ -13014,7 +13014,7 @@
     "message": "More settings"
   },
   "moreFromBitwarden": {
-    "message": "Vairāk no JAM Vault"
+    "message": "Vairāk no JAM IT & Design"
   },
   "switchProducts": {
     "message": "Pārslēgt pakalpojumus"

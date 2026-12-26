@@ -365,7 +365,7 @@
     "message": "Névjegy"
   },
   "moreFromBitwarden": {
-    "message": "További infó a JAM Vaultről"
+    "message": "További infó a JAM IT & Designről"
   },
   "continueToBitwardenDotCom": {
     "message": "Folytatás a jamitd.co.uk webhelyen?"
@@ -475,7 +475,7 @@
     "message": "Súgó és visszajelzés"
   },
   "helpCenter": {
-    "message": "Bitwardsn Segítségközpont"
+    "message": "JAM Vault Segítségközpont"
   },
   "communityForums": {
     "message": "JAM Vault közösségi fórum felfedezése"
@@ -3526,7 +3526,7 @@
     "message": "Az új mesterjelszó nem felel meg a szabály követelményeknek."
   },
   "receiveMarketingEmails": {
-    "message": "Frissítések fogadása a JAM Vaulttől a postaládában."
+    "message": "Frissítések fogadása a JAM IT & Designtől a postaládában."
   },
   "unsubscribe": {
     "message": "Leiratkozás"

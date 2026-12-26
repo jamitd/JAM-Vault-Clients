@@ -5914,13 +5914,13 @@
     "message": "La vostra prova inclou Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls està disponible a través de l'equip de vendes de JAM Vault i no està inclòs en aquesta organització."
+    "message": "Privileged Controls està disponible a través de l'equip de vendes de JAM IT & Design i no està inclòs en aquesta organització."
   },
   "contactSales": {
     "message": "Contacta amb vendes"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls està disponible a través de l'equip de vendes de JAM Vault. Poseu-vos en contacte amb vendes per afegir-lo a la vostra organització."
+    "message": "Privileged Controls està disponible a través de l'equip de vendes de JAM IT & Design. Poseu-vos en contacte amb vendes per afegir-lo a la vostra organització."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "Per canviar les places de Privileged Controls, poseu-vos en contacte amb vendes."
@@ -7709,7 +7709,7 @@
     "message": "Click here to add a payment method."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contact your JAM Vault sales representative to set up billing."
+    "message": "Contact your JAM IT & Design sales representative to set up billing."
   },
   "joinOrganization": {
     "message": "Uneix-te a l'organització"
@@ -8288,7 +8288,7 @@
     "message": "No heu seleccionat res."
   },
   "receiveMarketingEmails": {
-    "message": "Receive updates from JAM Vault in your inbox."
+    "message": "Receive updates from JAM IT & Design in your inbox."
   },
   "subscribe": {
     "message": "Subscribe"
@@ -10076,7 +10076,7 @@
     "message": "Administrador de secrets de JAM Vault"
   },
   "moreProductsFromBitwarden": {
-    "message": "More products from JAM Vault"
+    "message": "More products from JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Request access to Secrets Manager"
@@ -13014,7 +13014,7 @@
     "message": "More settings"
   },
   "moreFromBitwarden": {
-    "message": "Més de JAM Vault"
+    "message": "Més de JAM IT & Design"
   },
   "switchProducts": {
     "message": "Canvi de productes"

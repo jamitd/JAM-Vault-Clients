@@ -365,7 +365,7 @@
     "message": "O programu"
   },
   "moreFromBitwarden": {
-    "message": "Več od JAM Vaulta"
+    "message": "Več od JAM IT & Designa"
   },
   "continueToBitwardenDotCom": {
     "message": "Nadaljuj na jamitd.co.uk?"
@@ -475,10 +475,10 @@
     "message": "Pomoč in povratne informacije"
   },
   "helpCenter": {
-    "message": "Bitwardnov center za pomoč"
+    "message": "JAM Vault center za pomoč"
   },
   "communityForums": {
-    "message": "Prebrskajte Bitwardnove skupnostne forume"
+    "message": "Prebrskajte JAM Vault skupnostne forume"
   },
   "contactSupport": {
     "message": "Kontaktirajte podporo uporabnikom"
@@ -1227,7 +1227,7 @@
     "message": "Vodič za začetnike"
   },
   "gettingStartedTutorialVideo": {
-    "message": "Naš vodič za začtenike vam pokaže, kako najbolje izkoristiti Bitwardnovo razširitev za brskalnik."
+    "message": "Naš vodič za začtenike vam pokaže, kako najbolje izkoristiti JAM Vault razširitev za brskalnik."
   },
   "syncingComplete": {
     "message": "Sinhronizacija končana"
@@ -3321,7 +3321,7 @@
     "message": "Nastavi PIN"
   },
   "setYourPinCode": {
-    "message": "Za odklep Bitwardna si nastavite PIN-kodo. PIN-koda bo ponastavljena, če se boste popolnoma odjavili iz aplikacije."
+    "message": "Za odklep JAM Vault si nastavite PIN-kodo. PIN-koda bo ponastavljena, če se boste popolnoma odjavili iz aplikacije."
   },
   "setPinCode": {
     "message": "Ta PIN lahko uporabite za odklepanje JAM Vaulta. PIN bo ponastavljen, če se kdaj popolnoma odjavite iz aplikacije."
@@ -3526,7 +3526,7 @@
     "message": "Vaše novo glavno geslo ne ustreza zahtevam."
   },
   "receiveMarketingEmails": {
-    "message": "Prejemajte posodobitve od JAM Vaulta v svoj nabiralnik."
+    "message": "Prejemajte posodobitve od JAM IT & Designa v svoj nabiralnik."
   },
   "unsubscribe": {
     "message": "Odjava"

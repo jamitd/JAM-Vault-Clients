@@ -5914,13 +5914,13 @@
     "message": "Your trial includes Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -7709,7 +7709,7 @@
     "message": "Click here to add a payment method."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contact your JAM Vault sales representative to set up billing."
+    "message": "Contact your JAM IT & Design sales representative to set up billing."
   },
   "joinOrganization": {
     "message": "ഓർഗനൈസേഷനിൽ ചേരുക"
@@ -8288,7 +8288,7 @@
     "message": "നിങ്ങൾ ഒന്നും തിരഞ്ഞെടുത്തിട്ടില്ല."
   },
   "receiveMarketingEmails": {
-    "message": "Receive updates from JAM Vault in your inbox."
+    "message": "Receive updates from JAM IT & Design in your inbox."
   },
   "subscribe": {
     "message": "Subscribe"
@@ -8679,7 +8679,7 @@
     "message": "നിങ്ങളുടെ API കീയ്ക്ക് സംഘടനയിലേക്ക് പൂർണ്ണ ആക്‌സസ് ഉണ്ട്. അതുകൊണ്ടു ഇത് രഹസ്യമായി സൂക്ഷിക്കണം."
   },
   "userApiKeyDesc": {
-    "message": "ബിറ്റ്വാർഡൻ CLI- യിൽ പ്രാമാണീകരിക്കാൻ നിങ്ങളുടെ API കീ ഉപയോഗിക്കാം."
+    "message": "JAM Vault CLI- യിൽ പ്രാമാണീകരിക്കാൻ നിങ്ങളുടെ API കീ ഉപയോഗിക്കാം."
   },
   "userApiKeyWarning": {
     "message": "നിങ്ങളുടെ API കീ ഒരു ഇതര പ്രാമാണീകരണ സംവിധാനമാണ്. അത് രഹസ്യമായി സൂക്ഷിക്കണം."
@@ -9029,7 +9029,7 @@
     "description": "VFO1 terminology variant of 'singleOrgPolicyDescV2'"
   },
   "singleOrgBlockCreateMessage": {
-    "message": "ഒന്നിൽ കൂടുതൽ ഓർഗനൈസേഷനിൽ ചേരാൻ നിങ്ങളെ അനുവദിക്കാത്ത ഒരു നയമാണ് നിങ്ങളുടെ നിലവിലെ ഓർഗനൈസേഷന് ഉള്ളത്. നിങ്ങളുടെ ഓർഗനൈസേഷൻ അഡ്‌മിനുകളുമായി ബന്ധപ്പെടുക അല്ലെങ്കിൽ മറ്റൊരു ബിറ്റ്‌വാർഡൻ അക്കൗണ്ടിൽ നിന്ന് സൈൻ അപ്പ് ചെയ്യുക."
+    "message": "ഒന്നിൽ കൂടുതൽ ഓർഗനൈസേഷനിൽ ചേരാൻ നിങ്ങളെ അനുവദിക്കാത്ത ഒരു നയമാണ് നിങ്ങളുടെ നിലവിലെ ഓർഗനൈസേഷന് ഉള്ളത്. നിങ്ങളുടെ ഓർഗനൈസേഷൻ അഡ്‌മിനുകളുമായി ബന്ധപ്പെടുക അല്ലെങ്കിൽ മറ്റൊരു JAM Vault അക്കൗണ്ടിൽ നിന്ന് സൈൻ അപ്പ് ചെയ്യുക."
   },
   "requireSso": {
     "message": "സിംഗിൾ സൈൻ-ഓൺ പ്രാമാണീകരണം"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Secrets Manager"
   },
   "moreProductsFromBitwarden": {
-    "message": "More products from JAM Vault"
+    "message": "More products from JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Request access to Secrets Manager"
@@ -13014,7 +13014,7 @@
     "message": "More settings"
   },
   "moreFromBitwarden": {
-    "message": "More from JAM Vault"
+    "message": "More from JAM IT & Design"
   },
   "switchProducts": {
     "message": "Switch products"

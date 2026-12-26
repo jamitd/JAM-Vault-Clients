@@ -5914,13 +5914,13 @@
     "message": "Your trial includes Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -7709,7 +7709,7 @@
     "message": "برای افزودن روش پرداخت، اینجا کلیک کنید."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contact your JAM Vault sales representative to set up billing."
+    "message": "Contact your JAM IT & Design sales representative to set up billing."
   },
   "joinOrganization": {
     "message": "به سازمان بپیوندید"
@@ -8288,7 +8288,7 @@
     "message": "شما چیزی را انتخاب نکرده اید."
   },
   "receiveMarketingEmails": {
-    "message": "به‌روزرسانی‌های JAM Vault را در گاوصندوق ورودی خود دریافت کنید."
+    "message": "به‌روزرسانی‌های JAM IT & Design را در گاوصندوق ورودی خود دریافت کنید."
   },
   "subscribe": {
     "message": "مشترک شدن"
@@ -10076,7 +10076,7 @@
     "message": "مدیر اسرار JAM Vault"
   },
   "moreProductsFromBitwarden": {
-    "message": "محصولات بیشتر از JAM Vault"
+    "message": "محصولات بیشتر از JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "درخواست دسترسی به مدیر اسرار"
@@ -13014,7 +13014,7 @@
     "message": "تنظیمات بیشتر"
   },
   "moreFromBitwarden": {
-    "message": "از JAM Vault بیشتر بدانید"
+    "message": "از JAM IT & Design بیشتر بدانید"
   },
   "switchProducts": {
     "message": "محصولات را تغییر دهید"

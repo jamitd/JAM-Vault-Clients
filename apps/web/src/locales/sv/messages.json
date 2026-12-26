@@ -5914,13 +5914,13 @@
     "message": "Din provperiod omfattar Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls är tillgängligt via JAM Vaults säljteam och ingår inte i den här organisationen."
+    "message": "Privileged Controls är tillgängligt via JAM IT & Designs säljteam och ingår inte i den här organisationen."
   },
   "contactSales": {
     "message": "Kontakta försäljningsavdelningen"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls är tillgängligt via JAM Vaults säljteam. Kontakta försäljningsavdelningen för att lägga till det i organisationen."
+    "message": "Privileged Controls är tillgängligt via JAM IT & Designs säljteam. Kontakta försäljningsavdelningen för att lägga till det i organisationen."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "Kontakta försäljningsavdelningen för att ändra antalet användarplatser för Privileged Controls."
@@ -7709,7 +7709,7 @@
     "message": "Klicka här för att lägga till en betalningsmetod."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Kontakta din säljrepresentant hos JAM Vault för att ställa in fakturering."
+    "message": "Kontakta din säljrepresentant hos JAM IT & Design för att ställa in fakturering."
   },
   "joinOrganization": {
     "message": "Gå med i organisation"
@@ -8288,7 +8288,7 @@
     "message": "Du har inte markerat något."
   },
   "receiveMarketingEmails": {
-    "message": "Få uppdateringar från JAM Vault till din inkorg."
+    "message": "Få uppdateringar från JAM IT & Design till din inkorg."
   },
   "subscribe": {
     "message": "Abonnera"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Hemlighetshanterare"
   },
   "moreProductsFromBitwarden": {
-    "message": "Fler produkter från JAM Vault"
+    "message": "Fler produkter från JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Begär tillgång till Secrets Manager"
@@ -13014,7 +13014,7 @@
     "message": "Fler inställningar"
   },
   "moreFromBitwarden": {
-    "message": "Mer från JAM Vault"
+    "message": "Mer från JAM IT & Design"
   },
   "switchProducts": {
     "message": "Produkter för växlar"

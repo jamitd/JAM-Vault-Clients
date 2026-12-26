@@ -5914,13 +5914,13 @@
     "message": "Your trial includes Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -7709,7 +7709,7 @@
     "message": "Κάντε κλικ εδώ για να προσθέσετε μια μέθοδο πληρωμής."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contact your JAM Vault sales representative to set up billing."
+    "message": "Contact your JAM IT & Design sales representative to set up billing."
   },
   "joinOrganization": {
     "message": "Εγγραφή στον οργανισμό"
@@ -8288,7 +8288,7 @@
     "message": "Δεν έχετε επιλέξει τίποτα."
   },
   "receiveMarketingEmails": {
-    "message": "Receive updates from JAM Vault in your inbox."
+    "message": "Receive updates from JAM IT & Design in your inbox."
   },
   "subscribe": {
     "message": "Εγγραφή"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Secrets Manager"
   },
   "moreProductsFromBitwarden": {
-    "message": "Περισσότερα προϊόντα από το JAM Vault"
+    "message": "Περισσότερα προϊόντα από το JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Αίτημα πρόσβασης στο Secrets Manager"
@@ -13014,7 +13014,7 @@
     "message": "Περισσότερες ρυθμίσεις"
   },
   "moreFromBitwarden": {
-    "message": "Περισσότερα από το JAM Vault"
+    "message": "Περισσότερα από το JAM IT & Design"
   },
   "switchProducts": {
     "message": "Εναλλαγή προϊόντων"

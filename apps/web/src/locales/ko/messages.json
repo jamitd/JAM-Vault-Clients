@@ -5914,13 +5914,13 @@
     "message": "Your trial includes Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -6292,7 +6292,7 @@
     "message": "JAM Vault 웹 보관함"
   },
   "bitSecretsManager": {
-    "message": "Birwarden 비밀 데이터 관리자"
+    "message": "JAM Vault 비밀 데이터 관리자"
   },
   "loggedIn": {
     "message": "로그인됨."
@@ -7709,7 +7709,7 @@
     "message": "Click here to add a payment method."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contact your JAM Vault sales representative to set up billing."
+    "message": "Contact your JAM IT & Design sales representative to set up billing."
   },
   "joinOrganization": {
     "message": "조직 참가"
@@ -7895,7 +7895,7 @@
     "message": "계정이 존재한다면 추가적인 안내사항이 있는 이메일을 보냈습니다."
   },
   "deleteRecoverConfirmDesc": {
-    "message": "Biitiwarden 계정을 삭제하도록 요청했습니다. 아래 버튼을 클릭하여 확인하십시오."
+    "message": "JAM Vault 계정을 삭제하도록 요청했습니다. 아래 버튼을 클릭하여 확인하십시오."
   },
   "deleteRecoverOrgConfirmDesc": {
     "message": "You have requested to delete your JAM Vault organization."
@@ -8288,7 +8288,7 @@
     "message": "아무것도 선택하지 않았습니다."
   },
   "receiveMarketingEmails": {
-    "message": "Receive updates from JAM Vault in your inbox."
+    "message": "Receive updates from JAM IT & Design in your inbox."
   },
   "subscribe": {
     "message": "Subscribe"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Secrets Manager"
   },
   "moreProductsFromBitwarden": {
-    "message": "More products from JAM Vault"
+    "message": "More products from JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Request access to Secrets Manager"
@@ -13014,7 +13014,7 @@
     "message": "More settings"
   },
   "moreFromBitwarden": {
-    "message": "More from JAM Vault"
+    "message": "More from JAM IT & Design"
   },
   "switchProducts": {
     "message": "Switch products"

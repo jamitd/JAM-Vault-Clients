@@ -365,7 +365,7 @@
     "message": "O aplikaciji"
   },
   "moreFromBitwarden": {
-    "message": "Više od JAM Vaulta"
+    "message": "Više od JAM IT & Designa"
   },
   "continueToBitwardenDotCom": {
     "message": "Nastavi na jamitd.co.uk?"
@@ -1408,7 +1408,7 @@
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "ažurirano u Bitwarenu.",
+    "message": "ažurirano u JAM Vault.",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -3526,7 +3526,7 @@
     "message": "Tvoja nova glavna lozinka ne ispunjava zahtjeve."
   },
   "receiveMarketingEmails": {
-    "message": "Primajte novosti od JAM Vaulta u svoj pretinac."
+    "message": "Primajte novosti od JAM IT & Designa u svoj pretinac."
   },
   "unsubscribe": {
     "message": "Poništi pretplatu"

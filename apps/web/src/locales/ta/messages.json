@@ -21,7 +21,7 @@
     "message": "அனைத்து முக்கியமான செயலிகள்"
   },
   "appLogoLabel": {
-    "message": "பிட்வார்டன் லோகோ"
+    "message": "JAM Vault லோகோ"
   },
   "criticalApplications": {
     "message": "முக்கியமான பயன்பாடுகள்"
@@ -5914,13 +5914,13 @@
     "message": "Your trial includes Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -6292,7 +6292,7 @@
     "message": "JAM Vault வெப் வால்ட்"
   },
   "bitSecretsManager": {
-    "message": "பிட்வார்டன் ரகசியங்களின் மேலாளர்"
+    "message": "JAM Vault ரகசியங்களின் மேலாளர்"
   },
   "loggedIn": {
     "message": "உள்நுழைந்தது"
@@ -7709,7 +7709,7 @@
     "message": "பணம் செலுத்தும் முறையைச் சேர்க்க இங்கே கிளிக் செய்யவும்."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contact your JAM Vault sales representative to set up billing."
+    "message": "Contact your JAM IT & Design sales representative to set up billing."
   },
   "joinOrganization": {
     "message": "நிறுவனத்தில் சேரவும்"
@@ -8288,7 +8288,7 @@
     "message": "நீங்கள் எதையும் தேர்ந்தெடுக்கவில்லை."
   },
   "receiveMarketingEmails": {
-    "message": "JAM Vault-இன் புதுப்பிப்புகளை உங்கள் இன்பாக்ஸில் பெறவும்."
+    "message": "JAM IT & Design-இன் புதுப்பிப்புகளை உங்கள் இன்பாக்ஸில் பெறவும்."
   },
   "subscribe": {
     "message": "சந்தா செலுத்து"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault ரகசியங்கள் மேலாளர்"
   },
   "moreProductsFromBitwarden": {
-    "message": "JAM Vault-னிடமிருந்து மேலும் தயாரிப்புகள்"
+    "message": "JAM IT & Design-னிடமிருந்து மேலும் தயாரிப்புகள்"
   },
   "requestAccessToSecretsManager": {
     "message": "ரகசியங்கள் மேலாளருக்கான அணுகலைக் கோரவும்"
@@ -13014,7 +13014,7 @@
     "message": "கூடுதல் அமைப்புகள்"
   },
   "moreFromBitwarden": {
-    "message": "JAM Vault-இலிருந்து மேலும்"
+    "message": "JAM IT & Design-இலிருந்து மேலும்"
   },
   "switchProducts": {
     "message": "தயாரிப்புகளை மாற்று"
@@ -14977,11 +14977,11 @@
     "description": "This represents the beginning of a sentence, broken up to include links. The full sentence will be 'Configure SCIM (System for Cross-domain Identity Management) to automatically provision users and groups to JAM Vault using the implementation guide for your Identity Provider"
   },
   "scimIntegrationDescEnd": {
-    "message": "(குறுக்கு-டொமைன் அடையாள மேலாண்மை அமைப்பு) உங்கள் அடையாள வழங்குநருக்கான செயல்படுத்தல் வழிகாட்டியைப் பயன்படுத்தி பிட்வார்டனுக்கு பயனர்களையும் குழுக்களையும் தானாகவே வழங்க.",
+    "message": "(குறுக்கு-டொமைன் அடையாள மேலாண்மை அமைப்பு) உங்கள் அடையாள வழங்குநருக்கான செயல்படுத்தல் வழிகாட்டியைப் பயன்படுத்தி JAM Vault-க்கு பயனர்களையும் குழுக்களையும் தானாகவே வழங்க.",
     "description": "This represents the end of a sentence, broken up to include links. The full sentence will be 'Configure SCIM (System for Cross-domain Identity Management) to automatically provision users and groups to JAM Vault using the implementation guide for your Identity Provider"
   },
   "bwdc": {
-    "message": "பிட்வார்டன் டைரக்டரி இணைப்பான்"
+    "message": "JAM Vault டைரக்டரி இணைப்பான்"
   },
   "bwdcDesc": {
     "message": "உங்கள் அடையாள வழங்குநருக்கான செயல்முறை வழிகாட்டியைப் பயன்படுத்தி பயனர்களையும் குழுக்களையும் தானாகவே வழங்குவதற்கு JAM Vault Directory Connector-ஐக் கட்டமைக்கவும்."

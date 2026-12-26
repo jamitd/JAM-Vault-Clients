@@ -5914,13 +5914,13 @@
     "message": "Your trial includes Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -7709,7 +7709,7 @@
     "message": "לחץ כאן כדי להוסיף שיטת תשלום."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contact your JAM Vault sales representative to set up billing."
+    "message": "Contact your JAM IT & Design sales representative to set up billing."
   },
   "joinOrganization": {
     "message": "הצטרף לארגון"
@@ -8288,7 +8288,7 @@
     "message": "לא בחרת כלום."
   },
   "receiveMarketingEmails": {
-    "message": "Receive updates from JAM Vault in your inbox."
+    "message": "Receive updates from JAM IT & Design in your inbox."
   },
   "subscribe": {
     "message": "הרשמה למינוי"
@@ -10076,7 +10076,7 @@
     "message": "מנהל הסודות של JAM Vault"
   },
   "moreProductsFromBitwarden": {
-    "message": "עוד מוצרים מאת JAM Vault"
+    "message": "עוד מוצרים מאת JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "בקש גישה אל מנהל הסודות"
@@ -13014,7 +13014,7 @@
     "message": "הגדרות נוספות"
   },
   "moreFromBitwarden": {
-    "message": "עוד מאת JAM Vault"
+    "message": "עוד מאת JAM IT & Design"
   },
   "switchProducts": {
     "message": "החלף מוצרים"

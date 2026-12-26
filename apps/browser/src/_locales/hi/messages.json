@@ -3,10 +3,10 @@
     "message": "JAM Vault"
   },
   "appLogoLabel": {
-    "message": "बिटवार्डन लोगो"
+    "message": "JAM Vault लोगो"
   },
   "extName": {
-    "message": "बिटवार्डन पासवर्ड मैनेजर",
+    "message": "JAM Vault पासवर्ड मैनेजर",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
@@ -33,7 +33,7 @@
     "message": "Create your account or log in"
   },
   "newToBitwarden": {
-    "message": "बिटवार्डन का परिचय"
+    "message": "JAM Vault का परिचय"
   },
   "logInWithPasskey": {
     "message": "पासकी से लॉग इन करें"
@@ -359,13 +359,13 @@
     "message": "Log Out"
   },
   "aboutBitwarden": {
-    "message": "बिटवार्डन का परिचय"
+    "message": "JAM Vault का परिचय"
   },
   "about": {
     "message": "जानकारी"
   },
   "moreFromBitwarden": {
-    "message": "JAM Vault से और"
+    "message": "JAM IT & Design से और"
   },
   "continueToBitwardenDotCom": {
     "message": "jamitd.co.uk पर जारी रखें?"
@@ -395,7 +395,7 @@
     "message": "मुफ्त JAM Vault Families"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "आप फ्री बिटवर्डन फैमिलीज़ के लिए एलिजिबल हैं। इस ऑफर को आज ही वेब ऐप में रिडीम करें।"
+    "message": "आप फ्री JAM Vault फैमिलीज़ के लिए एलिजिबल हैं। इस ऑफर को आज ही वेब ऐप में रिडीम करें।"
   },
   "version": {
     "message": "संस्करण"
@@ -475,13 +475,13 @@
     "message": "Help & Feedback"
   },
   "helpCenter": {
-    "message": "बिटवॉर्डेन सहायता केंद्र"
+    "message": "JAM Vault सहायता केंद्र"
   },
   "communityForums": {
     "message": "JAM Vault सामुदायिक मंचों का अन्वेषण करें"
   },
   "contactSupport": {
-    "message": "बिटवॉर्डेन सहायता से संपर्क करें"
+    "message": "JAM Vault सहायता से संपर्क करें"
   },
   "sync": {
     "message": "सिंक"
@@ -1209,7 +1209,7 @@
     "message": "Two-step login makes your account more secure by requiring you to enter a security code from an authenticator app whenever you log in. Two-step login can be enabled on the jamitd.co.uk web vault. Do you want to visit the website now?"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "बिटवर्डन वेब ऐप में दो-चरणीय लॉगिन सेट करके अपने खाते को अधिक सुरक्षित बनाएं।"
+    "message": "JAM Vault वेब ऐप में दो-चरणीय लॉगिन सेट करके अपने खाते को अधिक सुरक्षित बनाएं।"
   },
   "twoStepLoginConfirmationTitle": {
     "message": "वेब ऐप पर जाएं?"
@@ -1506,7 +1506,7 @@
     "message": "नई पासकी सहेजने के लिए कहें या अपनी तिजोरी में संग्रहीत पासकी से लॉग इन करें। सभी लॉग इन किए गए खातों पर लागू होता है।"
   },
   "notificationChangeDesc": {
-    "message": "क्या आप बिटवर्डन में इस पासवर्ड को अपडेट करना चाहते हैं?"
+    "message": "क्या आप JAM Vault में इस पासवर्ड को अपडेट करना चाहते हैं?"
   },
   "notificationChangeSave": {
     "message": "Yes, Update Now"
@@ -1849,7 +1849,7 @@
     "message": "यह आपके खाते की एन्क्रिप्शन कुंजी का उपयोग करके आपके डेटा को एन्क्रिप्ट करता है।यदि आप कभी भी अपने खाते की एन्क्रिप्शन कुंजी को खोते हैं तो आपको फिर से निर्यात करना चाहिए क्योंकि आप इस निर्यात फ़ाइल को डिक्रिप्ट करने में सक्षम नहीं होंगे।"
   },
   "encExportAccountWarningDesc": {
-    "message": "खाता एन्क्रिप्शन कुंजी प्रत्येक बिटवर्डन उपयोगकर्ता खाते के लिए अद्वितीय हैं, इसलिए आप एन्क्रिप्टेड निर्यात को किसी अन्य खाते में आयात नहीं कर सकते हैं।"
+    "message": "खाता एन्क्रिप्शन कुंजी प्रत्येक JAM Vault उपयोगकर्ता खाते के लिए अद्वितीय हैं, इसलिए आप एन्क्रिप्टेड निर्यात को किसी अन्य खाते में आयात नहीं कर सकते हैं।"
   },
   "exportMasterPassword": {
     "message": "अपने वॉल्ट डेटा को निर्यात करने के लिए अपना मास्टर पासवर्ड दर्ज करें।"
@@ -3281,7 +3281,7 @@
     "message": "Weak Master Password"
   },
   "weakMasterPasswordDesc": {
-    "message": "आपके द्वारा चुना गया मास्टर पासवर्ड कमजोर है। आपको अपने बिटवर्डन खाते की ठीक से सुरक्षा के लिए एक मजबूत मास्टर पासवर्ड (या पासवाफ्रेज़) का उपयोग करना चाहिए।क्या आप सुनिश्चित हैं कि आप इस मास्टर पासवर्ड का उपयोग करना चाहते हैं?"
+    "message": "आपके द्वारा चुना गया मास्टर पासवर्ड कमजोर है। आपको अपने JAM Vault खाते की ठीक से सुरक्षा के लिए एक मजबूत मास्टर पासवर्ड (या पासवाफ्रेज़) का उपयोग करना चाहिए।क्या आप सुनिश्चित हैं कि आप इस मास्टर पासवर्ड का उपयोग करना चाहते हैं?"
   },
   "rotateAccountEncKey": {
     "message": "मेरे खाते की एन्क्रिप्शन कुंजी भी रोटेट करें"
@@ -3321,7 +3321,7 @@
     "message": "पिन सेट करें"
   },
   "setYourPinCode": {
-    "message": "बिटवर्डन को अनलॉक करने के लिए अपना पिन कोड सेट करें यदि आप कभी भी आवेदन से पूरी तरह लॉग आउट करते हैं तो आपकी पिन सेटिंग्स रीसेट हो जाएंगी।"
+    "message": "JAM Vault को अनलॉक करने के लिए अपना पिन कोड सेट करें यदि आप कभी भी आवेदन से पूरी तरह लॉग आउट करते हैं तो आपकी पिन सेटिंग्स रीसेट हो जाएंगी।"
   },
   "setPinCode": {
     "message": "आप इस PIN का उपयोग JAM Vault को अनलॉक करने के लिए कर सकते हैं। यदि आप कभी ऐप से पूरी तरह लॉग आउट करते हैं तो आपका PIN रीसेट हो जाएगा।"
@@ -3526,7 +3526,7 @@
     "message": "आपका नया मास्टर पासवर्ड पॉलिसी आवश्यकताओं को पूरा नहीं करता है।"
   },
   "receiveMarketingEmails": {
-    "message": "अपने इनबॉक्स में JAM Vault से अपडेट प्राप्त करें।"
+    "message": "अपने इनबॉक्स में JAM IT & Design से अपडेट प्राप्त करें।"
   },
   "unsubscribe": {
     "message": "सदस्यता समाप्त करें"
@@ -3571,13 +3571,13 @@
     "message": "ब्राउज़र एकीकरण सक्षम नहीं है"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "ब्राउज़र एकीकरण बिटवर्डन डेस्कटॉप एप्लिकेशन में सक्षम नहीं है।कृपया इसे डेस्कटॉप एप्लिकेशन के भीतर सेटिंग्स में सक्षम करें।"
+    "message": "ब्राउज़र एकीकरण JAM Vault डेस्कटॉप एप्लिकेशन में सक्षम नहीं है।कृपया इसे डेस्कटॉप एप्लिकेशन के भीतर सेटिंग्स में सक्षम करें।"
   },
   "startDesktopTitle": {
-    "message": "बिटवर्डन डेस्कटॉप एप्लिकेशन शुरू करें"
+    "message": "JAM Vault डेस्कटॉप एप्लिकेशन शुरू करें"
   },
   "startDesktopDesc": {
-    "message": "इस फ़ंक्शन का उपयोग करने से पहले बिटवर्डन डेस्कटॉप एप्लिकेशन को शुरू करने की आवश्यकता है।"
+    "message": "इस फ़ंक्शन का उपयोग करने से पहले JAM Vault डेस्कटॉप एप्लिकेशन को शुरू करने की आवश्यकता है।"
   },
   "errorEnableBiometricTitle": {
     "message": "बॉयोमीट्रिक्स सक्षम करने में असमर्थ"
@@ -3674,7 +3674,7 @@
     "message": "बहिष्कृत डोमेन"
   },
   "excludedDomainsDesc": {
-    "message": "बिटवर्डन इन डोमेन के लिए लॉगिन विवरण सहेजने के लिए नहीं कहेगा।परिवर्तनों को प्रभावी बनाने के लिए आपको पृष्ठ को ताज़ा करना होगा |"
+    "message": "JAM Vault इन डोमेन के लिए लॉगिन विवरण सहेजने के लिए नहीं कहेगा।परिवर्तनों को प्रभावी बनाने के लिए आपको पृष्ठ को ताज़ा करना होगा |"
   },
   "blockedDomainsDesc": {
     "message": "इन वेबसाइटों के लिए ऑटोफ़िल और अन्य संबंधित सुविधाएँ प्रदान नहीं की जाएंगी। परिवर्तन प्रभावी होने के लिए आपको पेज रीफ़्रेश करना होगा।"
@@ -3813,7 +3813,7 @@
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "उत्पन्न पासवर्ड प्रदर्शित करने वाले बिटवर्डन स्वतः भरण मेनू का चित्रण।"
+    "message": "उत्पन्न पासवर्ड प्रदर्शित करने वाले JAM Vault स्वतः भरण मेनू का चित्रण।"
   },
   "updateInBitwarden": {
     "message": "JAM Vault में अपडेट करें"
@@ -3823,7 +3823,7 @@
     "description": "Description of the update in JAM Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "उपयोगकर्ता को लॉगिन अपडेट करने के लिए प्रेरित करने वाली बिटवर्डन की अधिसूचना का चित्रण।"
+    "message": "उपयोगकर्ता को लॉगिन अपडेट करने के लिए प्रेरित करने वाली JAM Vault की अधिसूचना का चित्रण।"
   },
   "turnOnAutofill": {
     "message": "ऑटोफ़िल चालू करें"

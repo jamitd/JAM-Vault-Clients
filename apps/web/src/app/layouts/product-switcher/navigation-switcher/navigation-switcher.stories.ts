@@ -170,7 +170,7 @@ const mockCoachmarkService: Partial<CoachmarkService> = {
 class StoryContentComponent {}
 
 const translations: Record<string, string> = {
-  moreFromBitwarden: "More from JAM Vault",
+  moreFromBitwarden: "More from JAM IT & Design",
   getSecretsManager: "Get Secrets Manager",
   secureYourInfrastructure: "Secure your infrastructure",
   switchProducts: "Switch products",

@@ -5914,13 +5914,13 @@
     "message": "Your trial includes Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -7709,7 +7709,7 @@
     "message": "Nhấp vào đây để thêm phương thức thanh toán."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contact your JAM Vault sales representative to set up billing."
+    "message": "Contact your JAM IT & Design sales representative to set up billing."
   },
   "joinOrganization": {
     "message": "Tham gia tổ chức"
@@ -8288,7 +8288,7 @@
     "message": "Bạn chưa chọn gì."
   },
   "receiveMarketingEmails": {
-    "message": "Nhận các bản cập nhật từ JAM Vault trong hộp thư đến của bạn."
+    "message": "Nhận các bản cập nhật từ JAM IT & Design trong hộp thư đến của bạn."
   },
   "subscribe": {
     "message": "Đăng ký"
@@ -10076,7 +10076,7 @@
     "message": "Trình quản lý bí mật JAM Vault"
   },
   "moreProductsFromBitwarden": {
-    "message": "Các sản phẩm khác từ JAM Vault"
+    "message": "Các sản phẩm khác từ JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Yêu cầu quyền truy cập Trình quản lý Bí mật"
@@ -13014,7 +13014,7 @@
     "message": "Cài đặt thêm"
   },
   "moreFromBitwarden": {
-    "message": "Thêm từ JAM Vault"
+    "message": "Thêm từ JAM IT & Design"
   },
   "switchProducts": {
     "message": "Chuyển đổi sản phẩm"

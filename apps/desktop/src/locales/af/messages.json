@@ -2784,7 +2784,7 @@
     "message": "Swak Hoofwagwoord"
   },
   "weakMasterPasswordDesc": {
-    "message": "U gekose hoofwagwoord is swak. U moet ’n sterk hoofwagwoord (of ’n wagfrase) gebruik ten einde u Bitwarde-rekening te beveilig. Is u seker u wil hierdie wagwoord gebruik?"
+    "message": "U gekose hoofwagwoord is swak. U moet ’n sterk hoofwagwoord (of ’n wagfrase) gebruik ten einde u JAM Vault-rekening te beveilig. Is u seker u wil hierdie wagwoord gebruik?"
   },
   "pin": {
     "message": "PIN",
@@ -3122,7 +3122,7 @@
     "message": "Een of meer organisasiebeleide vereis dat die hoofwagwoord aan die volgende vereistes voldoen:"
   },
   "receiveMarketingEmails": {
-    "message": "Ontvang opdaterings van JAM Vault in jou inkassie."
+    "message": "Ontvang opdaterings van JAM IT & Design in jou inkassie."
   },
   "unsubscribe": {
     "message": "Teken uit"

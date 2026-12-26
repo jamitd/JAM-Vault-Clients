@@ -365,7 +365,7 @@
     "message": "JAM Vault жөнүндө"
   },
   "moreFromBitwarden": {
-    "message": "JAM Vault'ден кененирээк"
+    "message": "JAM IT & Design'ден кененирээк"
   },
   "continueToBitwardenDotCom": {
     "message": "jamitd.co.uk'до улантылсынбы?"
@@ -1408,7 +1408,7 @@
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "Bidwarden'де жаңыртылды.",
+    "message": "JAM Vault'де жаңыртылды.",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -3526,7 +3526,7 @@
     "message": "Жаңы башкы сырсөзүңүз саясат талаптарына жооп бербейт."
   },
   "receiveMarketingEmails": {
-    "message": "JAM Vaultден жаңыртууларды кирүү кутучаңызда алыңыз."
+    "message": "JAM IT & Designден жаңыртууларды кирүү кутучаңызда алыңыз."
   },
   "unsubscribe": {
     "message": "Жазылуудан баш тартуу"

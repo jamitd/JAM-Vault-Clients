@@ -5914,13 +5914,13 @@
     "message": "Deneme sürümünüz Privileged Controls'ü içerir."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls, JAM Vault satış ekibi aracılığıyla sunulur ve bu kuruluşa dahil değildir."
+    "message": "Privileged Controls, JAM IT & Design satış ekibi aracılığıyla sunulur ve bu kuruluşa dahil değildir."
   },
   "contactSales": {
     "message": "Satış ekibiyle iletişime geçin"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls, JAM Vault satış ekibi aracılığıyla sunulur. Kuruluşunuza eklemek için satış ekibiyle iletişime geçin."
+    "message": "Privileged Controls, JAM IT & Design satış ekibi aracılığıyla sunulur. Kuruluşunuza eklemek için satış ekibiyle iletişime geçin."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "Privileged Controls yerlerinizi değiştirmek için satış ekibiyle iletişime geçin."
@@ -7709,7 +7709,7 @@
     "message": "Bir ödeme yöntemi eklemek için buraya tıklayın."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Faturalandırmayı ayarlamak için JAM Vault satış temsilcinizle iletişime geçin."
+    "message": "Faturalandırmayı ayarlamak için JAM IT & Design satış temsilcinizle iletişime geçin."
   },
   "joinOrganization": {
     "message": "Kuruluşa katıl"
@@ -8288,7 +8288,7 @@
     "message": "Hiçbir şey seçmediniz."
   },
   "receiveMarketingEmails": {
-    "message": "JAM Vault'dan haberler e-postanıza gelsin."
+    "message": "JAM IT & Design'dan haberler e-postanıza gelsin."
   },
   "subscribe": {
     "message": "Abone ol"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Secrets Manager"
   },
   "moreProductsFromBitwarden": {
-    "message": "Diğer JAM Vault ürünleri"
+    "message": "Diğer JAM IT & Design ürünleri"
   },
   "requestAccessToSecretsManager": {
     "message": "Sır Yöneticisi'ne erişim talep et"
@@ -13014,7 +13014,7 @@
     "message": "Diğer ayarlar"
   },
   "moreFromBitwarden": {
-    "message": "Diğer JAM Vault ürünleri"
+    "message": "Diğer JAM IT & Design ürünleri"
   },
   "switchProducts": {
     "message": "Ürün değiştir"

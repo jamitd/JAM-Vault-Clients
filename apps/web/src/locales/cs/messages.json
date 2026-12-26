@@ -4944,7 +4944,7 @@
     "message": "a "
   },
   "passkeyLoginReportHowToUse": {
-    "message": "jak je používat v Bitwardeu."
+    "message": "jak je používat v JAM Vault."
   },
   "passkeyLoginFound": {
     "message": "Přihlašovací účty, které podporují přístupové klíče"
@@ -5914,13 +5914,13 @@
     "message": "Vaše zkušební verze zahrnuje Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls je dostupný přes prodejní tým JAM Vaultu a není součástí této organizace."
+    "message": "Privileged Controls je dostupný přes prodejní tým JAM IT & Designu a není součástí této organizace."
   },
   "contactSales": {
     "message": "Kontaktovat prodejní tým"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls je dostupný přes prodejní tým JAM Vaultu. Kontaktujte prodejní tým pro jeho přidání do Vaší organizace."
+    "message": "Privileged Controls je dostupný přes prodejní tým JAM IT & Designu. Kontaktujte prodejní tým pro jeho přidání do Vaší organizace."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "Pro změnu počtu uživatelů Provoleged Controls kontaktujte prodejní tým."
@@ -7709,7 +7709,7 @@
     "message": "Klepněte zde pro přidání platební metody."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Obraťte se na svého zástupce pro prodej JAM Vaultu pro nastavení fakturace."
+    "message": "Obraťte se na svého zástupce pro prodej JAM IT & Designu pro nastavení fakturace."
   },
   "joinOrganization": {
     "message": "Přidat se k organizaci"
@@ -8288,7 +8288,7 @@
     "message": "Nevybrali jste žádné položky."
   },
   "receiveMarketingEmails": {
-    "message": "Přijímejte aktualizace od JAM Vaultu do doručené pošty."
+    "message": "Přijímejte aktualizace od JAM IT & Designu do doručené pošty."
   },
   "subscribe": {
     "message": "Předplatné"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Secrets Manager"
   },
   "moreProductsFromBitwarden": {
-    "message": "Více produktů od JAM Vaultu"
+    "message": "Více produktů od JAM IT & Designu"
   },
   "requestAccessToSecretsManager": {
     "message": "Požádat o přístup do Secrets Manager"
@@ -13014,7 +13014,7 @@
     "message": "Další nastavení"
   },
   "moreFromBitwarden": {
-    "message": "Více od JAM Vaultu"
+    "message": "Více od JAM IT & Designu"
   },
   "switchProducts": {
     "message": "Přepnout produkty"

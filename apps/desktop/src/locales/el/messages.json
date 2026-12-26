@@ -2553,7 +2553,7 @@
     "description": "Bring all windows to front (foreground)"
   },
   "aboutBitwarden": {
-    "message": "Σχετικά με Birwarden"
+    "message": "Σχετικά με JAM Vault"
   },
   "services": {
     "message": "Υπηρεσίες"
@@ -3122,7 +3122,7 @@
     "message": "Μία ή περισσότερες πολιτικές οργανισμού απαιτούν το κύριο συνθηματικό να πληροί τις ακόλουθες απαιτήσεις:"
   },
   "receiveMarketingEmails": {
-    "message": "Λάβετε ενημερώσεις από το JAM Vault στα εισερχόμενά σας."
+    "message": "Λάβετε ενημερώσεις από το JAM IT & Design στα εισερχόμενά σας."
   },
   "unsubscribe": {
     "message": "Ακύρωση συνδρομής"

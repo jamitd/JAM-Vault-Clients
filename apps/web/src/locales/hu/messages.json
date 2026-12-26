@@ -5914,13 +5914,13 @@
     "message": "Your trial includes Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -7709,7 +7709,7 @@
     "message": "Kattintás ide egy fizetési mód hozzáadásához."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "A számlázás beállításához lépjünk kapcsolatba JAM Vault értékesítési képviselőjével."
+    "message": "A számlázás beállításához lépjünk kapcsolatba JAM IT & Design értékesítési képviselőjével."
   },
   "joinOrganization": {
     "message": "Csatlakozás szervezethez"
@@ -8288,7 +8288,7 @@
     "message": "Nincs kiválasztva semmi."
   },
   "receiveMarketingEmails": {
-    "message": "Frissítések fogadása a JAM Vaulttől a postaládában."
+    "message": "Frissítések fogadása a JAM IT & Designtől a postaládában."
   },
   "subscribe": {
     "message": "Feliratkozás"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Secrets Manager"
   },
   "moreProductsFromBitwarden": {
-    "message": "További JAM Vault termékek"
+    "message": "További JAM IT & Design termékek"
   },
   "requestAccessToSecretsManager": {
     "message": "Igényelj hozzáférést a Secrets Managerhez"
@@ -13014,7 +13014,7 @@
     "message": "További beállítások"
   },
   "moreFromBitwarden": {
-    "message": "További infó a JAM Vaultről"
+    "message": "További infó a JAM IT & Designről"
   },
   "switchProducts": {
     "message": "Termékváltás"
@@ -16216,7 +16216,7 @@
     "message": "Valami hiba történt."
   },
   "openingExtensionError": {
-    "message": "Probléma merült fel a Bitward böngésző bővítmény megnyitásakor. Kattintsunk a gombra a megnyitáshoz."
+    "message": "Probléma merült fel a JAM Vault böngésző bővítmény megnyitásakor. Kattintsunk a gombra a megnyitáshoz."
   },
   "openExtension": {
     "message": "Bővítmény megnyitása"

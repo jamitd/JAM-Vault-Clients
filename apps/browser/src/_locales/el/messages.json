@@ -365,7 +365,7 @@
     "message": "Πληροφορίες"
   },
   "moreFromBitwarden": {
-    "message": "Περισσότερα από το JAM Vault"
+    "message": "Περισσότερα από το JAM IT & Design"
   },
   "continueToBitwardenDotCom": {
     "message": "Συνέχεια στο jamitd.co.uk;"
@@ -3526,7 +3526,7 @@
     "message": "Ο νέος κύριος κωδικός πρόσβασης δεν πληροί τις απαιτήσεις της πολιτικής."
   },
   "receiveMarketingEmails": {
-    "message": "Λάβετε ενημερώσεις από το JAM Vault στα εισερχόμενά σας."
+    "message": "Λάβετε ενημερώσεις από το JAM IT & Design στα εισερχόμενά σας."
   },
   "unsubscribe": {
     "message": "Ακύρωση συνδρομής"
@@ -5413,7 +5413,7 @@
     "message": "Άνοιγμα επέκτασης"
   },
   "openingExtensionToolbarErrorPart1": {
-    "message": "Παρουσιάστηκε πρόβλημα κατά το άνοιγμα της επέκτασης προγράμματος περιήγησης JAM Vault. Ανοίξτε το εικονίδιο του JAM Vault ",
+    "message": "Παρουσιάστηκε πρόβλημα κατά το άνοιγμα της επέκτασης προγράμματος περιήγησης JAM Vault. Ανοίξτε το εικονίδιο του JAM Vault",
     "description": "This will be used as part of a larger sentence, broken up to include the JAM Vault icon. The full sentence will read 'We had trouble opening the JAM Vault browser extension. Open the JAM Vault icon [JAM Vault Icon] from the toolbar.'"
   },
   "openingExtensionToolbarErrorPart2": {

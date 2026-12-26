@@ -5914,13 +5914,13 @@
     "message": "Sınaq müddətinizə \"İmtiyazlı Nəzarət\" daxildir."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "İmtiyazlı Nəzarət, JAM Vault satış komandası vasitəsilə təmin edilə bilər və bu təşkilat paketinə daxil deyil."
+    "message": "İmtiyazlı Nəzarət, JAM IT & Design satış komandası vasitəsilə təmin edilə bilər və bu təşkilat paketinə daxil deyil."
   },
   "contactSales": {
     "message": "Satışla əlaqə"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "İmtiyazlı Nəzarət, JAM Vault satış komandası vasitəsilə təmin edilə bilər. Təşkilatınıza əlavə etmək üçün satış komandası ilə əlaqə saxlayın."
+    "message": "İmtiyazlı Nəzarət, JAM IT & Design satış komandası vasitəsilə təmin edilə bilər. Təşkilatınıza əlavə etmək üçün satış komandası ilə əlaqə saxlayın."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "İmtiyazlı Nəzarət yerlərinizi dəyişdirmək üçün satış komandası ilə əlaqə saxlayın."
@@ -7709,7 +7709,7 @@
     "message": "Ödəniş üsulu əlavə etmək üçün bura klikləyin."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Fakturanı tənzimləmək üçün JAM Vault satış təmsilçinizlə əlaqə saxlayın."
+    "message": "Fakturanı tənzimləmək üçün JAM IT & Design satış təmsilçinizlə əlaqə saxlayın."
   },
   "joinOrganization": {
     "message": "Təşkilata qoşul"
@@ -8288,7 +8288,7 @@
     "message": "Heç nə seçmədiniz."
   },
   "receiveMarketingEmails": {
-    "message": "JAM Vault yenilikləri barədə məktub alın."
+    "message": "JAM IT & Design yenilikləri barədə məktub alın."
   },
   "subscribe": {
     "message": "Abunə ol"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Sirr Meneceri"
   },
   "moreProductsFromBitwarden": {
-    "message": "JAM Vault-dən daha çox məhsul"
+    "message": "JAM IT & Design-dən daha çox məhsul"
   },
   "requestAccessToSecretsManager": {
     "message": "\"Sirr Meneceri\"nə erişim tələb et"
@@ -13014,7 +13014,7 @@
     "message": "Daha çox ayar"
   },
   "moreFromBitwarden": {
-    "message": "\"JAM Vault\"dən daha çoxu"
+    "message": "\"JAM IT & Design\"dən daha çoxu"
   },
   "switchProducts": {
     "message": "Məhsulları dəyişdir"

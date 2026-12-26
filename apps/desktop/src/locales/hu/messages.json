@@ -3122,7 +3122,7 @@
     "message": "Egy vagy több szervezeti rendszabályhoz mesterjelszó szükséges a következő követelmények megfeleléséhez:"
   },
   "receiveMarketingEmails": {
-    "message": "Frissítések fogadása a JAM Vaulttől a postaládában."
+    "message": "Frissítések fogadása a JAM IT & Designtől a postaládában."
   },
   "unsubscribe": {
     "message": "Leiratkozás"
@@ -4094,7 +4094,7 @@
     "message": "A kérelem jóváhagyása után értesítés érkezik."
   },
   "needAnotherOption": {
-    "message": "Az eszközzel történő bejelentkezést a Biwarden mobilalkalmazás beállításaiban kell beállítani. Másik opcióra van szükség?"
+    "message": "Az eszközzel történő bejelentkezést a JAM Vault mobilalkalmazás beállításaiban kell beállítani. Másik opcióra van szükség?"
   },
   "viewAllLogInOptions": {
     "message": "Összes bejelentkezési opció megtekintése"

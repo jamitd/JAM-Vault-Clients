@@ -5914,13 +5914,13 @@
     "message": "Deine Testversion beinhaltet Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls ist über das JAM Vault-Vertriebsteam erhältlich und in dieser Organisation nicht enthalten."
+    "message": "Privileged Controls ist über das JAM IT & Design-Vertriebsteam erhältlich und in dieser Organisation nicht enthalten."
   },
   "contactSales": {
     "message": "Vertrieb kontaktieren"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls ist über das JAM Vault-Vertriebsteam erhältlich. Kontaktiere den Vertrieb, um es zu deiner Organisation hinzuzufügen."
+    "message": "Privileged Controls ist über das JAM IT & Design-Vertriebsteam erhältlich. Kontaktiere den Vertrieb, um es zu deiner Organisation hinzuzufügen."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "Um deine Privileged Controls-Benutzerplätze zu ändern, kontaktiere den Vertrieb."
@@ -7709,7 +7709,7 @@
     "message": "Klick hier, um eine Zahlungsmethode hinzuzufügen."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Wende dich an deinen JAM Vault-Vertriebsmitarbeiter, um die Rechnungsstellung einzurichten."
+    "message": "Wende dich an deinen JAM IT & Design-Vertriebsmitarbeiter, um die Rechnungsstellung einzurichten."
   },
   "joinOrganization": {
     "message": "Organisation beitreten"
@@ -8288,7 +8288,7 @@
     "message": "Sie haben keine Auswahl getroffen."
   },
   "receiveMarketingEmails": {
-    "message": "Erhalte Neuigkeiten von JAM Vault in deinem Posteingang."
+    "message": "Erhalte Neuigkeiten von JAM IT & Design in deinem Posteingang."
   },
   "subscribe": {
     "message": "Abonnieren"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Secrets Manager"
   },
   "moreProductsFromBitwarden": {
-    "message": "Mehr Produkte von JAM Vault"
+    "message": "Mehr Produkte von JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Zugriff auf Secrets Manager anfragen"
@@ -13014,7 +13014,7 @@
     "message": "Weitere Einstellungen"
   },
   "moreFromBitwarden": {
-    "message": "Mehr von JAM Vault"
+    "message": "Mehr von JAM IT & Design"
   },
   "switchProducts": {
     "message": "Produkte wechseln"

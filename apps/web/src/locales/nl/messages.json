@@ -5914,13 +5914,13 @@
     "message": "Je proefperiode bevat Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -7709,7 +7709,7 @@
     "message": "Klik hier voor het toevoegen van een betaalmethode."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Neem contact op met je JAM Vault-verkoopvertegenwoordiger voor het instellen van facturatie."
+    "message": "Neem contact op met je JAM IT & Design-verkoopvertegenwoordiger voor het instellen van facturatie."
   },
   "joinOrganization": {
     "message": "Lid worden van organisatie"
@@ -8288,7 +8288,7 @@
     "message": "Je hebt niets geselecteerd."
   },
   "receiveMarketingEmails": {
-    "message": "Updates van JAM Vault in je inbox ontvangen."
+    "message": "Updates van JAM IT & Design in je inbox ontvangen."
   },
   "subscribe": {
     "message": "Abonneren"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Secrets Manager"
   },
   "moreProductsFromBitwarden": {
-    "message": "Meer producten van JAM Vault"
+    "message": "Meer producten van JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Toegang tot Secrets Manager aanvragen"
@@ -13014,7 +13014,7 @@
     "message": "Meer instellingen"
   },
   "moreFromBitwarden": {
-    "message": "Meer van JAM Vault"
+    "message": "Meer van JAM IT & Design"
   },
   "switchProducts": {
     "message": "Producten wisselen"

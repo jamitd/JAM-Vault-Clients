@@ -1810,7 +1810,7 @@
     "message": "Pašmitināta vide"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Jānorāda sava pašizvietotā Bitward servera pamata URL. Piemērs: https://vault.uznemums.lv"
+    "message": "Jānorāda sava pašizvietotā JAM Vault servera pamata URL. Piemērs: https://vault.uznemums.lv"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Papildu konfigurācijā ir iespējams norādīt URL katram pakalpojumam atsevišķi."
@@ -3122,7 +3122,7 @@
     "message": "Viena vai vairākas organizācijas politikas pieprasa, lai galvenā parole atbilstu šādām prasībām:"
   },
   "receiveMarketingEmails": {
-    "message": "Saņemiet JAM Vault atjauninājumus savā pastkastītē."
+    "message": "Saņemiet JAM IT & Design atjauninājumus savā pastkastītē."
   },
   "unsubscribe": {
     "message": "Atteikt abonēšanu"
@@ -4359,7 +4359,7 @@
     "message": "Kas ir ierīce?"
   },
   "aDeviceIs": {
-    "message": "Ierīce ir atsevišķa uzstādīta Bitwarde lietotne, kurā ir veikta pieteikšanās. Atkārtota uzstādīšana, lietotnes datu vai sīkdatņu notīrīšana var beigties ar ierīces vairākkārtīgu parādīšanos."
+    "message": "Ierīce ir atsevišķa uzstādīta JAM Vault lietotne, kurā ir veikta pieteikšanās. Atkārtota uzstādīšana, lietotnes datu vai sīkdatņu notīrīšana var beigties ar ierīces vairākkārtīgu parādīšanos."
   },
   "deviceListDescriptionTemp": {
     "message": "Jūsu konts bija pieteikts katrā no tālāk norādītajām ierīcēm."

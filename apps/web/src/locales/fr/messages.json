@@ -5914,13 +5914,13 @@
     "message": "Votre période d'essai inclut les Contrôles Privilégiés."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Les Contrôles Privilégiés sont disponibles via l'équipe de vente de JAM Vault et ne sont pas inclus avec cette organisation."
+    "message": "Les Contrôles Privilégiés sont disponibles via l'équipe de vente de JAM IT & Design et ne sont pas inclus avec cette organisation."
   },
   "contactSales": {
     "message": "Contactez l'équipe des ventes"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Les Contrôles Privilégiés sont disponibles via l'équipe de vente de JAM Vault. Contactez l'équipe des ventes pour l'ajouter à votre organisation."
+    "message": "Les Contrôles Privilégiés sont disponibles via l'équipe de vente de JAM IT & Design. Contactez l'équipe des ventes pour l'ajouter à votre organisation."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "Pour changer les places de vos Contrôles Privilégiés, contactez l'équipe des ventes."
@@ -7709,7 +7709,7 @@
     "message": "Cliquer ici pour ajouter une méthode de paiement."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contactez votre représentant commercial JAM Vault pour configurer la facturation."
+    "message": "Contactez votre représentant commercial JAM IT & Design pour configurer la facturation."
   },
   "joinOrganization": {
     "message": "Rejoindre l'organisation"
@@ -8288,7 +8288,7 @@
     "message": "Vous n'avez rien sélectionné."
   },
   "receiveMarketingEmails": {
-    "message": "Recevoir des mises à jour de JAM Vault dans votre messagerie."
+    "message": "Recevoir des mises à jour de JAM IT & Design dans votre messagerie."
   },
   "subscribe": {
     "message": "Abonnez-vous"
@@ -10076,7 +10076,7 @@
     "message": "Secrets Manager de JAM Vault"
   },
   "moreProductsFromBitwarden": {
-    "message": "Plus de produits de JAM Vault"
+    "message": "Plus de produits de JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Demander l'accès au Secrets Manager"
@@ -13014,7 +13014,7 @@
     "message": "Plus de paramètres"
   },
   "moreFromBitwarden": {
-    "message": "Plus de JAM Vault"
+    "message": "Plus de JAM IT & Design"
   },
   "switchProducts": {
     "message": "Changer de Produits"

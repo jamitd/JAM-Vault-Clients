@@ -5914,13 +5914,13 @@
     "message": "Your trial includes Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -7709,7 +7709,7 @@
     "message": "Klikni ovdje za dodavanje načina plaćanja."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contact your JAM Vault sales representative to set up billing."
+    "message": "Contact your JAM IT & Design sales representative to set up billing."
   },
   "joinOrganization": {
     "message": "Pridruži se organizaciji"
@@ -8288,7 +8288,7 @@
     "message": "Ništa nije odabrano."
   },
   "receiveMarketingEmails": {
-    "message": "Receive updates from JAM Vault in your inbox."
+    "message": "Receive updates from JAM IT & Design in your inbox."
   },
   "subscribe": {
     "message": "Pretplati se"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Secrets Manager"
   },
   "moreProductsFromBitwarden": {
-    "message": "Više JAM Vault proizvoda"
+    "message": "Više JAM IT & Design proizvoda"
   },
   "requestAccessToSecretsManager": {
     "message": "Zatraži pristup za Secrets Manager"
@@ -13014,7 +13014,7 @@
     "message": "Više postavki"
   },
   "moreFromBitwarden": {
-    "message": "Više od JAM Vaulta"
+    "message": "Više od JAM IT & Designa"
   },
   "switchProducts": {
     "message": "Zamijeni proizvode"
@@ -15206,7 +15206,7 @@
     "message": "Nastavi postavljanje JAM Vault Secrets Managera"
   },
   "continueSettingUpFreeTrialSecretsManager": {
-    "message": "Nastavi s postavljanjem besplatne probe Btwarden Secrets Managera"
+    "message": "Nastavi s postavljanjem besplatne probe JAM Vault Secrets Managera"
   },
   "enterTeamsOrgInfo": {
     "message": "Unesi podatke za organizaciju Timovi"
@@ -16247,7 +16247,7 @@
     }
   },
   "resellerRenewalWarningMsgV2": {
-    "message": "Tvoja će se pretplata uskoro obnoviti. Za neprekinutu uslugu, kontaktiraj svog davatelja usluga Birwarden za potvrdu obnove prije $RENEWAL_DATE$.",
+    "message": "Tvoja će se pretplata uskoro obnoviti. Za neprekinutu uslugu, kontaktiraj svog davatelja usluga JAM Vault za potvrdu obnove prije $RENEWAL_DATE$.",
     "placeholders": {
       "renewal_date": {
         "content": "$1",

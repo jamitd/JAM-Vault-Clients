@@ -3071,7 +3071,7 @@
     "message": "Ta izvoz šifrira vaše podatke z uporabo ključa za šifriranje. Če boste kdaj zamenjali šifrirni ključ svojega računa, boste morali izvoz narediti ponovno, saj pričujočega izvoza ne boste morali dešifrirati in uvoziti."
   },
   "encExportAccountWarningDesc": {
-    "message": "Šifrirni ključ je vezan na posamezen Bitwardnov račun, zato šifriranega izvoza ne boste mogli uvoziti v drug račun."
+    "message": "Šifrirni ključ je vezan na posamezen JAM Vault račun, zato šifriranega izvoza ne boste mogli uvoziti v drug račun."
   },
   "exportNoun": {
     "message": "Export",
@@ -3257,10 +3257,10 @@
     "message": "This KeePass database is too large to import."
   },
   "accountRestrictedOptionDescription": {
-    "message": "Za šifriranje izvoženih podatkov se uporabi ključ za šifriranje računa, ki je izpeljan iz vašega uporabniškega imena in glavnega gesla. Na ta način lahko izvožene podatke uvozi le isti Bitwardnov račun."
+    "message": "Za šifriranje izvoženih podatkov se uporabi ključ za šifriranje računa, ki je izpeljan iz vašega uporabniškega imena in glavnega gesla. Na ta način lahko izvožene podatke uvozi le isti JAM Vault račun."
   },
   "passwordProtectedOptionDescription": {
-    "message": "Nastavite geslo za šifriranje izhodne datoteke. Na ta način bo podatke s pomočjo tega gesla mogoče uvoziti v katerikoli Bitwardnov račun."
+    "message": "Nastavite geslo za šifriranje izhodne datoteke. Na ta način bo podatke s pomočjo tega gesla mogoče uvoziti v katerikoli JAM Vault račun."
   },
   "exportTypeHeading": {
     "message": "Vrsta izvoza"
@@ -5914,13 +5914,13 @@
     "message": "Your trial includes Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -7709,7 +7709,7 @@
     "message": "Click here to add a payment method."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contact your JAM Vault sales representative to set up billing."
+    "message": "Contact your JAM IT & Design sales representative to set up billing."
   },
   "joinOrganization": {
     "message": "Join organization"
@@ -8288,7 +8288,7 @@
     "message": "You have not selected anything."
   },
   "receiveMarketingEmails": {
-    "message": "Receive updates from JAM Vault in your inbox."
+    "message": "Receive updates from JAM IT & Design in your inbox."
   },
   "subscribe": {
     "message": "Subscribe"
@@ -10010,7 +10010,7 @@
     "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendAccessTaglineProductDesc": {
-    "message": "Bitwardnove pošiljke se uporabljajo za pošiljanje občutljivih začasnih informacij drugim na enostaven in varen način.",
+    "message": "JAM Vault pošiljke se uporabljajo za pošiljanje občutljivih začasnih informacij drugim na enostaven in varen način.",
     "description": "'Send' is a noun and the name of a feature called 'JAM Vault Send'. It should not be translated."
   },
   "sendAccessTaglineLearnMore": {
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Secrets Manager"
   },
   "moreProductsFromBitwarden": {
-    "message": "More products from JAM Vault"
+    "message": "More products from JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Request access to Secrets Manager"
@@ -13014,7 +13014,7 @@
     "message": "More settings"
   },
   "moreFromBitwarden": {
-    "message": "More from JAM Vault"
+    "message": "More from JAM IT & Design"
   },
   "switchProducts": {
     "message": "Switch products"

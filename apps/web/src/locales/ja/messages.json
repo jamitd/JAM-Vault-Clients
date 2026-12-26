@@ -5914,13 +5914,13 @@
     "message": "Your trial includes Privileged Controls."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team and isn't included with this organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team and isn't included with this organization."
   },
   "contactSales": {
     "message": "Contact sales"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privileged Controls is available through the JAM Vault sales team. Contact sales to add it to your organization."
+    "message": "Privileged Controls is available through the JAM IT & Design sales team. Contact sales to add it to your organization."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "To change your Privileged Controls seats, contact sales."
@@ -7709,7 +7709,7 @@
     "message": "支払い方法を追加するにはここをクリックしてください。"
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Contact your JAM Vault sales representative to set up billing."
+    "message": "Contact your JAM IT & Design sales representative to set up billing."
   },
   "joinOrganization": {
     "message": "組織に参加"
@@ -8288,7 +8288,7 @@
     "message": "何も選択されていません。"
   },
   "receiveMarketingEmails": {
-    "message": "Receive updates from JAM Vault in your inbox."
+    "message": "Receive updates from JAM IT & Design in your inbox."
   },
   "subscribe": {
     "message": "登録"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault シークレットマネージャー"
   },
   "moreProductsFromBitwarden": {
-    "message": "JAM Vault の他の製品"
+    "message": "JAM IT & Design の他の製品"
   },
   "requestAccessToSecretsManager": {
     "message": "シークレットマネージャーへのアクセスを要求する"
@@ -13014,7 +13014,7 @@
     "message": "More settings"
   },
   "moreFromBitwarden": {
-    "message": "JAM Vault の詳細"
+    "message": "JAM IT & Design の詳細"
   },
   "switchProducts": {
     "message": "プロダクトの切り替え"

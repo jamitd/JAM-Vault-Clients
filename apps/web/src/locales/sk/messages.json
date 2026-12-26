@@ -5914,13 +5914,13 @@
     "message": "Vaša skúšobná doba zahŕňa Privilegované Nastavenia."
   },
   "trialPrivilegedControlsThroughSales": {
-    "message": "Privilegované Nastavenia sú dostupné prostredníctvom obchodného tímu JAM Vault a nie je zahrnuté do tejto organizácie."
+    "message": "Privilegované Nastavenia sú dostupné prostredníctvom obchodného tímu JAM IT & Design a nie je zahrnuté do tejto organizácie."
   },
   "contactSales": {
     "message": "Kontaktovať obchodné oddelenie"
   },
   "privilegedControlsAddThroughSales": {
-    "message": "Privilegované Nastavenia sú dostupné prostredníctvom obchodného tímu JAM Vault. Kontaktujte obchodné oddelenie pre pridanie do vašej organizácie."
+    "message": "Privilegované Nastavenia sú dostupné prostredníctvom obchodného tímu JAM IT & Design. Kontaktujte obchodné oddelenie pre pridanie do vašej organizácie."
   },
   "privilegedControlsChangeThroughSales": {
     "message": "Pre zmenu sedení pre Privilegované Nastavenia kontaktujte obchodné oddelenie."
@@ -7709,7 +7709,7 @@
     "message": "Kliknutím tu pridajte platobnú metódu."
   },
   "freeTrialSalesAssistedContactRep": {
-    "message": "Pre nastavenie zúčtovania, kontaktujte vášho obchodného zástupcu JAM Vault."
+    "message": "Pre nastavenie zúčtovania, kontaktujte vášho obchodného zástupcu JAM IT & Design."
   },
   "joinOrganization": {
     "message": "Pripojte sa k organizácii"
@@ -8288,7 +8288,7 @@
     "message": "Nič ste nevybrali."
   },
   "receiveMarketingEmails": {
-    "message": "Dostávať aktualizácie od JAM Vaultu do e-mailovej schránky."
+    "message": "Dostávať aktualizácie od JAM IT & Designu do e-mailovej schránky."
   },
   "subscribe": {
     "message": "Predplatiť si"
@@ -10076,7 +10076,7 @@
     "message": "JAM Vault Secrets Manager"
   },
   "moreProductsFromBitwarden": {
-    "message": "Viac produktov od spoločnosti JAM Vault"
+    "message": "Viac produktov od spoločnosti JAM IT & Design"
   },
   "requestAccessToSecretsManager": {
     "message": "Požiadať o prístup k Secrets Manager"
@@ -13014,7 +13014,7 @@
     "message": "Ďalšie nastavenia"
   },
   "moreFromBitwarden": {
-    "message": "Viac od spoločnosti JAM Vault"
+    "message": "Viac od spoločnosti JAM IT & Design"
   },
   "switchProducts": {
     "message": "Prepnúť produkty"
@@ -21024,7 +21024,7 @@
     "message": "Obnova je pozastavená, takže tieto prístupové údaje nebudú obnovené podľa rozvrhu alebo keď skončí niekoho prístup."
   },
   "pamRotationDetailCalloutRetrying": {
-    "message": "Prvý pokus zlyhal, takže Bytwarden to skúša znova. Nie je nutný žiadny zásah pokiaľ nezlyhajú všetky pokusy."
+    "message": "Prvý pokus zlyhal, takže JAM Vault to skúša znova. Nie je nutný žiadny zásah pokiaľ nezlyhajú všetky pokusy."
   },
   "pamRotationDetailCalloutNoConnector": {
     "message": "Tento cieľový systém nemá žiadne prepojenie prístupu, takže tieto prístupové údaje nemôžu byť obnovené."

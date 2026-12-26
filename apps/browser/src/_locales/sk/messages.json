@@ -365,7 +365,7 @@
     "message": "O aplikácii"
   },
   "moreFromBitwarden": {
-    "message": "Viac od spoločnosti JAM Vault"
+    "message": "Viac od spoločnosti JAM IT & Design"
   },
   "continueToBitwardenDotCom": {
     "message": "Pokračovať na jamitd.co.uk?"
@@ -3526,7 +3526,7 @@
     "message": "Vaše nové heslo nespĺňa pravidlá."
   },
   "receiveMarketingEmails": {
-    "message": "Dostávať aktualizácie od JAM Vaultu do e-mailovej schránky."
+    "message": "Dostávať aktualizácie od JAM IT & Designu do e-mailovej schránky."
   },
   "unsubscribe": {
     "message": "Odhlásiť sa z odberu"
@@ -5413,7 +5413,7 @@
     "message": "Otvoriť rozšírenie"
   },
   "openingExtensionToolbarErrorPart1": {
-    "message": "Mali sme problémy s otvorením rozšírenia JAM Vault pre prehliadač. Otvorte ikonu JAM Vault ",
+    "message": "Mali sme problémy s otvorením rozšírenia JAM Vault pre prehliadač. Otvorte ikonu JAM Vault",
     "description": "This will be used as part of a larger sentence, broken up to include the JAM Vault icon. The full sentence will read 'We had trouble opening the JAM Vault browser extension. Open the JAM Vault icon [JAM Vault Icon] from the toolbar.'"
   },
   "openingExtensionToolbarErrorPart2": {
