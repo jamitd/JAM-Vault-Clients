@@ -28,6 +28,7 @@ describe("ServerConfigData", () => {
           suppressOnboardingInterstitials: false,
           disableEmailVerification: false,
           disableOpenInviteLinkEmailVerification: false,
+          enableMicrosoftSso: false,
         },
         environment: {
           cloudRegion: Region.EU,

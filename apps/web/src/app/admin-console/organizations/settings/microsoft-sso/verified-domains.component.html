@@ -1,0 +1,83 @@
+@for (domain of domains(); track domain.id) {
+  <div class="tw-mb-4 tw-rounded-lg tw-border tw-border-solid tw-border-secondary-300 tw-p-4">
+    <div class="tw-flex tw-items-center tw-gap-2">
+      <span bitTypography="body1" class="tw-min-w-0 tw-break-all tw-font-medium">{{
+        domain.domainName
+      }}</span>
+      @if (domain.verifiedDate) {
+        <span bitBadge variant="success">{{ "verified" | i18n }}</span>
+      } @else {
+        <span bitBadge variant="warning">{{ "domainStatusPending" | i18n }}</span>
+      }
+      <div class="tw-ml-auto tw-flex tw-shrink-0 tw-items-center tw-gap-2">
+        @if (!domain.verifiedDate) {
+          <button
+            type="button"
+            bitButton
+            buttonType="secondary"
+            size="small"
+            [id]="'verified-domains_button_verify-' + domain.id"
+            [attr.aria-label]="'verifyDomainLabel' | i18n: domain.domainName"
+            [bitAction]="verify(domain)"
+          >
+            {{ "verifyDomain" | i18n }}
+          </button>
+        }
+        <button
+          type="button"
+          bitIconButton="bwi-trash"
+          buttonType="dangerGhost"
+          size="small"
+          [id]="'verified-domains_button_remove-' + domain.id"
+          [label]="'removeDomainLabel' | i18n: domain.domainName"
+          [bitAction]="remove(domain)"
+        ></button>
+      </div>
+    </div>
+    @if (!domain.verifiedDate) {
+      <p bitTypography="body2" class="tw-mt-3">{{ "microsoftSsoDomainDnsHint" | i18n }}</p>
+      <bit-form-field disableMargin>
+        <bit-label>{{ "dnsTxtRecord" | i18n }}</bit-label>
+        <input
+          bitInput
+          readonly
+          [id]="'verified-domains_input_txt-' + domain.id"
+          [value]="domain.txt"
+        />
+        <button
+          type="button"
+          bitSuffix
+          bitIconButton="bwi-clone"
+          [id]="'verified-domains_button_copy-' + domain.id"
+          [label]="'copyDnsTxtRecord' | i18n"
+          [appCopyClick]="domain.txt"
+          [valueLabel]="'dnsTxtRecord' | i18n"
+          showToast
+        ></button>
+      </bit-form-field>
+    }
+  </div>
+}
+
+<form [formGroup]="formGroup" [bitSubmit]="add">
+  <bit-form-field>
+    <bit-label>{{ "domainName" | i18n }}</bit-label>
+    <input
+      bitInput
+      type="text"
+      id="verified-domains_input_domain-name"
+      formControlName="domainName"
+      autocomplete="off"
+      [spellcheck]="false"
+    />
+  </bit-form-field>
+  <button
+    type="submit"
+    bitButton
+    bitFormButton
+    buttonType="secondary"
+    id="verified-domains_button_add"
+  >
+    {{ "addDomain" | i18n }}
+  </button>
+</form>

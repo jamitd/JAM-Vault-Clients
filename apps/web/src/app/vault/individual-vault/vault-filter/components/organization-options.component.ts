@@ -35,12 +35,11 @@ import {
 } from "@bitwarden/vault";
 
 import { AccountRecoveryEnrollmentService } from "../../../../admin-console/organizations/members/services/account-recovery-enrollment/account-recovery-enrollment.service";
-import { LinkSsoService } from "../../../../auth/core/services";
 
 type MenuState = {
   organization: Organization;
   allowEnrollmentChanges: boolean;
-  showSso: boolean;
+  showUnlinkSso: boolean;
   showLeave: boolean;
 };
 
@@ -70,7 +69,6 @@ export class OrganizationOptionsComponent {
   private readonly toastService = inject(ToastService);
   private readonly organizationService = inject(OrganizationService);
   private readonly accountService = inject(AccountService);
-  private readonly linkSsoService = inject(LinkSsoService);
   private readonly ssoLoginService = inject(SsoLoginServiceAbstraction);
   private readonly router = inject(Router);
   private readonly vaultBaseRoute = inject(VAULT_BASE_ROUTE);
@@ -113,7 +111,8 @@ export class OrganizationOptionsComponent {
         return {
           organization,
           allowEnrollmentChanges: this.allowEnrollmentChanges(organization, resetPasswordPolicy),
-          showSso: !!(organization.useSso && organization.identifier),
+          // Linking happens by itself the first time someone signs in with Microsoft.
+          showUnlinkSso: organization.useSso && organization.ssoBound,
           // A user can leave an organization if they are NOT a managed user and they are NOT using TDE and Key Connector, or they have a master password.
           showLeave:
             managingOrg?.id !== organization.id &&
@@ -124,26 +123,6 @@ export class OrganizationOptionsComponent {
       }),
     ),
   );
-
-  /**
-   * Links SSO to an organization.
-   * @param organization The organization to link SSO to.
-   */
-  protected async handleLinkSso(organization: Organization) {
-    if (organization.identifier == null) {
-      return;
-    }
-    try {
-      await this.linkSsoService.linkSso(organization.identifier);
-    } catch (e) {
-      this.logService.error(e);
-      this.toastService.showToast({
-        variant: "error",
-        title: "",
-        message: this.i18nService.t("errorOccurred"),
-      });
-    }
-  }
 
   protected async unlinkSso(org: Organization) {
     const confirmed = await this.dialogService.openSimpleDialog({

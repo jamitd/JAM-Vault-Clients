@@ -9679,5 +9679,8 @@
   "archiveFeatureName": {
     "message": "archive",
     "description": "Feature name inserted mid-sentence after 'Premium features like'"
+  },
+  "signInWithMicrosoft": {
+    "message": "Sign in with Microsoft"
   }
 }

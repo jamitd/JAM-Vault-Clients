@@ -1,5 +1,5 @@
 @let state = menuState();
-@if (state && (state.allowEnrollmentChanges || state.showSso || state.showLeave)) {
+@if (state && (state.allowEnrollmentChanges || state.showUnlinkSso || state.showLeave)) {
   @let org = state.organization;
   <button
     type="button"
@@ -35,28 +35,16 @@
           </button>
         }
       }
-      @if (state.showSso) {
-        @if (org.ssoBound) {
-          <button
-            type="button"
-            [id]="'organization-options_button_unlink-sso-' + org.id"
-            bitMenuItem
-            (click)="unlinkSso(org)"
-          >
-            <bit-icon fixedWidth name="bwi-minus-circle" slot="start" />
-            {{ "unlinkSso" | i18n }}
-          </button>
-        } @else {
-          <button
-            type="button"
-            [id]="'organization-options_button_link-sso-' + org.id"
-            bitMenuItem
-            (click)="handleLinkSso(org)"
-          >
-            <bit-icon fixedWidth name="bwi-plus-circle" slot="start" />
-            {{ "linkSso" | i18n }}
-          </button>
-        }
+      @if (state.showUnlinkSso) {
+        <button
+          type="button"
+          [id]="'organization-options_button_unlink-sso-' + org.id"
+          bitMenuItem
+          (click)="unlinkSso(org)"
+        >
+          <bit-icon fixedWidth name="bwi-minus-circle" slot="start" />
+          {{ "unlinkSso" | i18n }}
+        </button>
       }
       @if (state.showLeave) {
         <button

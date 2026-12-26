@@ -3,6 +3,7 @@ import {
   Component,
   DestroyRef,
   ElementRef,
+  inject,
   NgZone,
   OnDestroy,
   OnInit,
@@ -39,6 +40,7 @@ import { MessagingService } from "@bitwarden/common/platform/abstractions/messag
 import { PlatformUtilsService } from "@bitwarden/common/platform/abstractions/platform-utils.service";
 import { ValidationService } from "@bitwarden/common/platform/abstractions/validation.service";
 import { Utils } from "@bitwarden/common/platform/misc/utils";
+import { DefaultServerSettingsService } from "@bitwarden/common/platform/services/default-server-settings.service";
 import { PasswordStrengthServiceAbstraction } from "@bitwarden/common/tools/password-strength";
 // This import has been flagged as unallowed for this class. It may be involved in a circular dependency loop.
 // eslint-disable-next-line no-restricted-imports
@@ -103,8 +105,9 @@ export class LoginComponent implements OnInit, OnDestroy {
   isKnownDevice = false;
   loginUiState: LoginUiState = LoginUiState.EMAIL_ENTRY;
   ssoRequired = false;
-  /** Single sign-on is not part of the open source edition. Set to true to show its button again. */
-  protected readonly ssoLoginAvailable: boolean = false;
+  /** Only servers that are registered with Microsoft show the button. */
+  protected readonly microsoftSsoEnabled$ = inject(DefaultServerSettingsService)
+    .isMicrosoftSsoEnabled$;
 
   formGroup = this.formBuilder.group(
     {

@@ -1,9 +1,7 @@
 import { ApiService } from "../../../abstractions/api.service";
 import { OrganizationApiKeyRequest } from "../../../admin-console/models/request/organization-api-key.request";
-import { OrganizationSsoRequest } from "../../../auth/models/request/organization-sso.request";
 import { SecretVerificationRequest } from "../../../auth/models/request/secret-verification.request";
 import { ApiKeyResponse } from "../../../auth/models/response/api-key.response";
-import { OrganizationSsoResponse } from "../../../auth/models/response/organization-sso.response";
 import { OrganizationNoPaymentMethodCreateRequest } from "../../../billing/models/request/organization-no-payment-method-create-request";
 import { OrganizationSmSubscriptionUpdateRequest } from "../../../billing/models/request/organization-sm-subscription-update.request";
 import { OrganizationSubscriptionUpdateRequest } from "../../../billing/models/request/organization-subscription-update.request";
@@ -296,23 +294,6 @@ export class OrganizationApiService implements OrganizationApiServiceAbstraction
     );
     // Not broadcasting anything because data on this response doesn't correspond to `Organization`
     return new OrganizationKeysResponse(r);
-  }
-
-  async getSso(id: string): Promise<OrganizationSsoResponse> {
-    const r = await this.apiService.send("GET", "/organizations/" + id + "/sso", null, true, true);
-    return new OrganizationSsoResponse(r);
-  }
-
-  async updateSso(id: string, request: OrganizationSsoRequest): Promise<OrganizationSsoResponse> {
-    const r = await this.apiService.send(
-      "POST",
-      "/organizations/" + id + "/sso",
-      request,
-      true,
-      true,
-    );
-    // Not broadcasting anything because data on this response doesn't correspond to `Organization`
-    return new OrganizationSsoResponse(r);
   }
 
   async selfHostedSyncLicense(id: string) {

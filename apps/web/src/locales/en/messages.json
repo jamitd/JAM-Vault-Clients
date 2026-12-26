@@ -22502,5 +22502,110 @@
         "example": "12"
       }
     }
+  },
+  "signInWithMicrosoft": {
+    "message": "Sign in with Microsoft"
+  },
+  "microsoftSsoDescription": {
+    "message": "Let people in your organization log in with their work Microsoft account. They still enter their master password to unlock their vault."
+  },
+  "microsoftSsoNotAvailable": {
+    "message": "Sign in with Microsoft is not set up on this server yet."
+  },
+  "microsoftSsoOwnersOnly": {
+    "message": "Only an owner can change these settings."
+  },
+  "microsoftSsoDomainsHeading": {
+    "message": "1. Verify your email domain"
+  },
+  "microsoftSsoDomainsDescription": {
+    "message": "Only people whose JAM Vault email address is on a verified domain can sign in with Microsoft."
+  },
+  "microsoftSsoDomainsWarning": {
+    "message": "Verifying a domain turns on the single organization policy. Members who also belong to another organization lose access to this one until they leave the other. Owners and admins are not affected."
+  },
+  "microsoftSsoDomainDnsHint": {
+    "message": "Where your domain's DNS is managed, add a TXT record for the domain with the value below. Then select Verify. DNS changes can take up to 72 hours to appear, and a domain that is still not verified after 7 days is removed."
+  },
+  "microsoftSsoConnectHeading": {
+    "message": "2. Connect your Microsoft tenant"
+  },
+  "microsoftTenantId": {
+    "message": "Microsoft tenant ID"
+  },
+  "microsoftTenantIdHint": {
+    "message": "Sign in to entra.microsoft.com and copy the Tenant ID from the Overview page."
+  },
+  "microsoftTenantIdInvalid": {
+    "message": "Enter the tenant ID in full, for example 1b9d6bcd-bbfd-4b2d-9b5d-ab8dfbbd4bed."
+  },
+  "microsoftApproveDescription": {
+    "message": "A Microsoft administrator of your business has to approve JAM Vault once. The approval page opens in a new tab."
+  },
+  "microsoftApprove": {
+    "message": "Approve in Microsoft"
+  },
+  "microsoftSsoTurnOnHeading": {
+    "message": "3. Turn it on"
+  },
+  "microsoftSsoAllow": {
+    "message": "Allow sign in with Microsoft"
+  },
+  "microsoftSsoAllowHint": {
+    "message": "To stop people logging in any other way, turn on the Require SSO policy afterwards."
+  },
+  "microsoftSsoIdentifierHint": {
+    "message": "People only need to type this if JAM Vault can't find your organization from their email address."
+  },
+  "microsoftSsoSaved": {
+    "message": "Sign in with Microsoft settings saved"
+  },
+  "verifyDomain": {
+    "message": "Verify"
+  },
+  "microsoftSsoRemoveDomainWarning": {
+    "message": "People with an address at $DOMAIN$ will no longer be able to sign in with Microsoft. You would have to verify the domain again to undo this.",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "jamitd.co.uk"
+      }
+    }
+  },
+  "domainVerifiedToast": {
+    "message": "$DOMAIN$ verified",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "jamitd.co.uk"
+      }
+    }
+  },
+  "domainNotVerifiedYet": {
+    "message": "The TXT record for $DOMAIN$ was not found. Check it with your DNS provider and try again later.",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "jamitd.co.uk"
+      }
+    }
+  },
+  "verifyDomainLabel": {
+    "message": "Verify $DOMAIN$",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "jamitd.co.uk"
+      }
+    }
+  },
+  "removeDomainLabel": {
+    "message": "Remove $DOMAIN$",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "jamitd.co.uk"
+      }
+    }
   }
 }

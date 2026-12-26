@@ -30,4 +30,8 @@ export class DefaultServerSettingsService {
       map((settings: ServerSettings) => settings.disableOpenInviteLinkEmailVerification),
     );
   }
+
+  get isMicrosoftSsoEnabled$(): Observable<boolean> {
+    return this.getSettings$().pipe(map((settings: ServerSettings) => settings.enableMicrosoftSso));
+  }
 }
