@@ -121,7 +121,7 @@ describe("PricingCardComponent", () => {
     hostFixture.detectChanges();
     const compiled = hostFixture.nativeElement;
 
-    expect(compiled.textContent).toContain("$10");
+    expect(compiled.textContent).toContain("£10");
     expect(compiled.textContent).toContain("/ monthly");
   });
 
@@ -160,7 +160,7 @@ describe("PricingCardComponent", () => {
     hostFixture.detectChanges();
     const compiled = hostFixture.nativeElement;
 
-    expect(compiled.textContent).toContain("$5");
+    expect(compiled.textContent).toContain("£5");
     expect(compiled.textContent).toContain("per user");
   });
 

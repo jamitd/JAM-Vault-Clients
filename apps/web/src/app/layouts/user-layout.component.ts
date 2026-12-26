@@ -5,10 +5,7 @@ import { RouterModule } from "@angular/router";
 import { map, Observable, switchMap } from "rxjs";
 
 import { PasswordManagerLogo } from "@bitwarden/assets/svg";
-import {
-  canAccessEmergencyAccess,
-  singleOrganizationPolicyApplies$,
-} from "@bitwarden/common/admin-console/abstractions/organization/organization.service.abstraction";
+import { canAccessEmergencyAccess } from "@bitwarden/common/admin-console/abstractions/organization/organization.service.abstraction";
 import { PolicyService } from "@bitwarden/common/admin-console/abstractions/policy/policy.service.abstraction";
 import { AccountService } from "@bitwarden/common/auth/abstractions/account.service";
 import { getUserId } from "@bitwarden/common/auth/services/account.service";
@@ -77,13 +74,6 @@ export class UserLayoutComponent implements OnInit {
     this.premiumSubscriptionRoutingService.getSubscriptionRoute$();
 
   protected readonly coachmarkService = inject(CoachmarkService);
-  protected readonly singleOrgPolicyApplies = toSignal(
-    this.accountService.activeAccount$.pipe(
-      getUserId,
-      switchMap((userId) => singleOrganizationPolicyApplies$(userId, this.policyService)),
-    ),
-    { initialValue: true },
-  );
 
   protected readonly reportsCoachmarkOpen = computed(
     () => this.coachmarkService.activeStepId() === "monitorSecurity",

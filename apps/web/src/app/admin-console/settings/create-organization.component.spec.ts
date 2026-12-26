@@ -58,6 +58,7 @@ describe("CreateOrganizationComponent", () => {
             MockOrganizationPlansComponent,
             MockContainerComponent,
             I18nPipe,
+            RouterModule,
           ],
         },
       })
@@ -105,6 +106,12 @@ describe("CreateOrganizationComponent", () => {
     });
   });
 
+  it("points customers to the plans page", () => {
+    const link = render().debugElement.query(By.css("p a"));
+
+    expect(link.nativeElement.getAttribute("href")).toBe("/plans");
+  });
+
   describe("breadcrumbs", () => {
     function renderBreadcrumbs() {
       return render().debugElement.query(By.css("bit-breadcrumbs[slot=breadcrumbs]"));
@@ -122,7 +129,7 @@ describe("CreateOrganizationComponent", () => {
     it("renders the current page breadcrumb", () => {
       const crumbs = renderBreadcrumbs().queryAll(By.css("span[bitOverflowItem]"));
       expect(crumbs).toHaveLength(2);
-      expect(crumbs[1].nativeElement.textContent.trim()).toBe("addPlan");
+      expect(crumbs[1].nativeElement.textContent.trim()).toBe("setUpOrganization");
     });
   });
 });

@@ -45,6 +45,8 @@ export class PricingCardComponent {
     type: ButtonType;
     text: string;
     disabled?: boolean;
+    /** Makes the button a link to this address. A link doesn't emit `buttonClick`. */
+    href?: string;
     icon?: { type: BitwardenIcon; position: "before" | "after" };
   }>();
   readonly features = input<string[]>();

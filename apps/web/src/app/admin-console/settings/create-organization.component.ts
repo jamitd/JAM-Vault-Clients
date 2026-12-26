@@ -9,6 +9,7 @@ import {
   ProductTierType,
   ProductType,
 } from "@bitwarden/common/billing/enums";
+import { PLANS_ROUTE } from "@bitwarden/common/billing/types/jam-vault-plans";
 import { BreadcrumbsModule } from "@bitwarden/components";
 
 import { OrganizationPlansComponent } from "../../billing";
@@ -22,6 +23,7 @@ import { SharedModule } from "../../shared";
   imports: [SharedModule, OrganizationPlansComponent, HeaderModule, BreadcrumbsModule],
 })
 export class CreateOrganizationComponent implements OnInit, OnDestroy {
+  protected readonly plansRoute = `/${PLANS_ROUTE}`;
   protected secretsManager = false;
   protected plan: PlanType = PlanType.Free;
   protected productTier: ProductTierType = ProductTierType.Free;

@@ -1,0 +1,41 @@
+@if (!purchasingOpen) {
+  <bit-callout type="info" [title]="'buyingNotOpenYet' | i18n">
+    {{ "buyingNotOpenYetDesc" | i18n }}
+  </bit-callout>
+}
+
+<div class="tw-grid tw-grid-cols-1 md:tw-grid-cols-3 tw-gap-6">
+  <billing-pricing-card
+    [tagline]="'individualPlanDesc' | i18n"
+    [price]="individual.price"
+    [button]="individual.button"
+    [features]="individual.features"
+    (buttonClick)="buy('individual')"
+  >
+    <h2 slot="title" bitTypography="h3" class="tw-m-0">{{ "planNameIndividual" | i18n }}</h2>
+  </billing-pricing-card>
+
+  <billing-pricing-card
+    [tagline]="'familyPlanDesc' | i18n"
+    [price]="family.price"
+    [button]="family.button"
+    [features]="family.features"
+    (buttonClick)="buy('family')"
+  >
+    <h2 slot="title" bitTypography="h3" class="tw-m-0">{{ "planNameFamily" | i18n }}</h2>
+  </billing-pricing-card>
+
+  <billing-pricing-card
+    [tagline]="'businessPlanDesc' | i18n"
+    [price]="business.price"
+    [button]="business.button"
+    [features]="business.features"
+  >
+    <h2 slot="title" bitTypography="h3" class="tw-m-0">{{ "planNameBusiness" | i18n }}</h2>
+  </billing-pricing-card>
+</div>
+
+<p bitTypography="body2" class="tw-text-center tw-text-muted tw-mt-4">
+  {{ "businessPlanEmailUs" | i18n }}
+  <a bitLink [href]="salesEmailLink">{{ salesEmail }}</a>
+</p>

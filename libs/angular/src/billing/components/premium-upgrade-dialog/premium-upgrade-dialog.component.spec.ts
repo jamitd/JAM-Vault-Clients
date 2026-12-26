@@ -61,28 +61,13 @@ describe("PremiumUpgradeDialogComponent", () => {
     },
   };
 
-  const mockFamiliesTier: PersonalSubscriptionPricingTier = {
-    id: PersonalSubscriptionPricingTierIds.Families,
-    name: "Families",
-    description: "Family plan",
-    availableCadences: [SubscriptionCadenceIds.Annually],
-    passwordManager: {
-      type: "packaged",
-      users: 6,
-      annualPrice: 40,
-      annualPricePerAdditionalStorageGB: 4,
-      providedStorageGB: 1,
-      features: [{ key: "featureA", value: "Feature A" }],
-    },
-  };
-
   beforeEach(async () => {
     mockDialogRef = {
       close: jest.fn(),
     } as any;
 
     mockSubscriptionPricingService = {
-      getPersonalSubscriptionPricingTiers$: jest.fn(),
+      getPremiumSubscriptionPricingTier$: jest.fn(),
     } as any;
 
     mockI18nService = {
@@ -122,8 +107,8 @@ describe("PremiumUpgradeDialogComponent", () => {
       markCheckoutLaunched: jest.fn().mockResolvedValue(undefined),
     } as any;
 
-    mockSubscriptionPricingService.getPersonalSubscriptionPricingTiers$.mockReturnValue(
-      of([mockPremiumTier, mockFamiliesTier]),
+    mockSubscriptionPricingService.getPremiumSubscriptionPricingTier$.mockReturnValue(
+      of(mockPremiumTier),
     );
 
     mockLogService = {
@@ -165,16 +150,9 @@ describe("PremiumUpgradeDialogComponent", () => {
   it("should emit cardDetails$ observable with Premium tier data", async () => {
     const cardDetails = await firstValueFrom(component["cardDetails$"]);
 
-    expect(mockSubscriptionPricingService.getPersonalSubscriptionPricingTiers$).toHaveBeenCalled();
+    expect(mockSubscriptionPricingService.getPremiumSubscriptionPricingTier$).toHaveBeenCalled();
     expect(cardDetails).toBeDefined();
     expect(cardDetails?.title).toBe("Premium");
-  });
-
-  it("should filter to Premium tier only", async () => {
-    const cardDetails = await firstValueFrom(component["cardDetails$"]);
-
-    expect(cardDetails?.title).toBe("Premium");
-    expect(cardDetails?.title).not.toBe("Families");
   });
 
   it("should map Premium tier to card details correctly", async () => {
@@ -182,9 +160,9 @@ describe("PremiumUpgradeDialogComponent", () => {
 
     expect(cardDetails?.title).toBe("Premium");
     expect(cardDetails?.tagline).toBe("Advanced features for power users");
-    expect(cardDetails?.price.amount).toBe(10 / 12);
-    expect(cardDetails?.price.cadence).toBe("monthly");
-    expect(cardDetails?.button.text).toBe("upgradeNow");
+    expect(cardDetails?.price.amount).toBe(10);
+    expect(cardDetails?.price.cadence).toBe("year");
+    expect(cardDetails?.button.text).toBe("seePlans");
     expect(cardDetails?.button.type).toBe("primary");
     expect(cardDetails?.features).toEqual(["Feature 1", "Feature 2", "Feature 3"]);
   });
@@ -192,13 +170,13 @@ describe("PremiumUpgradeDialogComponent", () => {
   it("should use i18nService for button text", async () => {
     const cardDetails = await firstValueFrom(component["cardDetails$"]);
 
-    expect(mockI18nService.t).toHaveBeenCalledWith("upgradeNow");
-    expect(cardDetails?.button.text).toBe("upgradeNow");
+    expect(mockI18nService.t).toHaveBeenCalledWith("seePlans");
+    expect(cardDetails?.button.text).toBe("seePlans");
   });
 
   describe("upgrade()", () => {
     describe("flag-disabled / self-host flow", () => {
-      it("should launch URI with query parameter when checkout flag is disabled", async () => {
+      it("should launch the plans page when checkout flag is disabled", async () => {
         mockConfigService.getFeatureFlag.mockResolvedValue(false);
 
         await component["upgrade"]();
@@ -208,7 +186,7 @@ describe("PremiumUpgradeDialogComponent", () => {
         );
         expect(mockBillingApiService.createPremiumCheckoutSession).not.toHaveBeenCalled();
         expect(mockPlatformUtilsService.launchUri).toHaveBeenCalledWith(
-          "https://vault.bitwarden.com/#/settings/subscription/premium?callToAction=upgradeToPremium",
+          "https://vault.bitwarden.com/#/plans",
         );
         expect(mockDialogRef.close).toHaveBeenCalled();
       });
@@ -236,7 +214,7 @@ describe("PremiumUpgradeDialogComponent", () => {
 
         expect(mockBillingApiService.createPremiumCheckoutSession).not.toHaveBeenCalled();
         expect(mockPlatformUtilsService.launchUri).toHaveBeenCalledWith(
-          "https://self-hosted.example.com/#/settings/subscription/premium?callToAction=upgradeToPremium",
+          "https://self-hosted.example.com/#/plans",
         );
         expect(mockDialogRef.close).toHaveBeenCalled();
       });
@@ -315,7 +293,7 @@ describe("PremiumUpgradeDialogComponent", () => {
 
         expect(mockBillingApiService.createPremiumCheckoutSession).not.toHaveBeenCalled();
         expect(mockPlatformUtilsService.launchUri).toHaveBeenCalledWith(
-          "https://vault.bitwarden.com/#/settings/subscription/premium?callToAction=upgradeToPremium",
+          "https://vault.bitwarden.com/#/plans",
         );
         expect(mockDialogRef.close).toHaveBeenCalled();
       });
@@ -436,7 +414,7 @@ describe("PremiumUpgradeDialogComponent", () => {
 
         expect(mockBillingApiService.createPremiumCheckoutSession).not.toHaveBeenCalled();
         expect(mockPlatformUtilsService.launchUri).toHaveBeenCalledWith(
-          "https://self-hosted.example.com/#/settings/subscription/premium?callToAction=upgradeToPremium",
+          "https://self-hosted.example.com/#/plans",
         );
       });
     });
@@ -449,9 +427,9 @@ describe("PremiumUpgradeDialogComponent", () => {
   });
 
   describe("error handling", () => {
-    it("should show error toast and return EMPTY and close dialog when getPersonalSubscriptionPricingTiers$ throws an error", (done) => {
+    it("should show error toast and return EMPTY and close dialog when getPremiumSubscriptionPricingTier$ throws an error", (done) => {
       const error = new Error("Service error");
-      mockSubscriptionPricingService.getPersonalSubscriptionPricingTiers$.mockReturnValue(
+      mockSubscriptionPricingService.getPremiumSubscriptionPricingTier$.mockReturnValue(
         throwError(() => error),
       );
 
@@ -498,8 +476,8 @@ describe("PremiumUpgradeDialogComponent", () => {
         },
       };
 
-      mockSubscriptionPricingService.getPersonalSubscriptionPricingTiers$.mockReturnValue(
-        of([selfHostedPremiumTier]),
+      mockSubscriptionPricingService.getPremiumSubscriptionPricingTier$.mockReturnValue(
+        of(selfHostedPremiumTier),
       );
 
       const selfHostedFixture = TestBed.createComponent(PremiumUpgradeDialogComponent);

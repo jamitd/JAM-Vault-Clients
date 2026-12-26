@@ -91,7 +91,7 @@ export class OrganizationSelfHostingLicenseUploaderComponent extends AbstractSel
   }
 
   get description(): string {
-    return "uploadLicenseFileOrg";
+    return "licenseFile";
   }
 
   get hintFileName(): string {

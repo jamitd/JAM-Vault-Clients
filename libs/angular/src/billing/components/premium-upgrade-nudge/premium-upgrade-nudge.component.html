@@ -26,21 +26,15 @@
 </ng-template>
 
 <ng-template #priceLine>
-  @if (monthlyPrice(); as price) {
+  @if (annualPrice(); as price) {
     <p
       class="tw-mb-0 tw-text-fg-body"
       [bitTypography]="sheet ? 'helper' : 'body2'"
       data-testid="premium-upgrade-nudge-price"
       [class.tw-text-center]="sheet"
     >
-      <span class="tw-font-semibold">{{ price | currency: "$" }}</span>
-      / {{ "month" | i18n }}
-      <span aria-hidden="true">&middot;</span>
-      {{ "cancelAnytime" | i18n }}
-      @if (externalCheckout) {
-        <span aria-hidden="true">&middot;</span>
-        {{ "secureCheckoutViaStripe" | i18n }}
-      }
+      <span class="tw-font-semibold">{{ price | currency: "GBP" }}</span>
+      / {{ "year" | i18n }}
     </p>
   }
 </ng-template>
@@ -60,7 +54,7 @@
         [block]="true"
         [bitAction]="upgrade"
       >
-        {{ "upgradeToPremium" | i18n }}
+        {{ "seePlans" | i18n }}
       </button>
       <div class="tw-my-3">
         <ng-container [ngTemplateOutlet]="priceLine" />
@@ -92,7 +86,7 @@
         [endIcon]="externalCheckout ? 'bwi-external-link' : undefined"
         [bitAction]="upgrade"
       >
-        {{ "upgradeToPremium" | i18n }}
+        {{ "seePlans" | i18n }}
       </button>
       <button
         id="premium-upgrade-nudge_button_dismiss"
