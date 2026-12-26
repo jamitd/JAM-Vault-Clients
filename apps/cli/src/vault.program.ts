@@ -573,6 +573,7 @@ export class VaultProgram extends BaseProgram {
         writeLn("");
         writeLn("    bw import --formats");
         writeLn("    bw import bitwardencsv ./from/source.csv");
+        writeLn("    bw import bitwardenjson ./jam_vault_export.json");
         writeLn("    bw import keepass2xml keepass_backup.xml");
         writeLn(
           `    bw import --vaultid cf14adc3-aca5-4573-890a-f6fa231436d9 keepass2xml keepass_backup.xml`,
