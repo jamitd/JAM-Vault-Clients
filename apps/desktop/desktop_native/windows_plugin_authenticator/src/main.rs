@@ -156,9 +156,7 @@ fn open_log_file() -> Result<std::fs::File, Box<dyn std::error::Error>> {
         return Ok(open(PathBuf::from(app_data_path))?);
     }
     if let Ok(portable_path) = std::env::var("PORTABLE_EXECUTABLE_DIR") {
-        return Ok(open(
-            PathBuf::from(portable_path).join("jamvault-appdata"),
-        )?);
+        return Ok(open(PathBuf::from(portable_path).join("jamvault-appdata"))?);
     }
 
     // The plugin name matches the Electron `productName` that names the `userData` folder.
