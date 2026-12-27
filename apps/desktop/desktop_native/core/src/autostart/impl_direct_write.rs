@@ -235,7 +235,11 @@ mod tests {
         let autostart_dir = snap.path.join(".config/autostart");
         fs::create_dir_all(&autostart_dir).unwrap();
 
-        fs::write(autostart_dir.join("uk.co.jamitd.jamvault.desktop.desktop"), "stale").unwrap();
+        fs::write(
+            autostart_dir.join("uk.co.jamitd.jamvault.desktop.desktop"),
+            "stale",
+        )
+        .unwrap();
         fs::write(autostart_dir.join("jamvault.desktop"), "old contents").unwrap();
 
         set_autostart_snap(true, &cfg, &snap.path).unwrap();
@@ -257,7 +261,11 @@ mod tests {
         let cfg = config();
         let autostart_dir = snap.path.join(".config/autostart");
         fs::create_dir_all(&autostart_dir).unwrap();
-        fs::write(autostart_dir.join("uk.co.jamitd.jamvault.desktop.desktop"), "stale").unwrap();
+        fs::write(
+            autostart_dir.join("uk.co.jamitd.jamvault.desktop.desktop"),
+            "stale",
+        )
+        .unwrap();
         fs::write(autostart_dir.join("jamvault.desktop"), "old").unwrap();
 
         set_autostart_snap(false, &cfg, &snap.path).unwrap();
