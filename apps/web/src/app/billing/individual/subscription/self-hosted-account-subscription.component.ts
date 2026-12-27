@@ -4,6 +4,7 @@ import { toSignal } from "@angular/core/rxjs-interop";
 import { ActivatedRoute, Router, RouterModule } from "@angular/router";
 import { map } from "rxjs";
 
+import { AccountPlanState, AccountPlanType } from "@bitwarden/billing";
 import { AccountService } from "@bitwarden/common/auth/abstractions/account.service";
 import { PLANS_ROUTE, SALES_EMAIL } from "@bitwarden/common/billing/types/jam-vault-plans";
 import {
@@ -15,7 +16,6 @@ import {
 } from "@bitwarden/components";
 import { I18nPipe } from "@bitwarden/ui-common";
 
-import { AccountPlanState, AccountPlanType } from "../../clients/account-plans.client";
 import { AccountPlansService } from "../../services/account-plans.service";
 
 /** Shows customers their plan and its last day. People without a plan go to the upgrade page. */

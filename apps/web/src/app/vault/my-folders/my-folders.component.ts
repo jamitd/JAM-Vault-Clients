@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component } from "@angular/core";
 
+import { PlanNoticeComponent } from "@bitwarden/billing";
 import {
   MyFoldersComponent as VaultMyFoldersComponent,
   VaultOrganizationUserNotificationsComponent,
@@ -13,6 +14,11 @@ import { HeaderModule } from "../../layouts/header/header.module";
   host: {
     class: "tw-flex tw-flex-col tw-h-full tw-min-h-0",
   },
-  imports: [HeaderModule, VaultMyFoldersComponent, VaultOrganizationUserNotificationsComponent],
+  imports: [
+    HeaderModule,
+    VaultMyFoldersComponent,
+    PlanNoticeComponent,
+    VaultOrganizationUserNotificationsComponent,
+  ],
 })
 export class MyFoldersComponent {}

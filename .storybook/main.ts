@@ -16,6 +16,8 @@ const config: StorybookConfig = {
     "../libs/auth/src/**/*.stories.@(js|jsx|ts|tsx)",
     "../libs/dirt/card/src/**/*.mdx",
     "../libs/dirt/card/src/**/*.stories.@(js|jsx|ts|tsx)",
+    "../libs/billing/src/**/*.mdx",
+    "../libs/billing/src/**/*.stories.@(js|jsx|ts|tsx)",
     "../libs/pricing/src/**/*.mdx",
     "../libs/pricing/src/**/*.stories.@(js|jsx|ts|tsx)",
     "../libs/subscription/src/**/*.mdx",

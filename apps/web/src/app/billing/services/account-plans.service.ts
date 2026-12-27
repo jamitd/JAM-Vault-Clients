@@ -1,6 +1,12 @@
 import { inject, Injectable } from "@angular/core";
 import { firstValueFrom } from "rxjs";
 
+import {
+  AccountPlansClient,
+  AccountPlanState,
+  AccountPlanType,
+  GRACE_DAYS,
+} from "@bitwarden/billing";
 import { OrganizationService } from "@bitwarden/common/admin-console/abstractions/organization/organization.service.abstraction";
 import { Organization } from "@bitwarden/common/admin-console/models/domain/organization";
 import { BillingAccountProfileStateService } from "@bitwarden/common/billing/abstractions/account/billing-account-profile-state.service";
@@ -8,13 +14,6 @@ import { ProductTierType } from "@bitwarden/common/billing/enums";
 import { ErrorResponse } from "@bitwarden/common/models/response/error.response";
 import { LogService } from "@bitwarden/common/platform/abstractions/log.service";
 import { UserId } from "@bitwarden/user-core";
-
-import {
-  AccountPlansClient,
-  AccountPlanState,
-  AccountPlanType,
-  GRACE_DAYS,
-} from "../clients/account-plans.client";
 
 const DAY_IN_MS = 24 * 60 * 60 * 1000;
 

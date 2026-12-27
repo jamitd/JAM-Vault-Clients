@@ -3,10 +3,10 @@ import { provideRouter, Router } from "@angular/router";
 import { mock } from "jest-mock-extended";
 import { of } from "rxjs";
 
+import { AccountPlanState, AccountPlanType } from "@bitwarden/billing";
 import { AccountService } from "@bitwarden/common/auth/abstractions/account.service";
 import { I18nService } from "@bitwarden/common/platform/abstractions/i18n.service";
 
-import { AccountPlanState, AccountPlanType } from "../../clients/account-plans.client";
 import { AccountPlansService, CustomerPlan } from "../../services/account-plans.service";
 
 import { SelfHostedAccountSubscriptionComponent } from "./self-hosted-account-subscription.component";

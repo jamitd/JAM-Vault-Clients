@@ -14,6 +14,7 @@ import {
   AutoConfirmExtensionSetupDialogComponent,
   AutomaticUserConfirmationService,
 } from "@bitwarden/auto-confirm/angular";
+import { PlanNoticeComponent } from "@bitwarden/billing";
 import { CurrentAccountComponent } from "@bitwarden/browser/auth/popup/account-switching/current-account.component";
 import { FillAssistDefaultOnDialogService } from "@bitwarden/browser/autofill/popup/settings/fill-assist-default-on-dialog/fill-assist-default-on-dialog.service";
 import AutofillService from "@bitwarden/browser/autofill/services/autofill.service";
@@ -139,6 +140,14 @@ class VaultAtRiskCalloutStubComponent {}
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 class VaultOrganizationUserNotificationsStubComponent {}
+
+@Component({
+  selector: "billing-plan-notice",
+  standalone: true,
+  template: "",
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+class PlanNoticeStubComponent {}
 
 @Component({
   selector: "app-vault-popup-list-table",
@@ -410,6 +419,7 @@ describe("VaultComponent", () => {
           FillAssistActiveBannerComponent,
           AtRiskPasswordCalloutComponent,
           VaultOrganizationUserNotificationsComponent,
+          PlanNoticeComponent,
           VaultPopupListTableComponent,
           VaultSwitcherComponent,
         ],
@@ -427,6 +437,7 @@ describe("VaultComponent", () => {
           FillAssistActiveBannerStubComponent,
           VaultAtRiskCalloutStubComponent,
           VaultOrganizationUserNotificationsStubComponent,
+          PlanNoticeStubComponent,
           VaultPopupListTableStubComponent,
           VaultSwitcherStubComponent,
         ],

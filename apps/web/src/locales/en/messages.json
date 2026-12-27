@@ -23329,5 +23329,30 @@
   },
   "show": {
     "message": "Show"
+  },
+  "vaultIsViewOnly": {
+    "message": "Your vault is view only for now. You can view and export your items, but you can't add or change them until your plan is renewed."
+  },
+  "organizationItemsAreViewOnly": {
+    "message": "Items in $NAMES$ are view only for now. They can't be added or changed until the plan is renewed.",
+    "placeholders": {
+      "names": {
+        "content": "$1",
+        "example": "My Business"
+      }
+    }
+  },
+  "planEndedRenewBy": {
+    "message": "Your plan ended on $DATE$. Renew it by $DEADLINE$ to keep adding and changing items.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "28 Feb 2027"
+      },
+      "deadline": {
+        "content": "$2",
+        "example": "14 Mar 2027"
+      }
+    }
   }
 }

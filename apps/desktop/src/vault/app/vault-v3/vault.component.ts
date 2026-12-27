@@ -31,6 +31,7 @@ import {
 import { filter, map, shareReplay, concatMap, tap } from "rxjs/operators";
 
 import { CollectionService } from "@bitwarden/admin-console/common";
+import { PlanNoticeComponent } from "@bitwarden/billing";
 import { OrganizationService } from "@bitwarden/common/admin-console/abstractions/organization/organization.service.abstraction";
 import { PolicyService } from "@bitwarden/common/admin-console/abstractions/policy/policy.service.abstraction";
 import { PolicyType } from "@bitwarden/common/admin-console/enums";
@@ -158,6 +159,7 @@ const NEW_EXPERIENCE_DARK_IMG = "images/new-experience/new-experience.dark.png";
     VaultListTableComponent,
     DesktopHeaderComponent,
     VaultBatchActionComponent,
+    PlanNoticeComponent,
     VaultOrganizationUserNotificationsComponent,
     CardGridComponent,
     VaultBreadcrumbsComponent,
