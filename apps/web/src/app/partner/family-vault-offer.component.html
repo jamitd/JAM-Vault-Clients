@@ -1,0 +1,19 @@
+@if (link.details(); as details) {
+  @if (done()) {
+    <p bitTypography="body1" role="status">{{ "familyVaultOfferUsed" | i18n }}</p>
+    <a bitButton buttonType="primary" [block]="true" routerLink="/login">{{ "logIn" | i18n }}</a>
+  } @else {
+    <p bitTypography="body1">
+      {{
+        (details.isFree ? "familyVaultOfferFree" : "familyVaultOfferHalfPrice")
+          | i18n: details.businessName
+      }}
+    </p>
+    <p bitTypography="body1">{{ "familyVaultOfferPrivacy" | i18n }}</p>
+    <button type="button" bitButton buttonType="primary" [block]="true" [bitAction]="useOffer">
+      {{ "useThisOffer" | i18n }}
+    </button>
+  }
+} @else {
+  <app-partner-link-status [problem]="link.problem()" expiredKey="familyVaultOfferExpired" />
+}

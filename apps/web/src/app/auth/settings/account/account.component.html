@@ -12,7 +12,9 @@
 
   <div *ngIf="showChangeEmail$ | async" class="tw-mt-16">
     <h1 bitTypography="h1">{{ "changeEmail" | i18n }}</h1>
-    <app-change-email></app-change-email>
+    <app-change-email
+      [claimedByOrganization]="(userIsClaimedByOrganization$ | async) ?? false"
+    ></app-change-email>
   </div>
 
   <app-danger-zone>

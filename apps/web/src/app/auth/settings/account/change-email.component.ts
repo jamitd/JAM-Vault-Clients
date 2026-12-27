@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, OnInit, Signal, signal } from "@angular/core";
+import { ChangeDetectionStrategy, Component, input, OnInit, Signal, signal } from "@angular/core";
 import { toSignal } from "@angular/core/rxjs-interop";
 import { FormBuilder, Validators } from "@angular/forms";
 import { firstValueFrom, from } from "rxjs";
@@ -25,6 +25,9 @@ import { SharedModule } from "../../../shared";
   imports: [SharedModule],
 })
 export class ChangeEmailComponent implements OnInit {
+  /** A business that JAM manages has its staff agree from their current address before a code is sent. */
+  readonly claimedByOrganization = input(false);
+
   protected readonly userVerificationSuccessful = signal(false);
   protected readonly showTwoFactorEmailWarning = signal(false);
   protected readonly userId = signal<UserId | undefined>(undefined);

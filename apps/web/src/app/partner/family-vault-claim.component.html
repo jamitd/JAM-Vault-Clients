@@ -1,0 +1,40 @@
+@if (link.details(); as details) {
+  @if (sentTo(); as email) {
+    <div role="status">
+      <p bitTypography="body1">{{ "familyVaultEmailSentTo" | i18n: email }}</p>
+      <p bitTypography="body1">{{ "familyVaultEmailSentNext" | i18n }}</p>
+    </div>
+    <button type="button" bitButton buttonType="secondary" [block]="true" (click)="changeAddress()">
+      {{ "useDifferentEmailAddress" | i18n }}
+    </button>
+  } @else {
+    <p bitTypography="body1">
+      {{
+        (details.isFree ? "familyVaultClaimFree" : "familyVaultClaimHalfPrice")
+          | i18n: details.businessName
+      }}
+    </p>
+    <p bitTypography="body1">{{ "familyVaultClaimPrivacy" | i18n }}</p>
+    @if (details.emailSent) {
+      <bit-callout type="info">{{ "familyVaultEmailAlreadySent" | i18n }}</bit-callout>
+    }
+    <form [formGroup]="formGroup" [bitSubmit]="submit">
+      <bit-form-field>
+        <bit-label>{{ "personalEmailAddress" | i18n }}</bit-label>
+        <input
+          bitInput
+          type="email"
+          formControlName="personalEmail"
+          autocomplete="email"
+          inputmode="email"
+        />
+        <bit-hint>{{ "personalEmailAddressHint" | i18n }}</bit-hint>
+      </bit-form-field>
+      <button type="submit" bitButton bitFormButton buttonType="primary" [block]="true">
+        {{ "continue" | i18n }}
+      </button>
+    </form>
+  }
+} @else {
+  <app-partner-link-status [problem]="link.problem()" expiredKey="familyVaultClaimExpired" />
+}

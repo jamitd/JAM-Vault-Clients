@@ -127,6 +127,18 @@ describe("ChangeEmailComponent", () => {
       });
     });
 
+    it.each([true, false])(
+      "explains agreeing from the current address only when an organization claims the account: %s",
+      async (claimed) => {
+        fixture.componentRef.setInput("claimedByOrganization", claimed);
+
+        await component.submit();
+        fixture.detectChanges();
+
+        expect(fixture.nativeElement.textContent.includes("changeEmailAgreeFirst")).toBe(claimed);
+      },
+    );
+
     describe("email ownership verification", () => {
       beforeEach(() => {
         component["userVerificationSuccessful"].set(true);

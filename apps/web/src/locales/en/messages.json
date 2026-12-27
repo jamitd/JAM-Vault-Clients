@@ -22859,5 +22859,170 @@
   },
   "planManagedByOwner": {
     "message": "The owner looks after this plan. Ask them if you need to change something."
+  },
+  "claimYourFamilyVault": {
+    "message": "Claim your family vault"
+  },
+  "useYourWorkOffer": {
+    "message": "Use your work offer"
+  },
+  "confirmYourNewWorkEmail": {
+    "message": "Confirm your new work email"
+  },
+  "partnerLinkUnavailable": {
+    "message": "We couldn't reach JAM Vault. Check your connection, then refresh this page."
+  },
+  "familyVaultClaimFree": {
+    "message": "$BUSINESS$ gives you a JAM Vault family vault for free. It is for you and up to 5 other people.",
+    "placeholders": {
+      "business": {
+        "content": "$1",
+        "example": "Example Ltd"
+      }
+    }
+  },
+  "familyVaultClaimHalfPrice": {
+    "message": "$BUSINESS$ gives you a JAM Vault family vault at half price. It is for you and up to 5 other people.",
+    "placeholders": {
+      "business": {
+        "content": "$1",
+        "example": "Example Ltd"
+      }
+    }
+  },
+  "familyVaultClaimPrivacy": {
+    "message": "It is separate from your work vault. Your employer can see that you have claimed it, but never your personal email address or anything you keep in it."
+  },
+  "personalEmailAddress": {
+    "message": "Personal email address"
+  },
+  "personalEmailAddressHint": {
+    "message": "Use your own address, not your work one, so that you can keep your family vault if you change jobs."
+  },
+  "familyVaultEmailAlreadySent": {
+    "message": "We have already sent an email for this link. Continue only if it did not arrive or the address was wrong. The earlier email will stop working."
+  },
+  "familyVaultEmailSentTo": {
+    "message": "We have sent an email to $EMAIL$.",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "familyVaultEmailSentNext": {
+    "message": "Open that email and select the button in it to finish. If you cannot find it, look in your junk or spam folder."
+  },
+  "useDifferentEmailAddress": {
+    "message": "Use a different email address"
+  },
+  "familyVaultClaimExpired": {
+    "message": "This link has expired or has already been used. You can ask for a new one in the customer portal, or ask your employer."
+  },
+  "familyVaultOfferFree": {
+    "message": "$BUSINESS$ gives you a family vault for free. You can use that for the family vault you already have.",
+    "placeholders": {
+      "business": {
+        "content": "$1",
+        "example": "Example Ltd"
+      }
+    }
+  },
+  "familyVaultOfferHalfPrice": {
+    "message": "$BUSINESS$ gives you a family vault at half price. You can use that for the family vault you already have.",
+    "placeholders": {
+      "business": {
+        "content": "$1",
+        "example": "Example Ltd"
+      }
+    }
+  },
+  "familyVaultOfferPrivacy": {
+    "message": "Nothing you keep in it changes. Your employer cannot see your personal email address or anything in it."
+  },
+  "useThisOffer": {
+    "message": "Use this offer"
+  },
+  "familyVaultOfferUsed": {
+    "message": "Done. Your family vault now has your work offer. You do not need to do anything else."
+  },
+  "familyVaultOfferExpired": {
+    "message": "This link has expired or has already been used. Open the link in your work email again to get a new one."
+  },
+  "workEmailChangeDesc": {
+    "message": "The email address you use to log in to JAM Vault at $BUSINESS$ is about to change.",
+    "placeholders": {
+      "business": {
+        "content": "$1",
+        "example": "Example Ltd"
+      }
+    }
+  },
+  "currentEmailAddress": {
+    "message": "Current email address"
+  },
+  "workEmailChangeWarning": {
+    "message": "Agree only if you expected this and the new address is yours. Whoever can read email at the new address could try to take over your account."
+  },
+  "agreeToChange": {
+    "message": "Agree"
+  },
+  "refuseChange": {
+    "message": "Refuse"
+  },
+  "workEmailChangeAgreed": {
+    "message": "Thank you. We have sent a code to $EMAIL$. To finish the change:",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "workEmailChangeStepLogIn": {
+    "message": "Log in with your current address, $EMAIL$.",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "workEmailChangeStepSettings": {
+    "message": "Select Settings in the menu, then My account, and find Change email."
+  },
+  "workEmailChangeStepAddress": {
+    "message": "Enter your master password and $EMAIL$, then select Continue.",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "workEmailChangeStepCode": {
+    "message": "Enter the code from the newest email at your new address, then select Change email."
+  },
+  "workEmailChangeRefused": {
+    "message": "Nothing has changed. Carry on logging in with $EMAIL$.",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "workEmailChangeRefusedAdvice": {
+    "message": "If you did not expect this change, tell your employer. If you think someone else has been using your account, change your master password too."
+  },
+  "workEmailChangeExpired": {
+    "message": "This link has expired or has already been used, or the change was replaced by a newer one. Carry on logging in with your current address."
+  },
+  "changeEmailAgreeFirst": {
+    "message": "If there is no code, look for an email at your current address. Select the button in it and agree to the change. We then send the code to your new address."
+  },
+  "newEmailAddress": {
+    "message": "New email address"
   }
 }
