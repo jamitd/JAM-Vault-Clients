@@ -23024,5 +23024,310 @@
   },
   "newEmailAddress": {
     "message": "New email address"
+  },
+  "portalRequests": {
+    "message": "Portal requests"
+  },
+  "portalRequest": {
+    "message": "Request"
+  },
+  "portalRequestDates": {
+    "message": "Asked for on $DATE$. Answer by $DEADLINE$.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "1 Mar 2027"
+      },
+      "deadline": {
+        "content": "$2",
+        "example": "8 Mar 2027"
+      }
+    }
+  },
+  "portalRequestsDesc": {
+    "message": "These changes were asked for in the customer portal. They need an owner to approve them, and nothing happens until you do. A request that nobody answers in time is dropped."
+  },
+  "portalNotUsed": {
+    "message": "This business is not managed in the customer portal, so there is nothing to approve here."
+  },
+  "noPortalRequests": {
+    "message": "There is nothing waiting for your approval."
+  },
+  "portalRequestsTwoStepTitle": {
+    "message": "Turn on two-step login to approve"
+  },
+  "portalRequestsTwoStepDesc": {
+    "message": "Approving needs a code from an authenticator app, a passkey or a Yubico key. Codes sent by email do not count. You can refuse requests without one."
+  },
+  "portalRequestsNotDone": {
+    "message": "Some requests were not changed"
+  },
+  "portalRequestAboutYou": {
+    "message": "This is about you, so another owner has to answer it."
+  },
+  "approveSelected": {
+    "message": "Approve selected"
+  },
+  "refuseSelected": {
+    "message": "Refuse selected"
+  },
+  "portalRequestsApproved": {
+    "message": "Approved"
+  },
+  "portalRequestsRefused": {
+    "message": "Refused. Nothing has changed."
+  },
+  "refusePortalRequests": {
+    "message": "Refuse the selected requests ($COUNT$)?",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "refusePortalRequestsDesc": {
+    "message": "Nothing changes for the people or the business. If the change is still needed, it has to be asked for again in the customer portal."
+  },
+  "approvePortalRequests": {
+    "message": "Approve requests"
+  },
+  "approvePortalRequestsDesc": {
+    "message": "You are about to approve:"
+  },
+  "howToConfirmItsYou": {
+    "message": "How to confirm it's you"
+  },
+  "approveWithPasskeyDesc": {
+    "message": "Select Approve, then follow the steps in your browser."
+  },
+  "approveWithAuthenticatorDesc": {
+    "message": "Enter the code that your authenticator app shows now."
+  },
+  "approveWithYubiKeyDesc": {
+    "message": "Plug in your Yubico key, select this box, then touch the button on the key."
+  },
+  "portalRequestJoin": {
+    "message": "Add $NAME$ as $ROLE$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Alex Example"
+      },
+      "role": {
+        "content": "$2",
+        "example": "Admin"
+      }
+    }
+  },
+  "portalRequestRole": {
+    "message": "Change $NAME$ from $CURRENT$ to $NEW$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Alex Example"
+      },
+      "current": {
+        "content": "$2",
+        "example": "User"
+      },
+      "new": {
+        "content": "$3",
+        "example": "Admin"
+      }
+    }
+  },
+  "portalRequestEmail": {
+    "message": "Change the work email of $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Alex Example"
+      }
+    }
+  },
+  "portalRequestEmails": {
+    "message": "From $CURRENT$ to $NEW$",
+    "placeholders": {
+      "current": {
+        "content": "$1",
+        "example": "alex@example.com"
+      },
+      "new": {
+        "content": "$2",
+        "example": "alex.smith@example.com"
+      }
+    }
+  },
+  "portalRequestLeft": {
+    "message": "Remove $NAME$, who is leaving",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Alex Example"
+      }
+    }
+  },
+  "portalRequestStudentLeft": {
+    "message": "Remove $NAME$, a student who is leaving",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Alex Example"
+      }
+    }
+  },
+  "portalRequestLeftDesc": {
+    "message": "Leaving date: $DATE$. Their work vault is then locked, and deleted after 90 days.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "1 Mar 2027"
+      }
+    }
+  },
+  "portalRequestVaultOff": {
+    "message": "Take away the work vault of $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Alex Example"
+      }
+    }
+  },
+  "portalRequestVaultOffDesc": {
+    "message": "Their work vault is locked at once, and deleted after 90 days."
+  },
+  "portalRequestDomain": {
+    "message": "Trust $DOMAINS$",
+    "placeholders": {
+      "domains": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "portalRequestDomainDesc": {
+    "message": "Accounts with email addresses on a trusted domain belong to your business, which can lock and delete them. Approve this only if your business owns the domain."
+  },
+  "portalRequestCurrentDomains": {
+    "message": "Trusted or waiting now: $DOMAINS$",
+    "placeholders": {
+      "domains": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "portalRequestClose": {
+    "message": "Close this business"
+  },
+  "portalRequestCloseDesc": {
+    "message": "Everyone can then only view and export. After 90 days, all shared folders and work vaults are deleted for good."
+  },
+  "customerPortal": {
+    "message": "Customer portal"
+  },
+  "setUpTwoStepLoginNow": {
+    "message": "Set up two-step login"
+  },
+  "showInCustomerPortal": {
+    "message": "Show in customer portal"
+  },
+  "portalSharedFoldersDesc": {
+    "message": "Choose which shared folders the customer portal can add people to. Names are encrypted, so the portal and JAM IT & Design can read only the names you show here. They can never see what is inside."
+  },
+  "portalNoSharedFolders": {
+    "message": "There are no shared folders yet. Create one first, then come back to this page."
+  },
+  "portalSharedFolderNameWarning": {
+    "message": "The customer portal, and so JAM IT & Design, will see the name “$NAME$”. They cannot see what is inside.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Marketing"
+      }
+    }
+  },
+  "portalSharedFolderAccess": {
+    "message": "People added in the portal can"
+  },
+  "portalSharedFolderView": {
+    "message": "View items"
+  },
+  "portalSharedFolderEdit": {
+    "message": "View and edit items"
+  },
+  "studentsCanBeAdded": {
+    "message": "Students can be added"
+  },
+  "studentsCanBeAddedDesc": {
+    "message": "Students can only ever view items."
+  },
+  "portalSharedFolderShown": {
+    "message": "Shown in portal"
+  },
+  "portalSharedFolderHidden": {
+    "message": "Not in portal"
+  },
+  "portalSharedFolderOldName": {
+    "message": "The portal still shows the old name, “$NAME$”.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Marketing"
+      }
+    }
+  },
+  "sendNewName": {
+    "message": "Send new name"
+  },
+  "hideSharedFolderTitle": {
+    "message": "Hide “$NAME$” from the customer portal?",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Marketing"
+      }
+    }
+  },
+  "hideSharedFolderDesc": {
+    "message": "The portal can no longer add or remove people. Everyone who is in the shared folder now stays in it."
+  },
+  "portalSharedFolderSaved": {
+    "message": "Saved. The customer portal is updated within a few minutes."
+  },
+  "portalManagesDomains": {
+    "message": "JAM IT & Design looks after the domains of your business. To add or remove one, use the customer portal or ask JAM IT & Design."
+  },
+  "changeSharedFolderLabel": {
+    "message": "Change how $NAME$ is shown",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Marketing"
+      }
+    }
+  },
+  "showSharedFolderLabel": {
+    "message": "Show $NAME$ in customer portal",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Marketing"
+      }
+    }
+  },
+  "hideSharedFolderLabel": {
+    "message": "Hide $NAME$ from customer portal",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Marketing"
+      }
+    }
+  },
+  "show": {
+    "message": "Show"
   }
 }

@@ -1,0 +1,91 @@
+<app-header></app-header>
+
+<bit-container>
+  @if (notManaged()) {
+    <p bitTypography="body1">{{ "portalNotUsed" | i18n }}</p>
+  } @else if (rows(); as rows) {
+    <p bitTypography="body1" class="tw-max-w-2xl">{{ "portalSharedFoldersDesc" | i18n }}</p>
+    @if (rows.length === 0) {
+      <p bitTypography="body1">{{ "portalNoSharedFolders" | i18n }}</p>
+    } @else {
+      <bit-table layout="auto">
+        <ng-container header>
+          <tr>
+            <th bitCell>{{ "sharedFolder" | i18n }}</th>
+            <th bitCell>
+              <span class="tw-sr-only">{{ "options" | i18n }}</span>
+            </th>
+          </tr>
+        </ng-container>
+        <ng-template body>
+          @for (row of rows; track row.folder.id) {
+            <tr bitRow>
+              <td bitCell class="tw-break-words">
+                <div class="tw-mb-1 tw-font-medium">{{ row.folder.name }}</div>
+                @if (row.shown; as shown) {
+                  <span bitBadge variant="success">{{ "portalSharedFolderShown" | i18n }}</span>
+                  <div class="tw-text-muted">
+                    {{ "portalSharedFolderAccess" | i18n }}:
+                    {{
+                      (shown.canEdit ? "portalSharedFolderEdit" : "portalSharedFolderView") | i18n
+                    }}
+                  </div>
+                  @if (shown.studentsAllowed) {
+                    <div class="tw-text-muted">{{ "studentsCanBeAdded" | i18n }}</div>
+                  }
+                  @if (shown.name !== row.folder.name) {
+                    <div>
+                      {{ "portalSharedFolderOldName" | i18n: shown.name }}
+                      <button
+                        type="button"
+                        bitButton
+                        buttonType="secondary"
+                        size="small"
+                        [bitAction]="sendNewName(row)"
+                      >
+                        {{ "sendNewName" | i18n }}
+                      </button>
+                    </div>
+                  }
+                } @else {
+                  <span bitBadge variant="secondary">{{ "portalSharedFolderHidden" | i18n }}</span>
+                }
+              </td>
+              <td bitCell>
+                <div class="tw-flex tw-flex-wrap tw-justify-end tw-gap-2">
+                  <button
+                    type="button"
+                    bitButton
+                    buttonType="secondary"
+                    size="small"
+                    [attr.aria-label]="
+                      (row.shown ? 'changeSharedFolderLabel' : 'showSharedFolderLabel')
+                        | i18n: row.folder.name
+                    "
+                    [bitAction]="change(row)"
+                  >
+                    {{ (row.shown ? "edit" : "show") | i18n }}
+                  </button>
+                  @if (row.shown) {
+                    <button
+                      type="button"
+                      bitButton
+                      buttonType="secondary"
+                      size="small"
+                      [attr.aria-label]="'hideSharedFolderLabel' | i18n: row.folder.name"
+                      [bitAction]="hide(row)"
+                    >
+                      {{ "hide" | i18n }}
+                    </button>
+                  }
+                </div>
+              </td>
+            </tr>
+          }
+        </ng-template>
+      </bit-table>
+    }
+  } @else {
+    <bit-icon name="bwi-spinner" class="bwi-spin" [ariaLabel]="'loading' | i18n" />
+  }
+</bit-container>

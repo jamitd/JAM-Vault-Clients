@@ -18,6 +18,8 @@ import { FeatureFlag } from "@bitwarden/common/enums/feature-flag.enum";
 
 import { deepLinkGuard } from "../../auth/guards/deep-link/deep-link.guard";
 import { PAM_ORG_ADMIN_ROUTE } from "../../pam/pam-org-admin-route.token";
+import { PartnerApprovalsComponent } from "../../partner/approvals/partner-approvals.component";
+import { PartnerSharedFoldersComponent } from "../../partner/shared-folders/partner-shared-folders.component";
 
 import { VaultModule } from "./collections/vault.module";
 import { organizationPermissionsGuard } from "./guards/org-permissions.guard";
@@ -71,6 +73,18 @@ const routes: Routes = [
           import("../organizations/reporting/organization-reporting.routes").then(
             (m) => m.organizationReportingRoutes,
           ),
+      },
+      {
+        path: "portal-approvals",
+        component: PartnerApprovalsComponent,
+        canActivate: [organizationPermissionsGuard((org) => org.isOwner)],
+        data: { titleId: "portalRequests" },
+      },
+      {
+        path: "portal-shared-folders",
+        component: PartnerSharedFoldersComponent,
+        canActivate: [organizationPermissionsGuard((org) => org.isAdmin)],
+        data: { titleId: "sharedFolders" },
       },
       {
         path: "billing",
