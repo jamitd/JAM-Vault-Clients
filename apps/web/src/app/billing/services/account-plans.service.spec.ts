@@ -2,6 +2,7 @@ import { TestBed } from "@angular/core/testing";
 import { mock } from "jest-mock-extended";
 import { of } from "rxjs";
 
+import { AccountPlanState, AccountPlanType } from "@bitwarden/billing";
 import { ApiService } from "@bitwarden/common/abstractions/api.service";
 import { OrganizationService } from "@bitwarden/common/admin-console/abstractions/organization/organization.service.abstraction";
 import { Organization } from "@bitwarden/common/admin-console/models/domain/organization";
@@ -10,8 +11,6 @@ import { ProductTierType } from "@bitwarden/common/billing/enums";
 import { ErrorResponse } from "@bitwarden/common/models/response/error.response";
 import { LogService } from "@bitwarden/common/platform/abstractions/log.service";
 import { UserId } from "@bitwarden/user-core";
-
-import { AccountPlanState, AccountPlanType } from "../clients/account-plans.client";
 
 import { AccountPlansService } from "./account-plans.service";
 

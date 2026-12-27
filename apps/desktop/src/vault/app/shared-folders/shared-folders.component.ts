@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component } from "@angular/core";
 
+import { PlanNoticeComponent } from "@bitwarden/billing";
 import {
   SharedFoldersBreadcrumbsComponent,
   SharedFoldersComponent as VaultSharedFoldersComponent,
@@ -24,6 +25,7 @@ import { DesktopHeaderComponent } from "../../../app/layout/header";
     DesktopHeaderComponent,
     SharedFoldersBreadcrumbsComponent,
     VaultSharedFoldersComponent,
+    PlanNoticeComponent,
     VaultOrganizationUserNotificationsComponent,
   ],
 })

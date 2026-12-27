@@ -1,0 +1,20 @@
+@if (notice(); as notice) {
+  <bit-banner variant="warning" (dismiss)="dismiss()">
+    @switch (notice.kind) {
+      @case ("viewOnly") {
+        {{ "vaultIsViewOnly" | i18n }}
+      }
+      @case ("organizationsViewOnly") {
+        {{ "organizationItemsAreViewOnly" | i18n: notice.organizationNames.join(", ") }}
+      }
+      @case ("grace") {
+        {{
+          "planEndedRenewBy"
+            | i18n
+              : (notice.endedOn | date: "mediumDate" : "UTC")
+              : (notice.lastDay | date: "mediumDate" : "UTC")
+        }}
+      }
+    }
+  </bit-banner>
+}

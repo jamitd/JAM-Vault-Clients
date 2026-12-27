@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component } from "@angular/core";
 
+import { PlanNoticeComponent } from "@bitwarden/billing";
 import { safeProvider } from "@bitwarden/ui-common";
 import {
   BULK_DELETE_DIALOG,
@@ -31,6 +32,7 @@ import { CollectionWebDialogAdapter } from "./collection-web-dialog.adapter";
     HeaderModule,
     SharedFoldersBreadcrumbsComponent,
     VaultSharedFoldersComponent,
+    PlanNoticeComponent,
     VaultOrganizationUserNotificationsComponent,
   ],
   providers: [

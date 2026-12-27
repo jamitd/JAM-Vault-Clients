@@ -9,6 +9,7 @@ import { CollectionService, OrganizationUserApiService } from "@bitwarden/admin-
 import { WINDOW } from "@bitwarden/angular/services/injection-tokens";
 import { NudgesService, NudgeType, PremiumUpsellService } from "@bitwarden/angular/vault";
 import { AutomaticUserConfirmationService } from "@bitwarden/auto-confirm/angular";
+import { AccountPlansClient } from "@bitwarden/billing";
 import {
   InternalOrganizationServiceAbstraction,
   OrganizationService,
@@ -554,6 +555,7 @@ const buildProviders = (args: StoryArgs) => {
     // `providers`, which outrank `applicationConfig`, so the real implementation is always
     // constructed and these two dependencies of it have to be satisfied here.
     { provide: OrganizationUserApiService, useValue: {} },
+    { provide: AccountPlansClient, useValue: { getPlans: () => Promise.resolve([]) } },
     { provide: SyncService, useValue: { fullSync: () => Promise.resolve(true) } },
     // The real CDK announcer tears its live element down with the first fixture, so later ones
     // would announce into a detached node.

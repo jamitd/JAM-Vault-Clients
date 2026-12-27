@@ -15,6 +15,7 @@ import { ActivatedRoute, Router, RouterLink } from "@angular/router";
 import { combineLatest, filter, firstValueFrom, map, shareReplay, switchMap, take } from "rxjs";
 
 import { CollectionService } from "@bitwarden/admin-console/common";
+import { PlanNoticeComponent } from "@bitwarden/billing";
 import { OrganizationService } from "@bitwarden/common/admin-console/abstractions/organization/organization.service.abstraction";
 import { PolicyService } from "@bitwarden/common/admin-console/abstractions/policy/policy.service.abstraction";
 import {
@@ -166,6 +167,7 @@ function selectionScopeDetail(scope: VaultScope): string {
     IconTileComponent,
     VaultItemsTableComponent,
     VaultOnboardingComponent,
+    PlanNoticeComponent,
     VaultOrganizationUserNotificationsComponent,
     VaultRemountOnDirective,
     CardGridComponent,

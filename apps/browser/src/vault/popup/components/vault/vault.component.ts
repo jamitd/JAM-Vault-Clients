@@ -38,6 +38,7 @@ import {
   AutoConfirmState,
   AutomaticUserConfirmationService,
 } from "@bitwarden/auto-confirm/angular";
+import { PlanNoticeComponent } from "@bitwarden/billing";
 import { InternalOrganizationServiceAbstraction } from "@bitwarden/common/admin-console/abstractions/organization/organization.service.abstraction";
 import { AccountService } from "@bitwarden/common/auth/abstractions/account.service";
 import { getUserId } from "@bitwarden/common/auth/services/account.service";
@@ -122,6 +123,7 @@ const NEW_EXPERIENCE_DARK_IMG = "../../../../images/new-experience/new-experienc
     AtRiskPasswordCalloutComponent,
     CalloutModule,
     TypographyModule,
+    PlanNoticeComponent,
     VaultOrganizationUserNotificationsComponent,
     VaultPopupListTableComponent,
     VaultSwitcherComponent,
