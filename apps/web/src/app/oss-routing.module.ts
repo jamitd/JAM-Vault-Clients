@@ -109,6 +109,9 @@ import { ConfirmKeyConnectorDomainComponent } from "./key-management/key-connect
 import { FrontendLayoutComponent } from "./layouts/frontend-layout.component";
 import { UserLayoutComponent } from "./layouts/user-layout.component";
 import { PAM_ROUTES } from "./pam/pam-routes.token";
+import { FamilyVaultClaimComponent } from "./partner/family-vault-claim.component";
+import { FamilyVaultOfferComponent } from "./partner/family-vault-offer.component";
+import { WorkEmailChangeComponent } from "./partner/work-email-change.component";
 import { AppearanceComponent } from "./settings/appearance.component";
 import { DomainRulesComponent } from "./settings/domain-rules.component";
 import { CredentialGeneratorComponent } from "./tools/credential-generator/credential-generator.component";
@@ -701,6 +704,36 @@ const routes: Routes = [
           maxWidth: "4xl",
         } satisfies RouteDataProperties & AnonLayoutWrapperData,
         children: [{ path: "", component: PlansComponent }],
+      },
+      {
+        path: "family-vault-claim",
+        data: {
+          pageTitle: { key: "claimYourFamilyVault" },
+          titleId: "claimYourFamilyVault",
+          hidePageIcon: true,
+          doNotSaveUrl: true,
+        } satisfies RouteDataProperties & AnonLayoutWrapperData,
+        children: [{ path: "", component: FamilyVaultClaimComponent }],
+      },
+      {
+        path: "family-vault-offer",
+        data: {
+          pageTitle: { key: "useYourWorkOffer" },
+          titleId: "useYourWorkOffer",
+          hidePageIcon: true,
+          doNotSaveUrl: true,
+        } satisfies RouteDataProperties & AnonLayoutWrapperData,
+        children: [{ path: "", component: FamilyVaultOfferComponent }],
+      },
+      {
+        path: "work-email-change",
+        data: {
+          pageTitle: { key: "confirmYourNewWorkEmail" },
+          titleId: "confirmYourNewWorkEmail",
+          hidePageIcon: true,
+          doNotSaveUrl: true,
+        } satisfies RouteDataProperties & AnonLayoutWrapperData,
+        children: [{ path: "", component: WorkEmailChangeComponent }],
       },
       {
         path: AuthRoute.ChangePassword,

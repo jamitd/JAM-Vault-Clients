@@ -33,6 +33,9 @@
     <p>
       {{ "changeEmailDesc" | i18n: formGroup.controls.userVerificationAndNewEmail.value.newEmail }}
     </p>
+    @if (claimedByOrganization()) {
+      <bit-callout type="info">{{ "changeEmailAgreeFirst" | i18n }}</bit-callout>
+    }
     @if (!selfServiceChangeEmailEnabled()) {
       <bit-callout type="warning">{{ "loggedOutWarning" | i18n }}</bit-callout>
     }

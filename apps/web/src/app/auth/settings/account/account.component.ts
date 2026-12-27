@@ -34,6 +34,7 @@ import { SetAccountVerifyDevicesDialogComponent } from "./set-account-verify-dev
 export class AccountComponent implements OnInit, OnDestroy {
   private destroy$ = new Subject<void>();
 
+  userIsClaimedByOrganization$: Observable<boolean> = new Observable();
   showChangeEmail$: Observable<boolean> = new Observable();
   showPurgeVault$: Observable<boolean> = new Observable();
   showDeleteAccount$: Observable<boolean> = new Observable();
@@ -55,6 +56,8 @@ export class AccountComponent implements OnInit, OnDestroy {
       .pipe(
         map((organizations) => organizations.some((o) => o.userIsClaimedByOrganization === true)),
       );
+
+    this.userIsClaimedByOrganization$ = userIsClaimedByOrganization$;
 
     const hasMasterPassword$ = this.userDecryptionOptionsService.hasMasterPasswordById$(userId);
 

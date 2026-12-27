@@ -1,0 +1,42 @@
+@if (link.details(); as details) {
+  @switch (answer()) {
+    @case ("agree") {
+      <div role="status">
+        <p bitTypography="body1">{{ "workEmailChangeAgreed" | i18n: details.newEmail }}</p>
+        <ol class="tw-list-decimal tw-ps-5 tw-mb-4">
+          <li>{{ "workEmailChangeStepLogIn" | i18n: details.currentEmail }}</li>
+          <li>{{ "workEmailChangeStepSettings" | i18n }}</li>
+          <li>{{ "workEmailChangeStepAddress" | i18n: details.newEmail }}</li>
+          <li>{{ "workEmailChangeStepCode" | i18n }}</li>
+        </ol>
+      </div>
+      <a bitButton buttonType="primary" [block]="true" routerLink="/login">{{ "logIn" | i18n }}</a>
+    }
+    @case ("refuse") {
+      <p bitTypography="body1" role="status">
+        {{ "workEmailChangeRefused" | i18n: details.currentEmail }}
+      </p>
+      <bit-callout type="warning">{{ "workEmailChangeRefusedAdvice" | i18n }}</bit-callout>
+    }
+    @default {
+      <p bitTypography="body1">{{ "workEmailChangeDesc" | i18n: details.businessName }}</p>
+      <dl>
+        <dt class="tw-font-medium">{{ "currentEmailAddress" | i18n }}</dt>
+        <dd class="tw-break-words tw-mb-2">{{ details.currentEmail }}</dd>
+        <dt class="tw-font-medium">{{ "newEmailAddress" | i18n }}</dt>
+        <dd class="tw-break-words">{{ details.newEmail }}</dd>
+      </dl>
+      <bit-callout type="warning">{{ "workEmailChangeWarning" | i18n }}</bit-callout>
+      <div class="tw-flex tw-gap-2">
+        <button type="button" bitButton buttonType="primary" [block]="true" [bitAction]="agree">
+          {{ "agreeToChange" | i18n }}
+        </button>
+        <button type="button" bitButton buttonType="secondary" [block]="true" [bitAction]="refuse">
+          {{ "refuseChange" | i18n }}
+        </button>
+      </div>
+    }
+  }
+} @else {
+  <app-partner-link-status [problem]="link.problem()" expiredKey="workEmailChangeExpired" />
+}
