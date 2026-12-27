@@ -38,7 +38,6 @@ describe("PlanNoticeService", () => {
 
   beforeEach(() => {
     client = mock<AccountPlansClient>();
-    client.getPlans = jest.fn();
     organizationService = mock<OrganizationService>();
     TestBed.configureTestingModule({
       providers: [
