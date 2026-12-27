@@ -18,6 +18,7 @@ import { OrganizationId, UserId } from "@bitwarden/common/types/guid";
 
 import { OrganizationWarningsService } from "../../../billing/organizations/warnings/services/organization-warnings.service";
 import { FreeFamiliesPolicyService } from "../../../billing/services/free-families-policy.service";
+import { PartnerSharedFoldersClient } from "../../../partner/shared-folders/partner-shared-folders.client";
 import { InviteLinkCalloutService } from "../members/services/invite-link-callout/invite-link-callout.service";
 import { NeedsConfirmationCountService } from "../members/services/needs-confirmation-count/needs-confirmation-count.service";
 
@@ -35,6 +36,7 @@ describe("OrganizationLayoutComponent", () => {
   let mockOrganizationWarningsService: MockProxy<OrganizationWarningsService>;
   let mockInviteLinkCalloutService: MockProxy<InviteLinkCalloutService>;
   let mockAccountService: ReturnType<typeof mockAccountServiceWith>;
+  let mockPartnerSharedFoldersClient: MockProxy<PartnerSharedFoldersClient>;
   let mockNeedsConfirmationCountService: MockProxy<NeedsConfirmationCountService>;
   let membersTableV2: boolean;
 
@@ -92,6 +94,7 @@ describe("OrganizationLayoutComponent", () => {
     mockOrganizationWarningsService = mock<OrganizationWarningsService>();
     mockInviteLinkCalloutService = mock<InviteLinkCalloutService>();
     mockAccountService = mockAccountServiceWith(userId);
+    mockPartnerSharedFoldersClient = mock<PartnerSharedFoldersClient>();
     mockNeedsConfirmationCountService = mock<NeedsConfirmationCountService>();
     mockNeedsConfirmationCountService.count$.mockReturnValue(of(0));
     membersTableV2 = true;
@@ -128,6 +131,7 @@ describe("OrganizationLayoutComponent", () => {
           },
         },
         { provide: I18nService, useValue: mockI18nService },
+        { provide: PartnerSharedFoldersClient, useValue: mockPartnerSharedFoldersClient },
         { provide: NeedsConfirmationCountService, useValue: mockNeedsConfirmationCountService },
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -149,6 +153,31 @@ describe("OrganizationLayoutComponent", () => {
 
       const result = await firstValueFrom(component.organization$);
       expect(result.id).toBe(orgId);
+    });
+  });
+
+  describe("usesCustomerPortal$", () => {
+    const usesCustomerPortal$ = () => (component as any).usesCustomerPortal$;
+
+    it.each([true, false])("says what the server says to an admin: %s", async (used) => {
+      mockOrganizationService.organizations$.mockReturnValue(of([makeOrg({ isAdmin: true })]));
+      mockPartnerSharedFoldersClient.usesCustomerPortal.mockResolvedValue(used);
+
+      expect(await firstValueFrom(usesCustomerPortal$())).toBe(used);
+    });
+
+    it("does not ask for someone who may not know", async () => {
+      mockOrganizationService.organizations$.mockReturnValue(of([makeOrg({ isAdmin: false })]));
+
+      expect(await firstValueFrom(usesCustomerPortal$())).toBe(false);
+      expect(mockPartnerSharedFoldersClient.usesCustomerPortal).not.toHaveBeenCalled();
+    });
+
+    it("hides the menu when the server cannot be reached", async () => {
+      mockOrganizationService.organizations$.mockReturnValue(of([makeOrg({ isAdmin: true })]));
+      mockPartnerSharedFoldersClient.usesCustomerPortal.mockRejectedValue(new Error("offline"));
+
+      expect(await firstValueFrom(usesCustomerPortal$())).toBe(false);
     });
   });
 

@@ -115,6 +115,18 @@
       route="integrations"
       *ngIf="integrationPageEnabled$ | async"
     ></bit-nav-item>
+    @if (usesCustomerPortal$ | async) {
+      <bit-nav-group
+        icon="bwi-business"
+        [text]="'customerPortal' | i18n"
+        [route]="organization.isOwner ? 'portal-approvals' : 'portal-shared-folders'"
+      >
+        @if (organization.isOwner) {
+          <bit-nav-item [text]="'portalRequests' | i18n" route="portal-approvals"></bit-nav-item>
+        }
+        <bit-nav-item [text]="'sharedFolders' | i18n" route="portal-shared-folders"></bit-nav-item>
+      </bit-nav-group>
+    }
     <bit-nav-group
       icon="bwi-cog"
       [text]="'settings' | i18n"

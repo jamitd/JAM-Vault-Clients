@@ -9,6 +9,8 @@ import { ValidationService } from "@bitwarden/common/platform/abstractions/valid
 import { OrganizationId } from "@bitwarden/common/types/guid";
 import { DialogService, ToastService } from "@bitwarden/components";
 
+import { PartnerSharedFoldersClient } from "../../../../partner/shared-folders/partner-shared-folders.client";
+
 import { VerifiedDomainsComponent } from "./verified-domains.component";
 
 describe("VerifiedDomainsComponent", () => {
@@ -25,12 +27,15 @@ describe("VerifiedDomainsComponent", () => {
     verifiedDate: "2026-01-01T00:00:00Z",
   });
 
+  let portal: MockProxy<PartnerSharedFoldersClient>;
   let api: MockProxy<OrgDomainApiServiceAbstraction>;
   let dialogService: MockProxy<DialogService>;
   let toastService: MockProxy<ToastService>;
   let fixture: ComponentFixture<VerifiedDomainsComponent>;
 
   beforeEach(async () => {
+    portal = mock<PartnerSharedFoldersClient>();
+    portal.usesCustomerPortal.mockResolvedValue(false);
     api = mock<OrgDomainApiServiceAbstraction>();
     api.getAllByOrgId.mockResolvedValue([pending, verified]);
     dialogService = mock<DialogService>();
@@ -42,6 +47,7 @@ describe("VerifiedDomainsComponent", () => {
       imports: [VerifiedDomainsComponent],
       providers: [
         { provide: OrgDomainApiServiceAbstraction, useValue: api },
+        { provide: PartnerSharedFoldersClient, useValue: portal },
         { provide: DialogService, useValue: dialogService },
         { provide: I18nService, useValue: i18nService },
         { provide: PlatformUtilsService, useValue: mock<PlatformUtilsService>() },
@@ -64,6 +70,21 @@ describe("VerifiedDomainsComponent", () => {
     expect(query("verified-domains_button_verify-pending")).not.toBeNull();
     expect(query("verified-domains_input_txt-verified")).toBeNull();
     expect(query("verified-domains_button_verify-verified")).toBeNull();
+  });
+
+  it("lets a business that the customer portal manages only look", async () => {
+    expect(query("verified-domains_button_add")).not.toBeNull();
+    expect(query("verified-domains_button_remove-verified")).not.toBeNull();
+
+    portal.usesCustomerPortal.mockResolvedValue(true);
+    fixture.componentRef.setInput("organizationId", "org-2");
+    fixture.detectChanges();
+    await fixture.whenStable();
+    fixture.detectChanges();
+
+    expect(query("verified-domains_button_add")).toBeNull();
+    expect(query("verified-domains_button_remove-verified")).toBeNull();
+    expect(query("verified-domains_input_txt-pending")).not.toBeNull();
   });
 
   it("adds a domain in lower case", async () => {

@@ -1,4 +1,9 @@
-import { ActivatedRoute, convertToParamMap, provideRouter } from "@angular/router";
+import {
+  ActivatedRoute,
+  convertToParamMap,
+  provideRouter,
+  withHashLocation,
+} from "@angular/router";
 import { applicationConfig, Meta, moduleMetadata, StoryObj } from "@storybook/angular";
 import { userEvent, within } from "storybook/test";
 
@@ -20,7 +25,7 @@ export default {
   title: "Web/Partner/Work Email Change",
   component: WorkEmailChangeComponent,
   decorators: [
-    applicationConfig({ providers: [provideRouter([])] }),
+    applicationConfig({ providers: [provideRouter([], withHashLocation())] }),
     moduleMetadata({
       imports: [WorkEmailChangeComponent],
       providers: [

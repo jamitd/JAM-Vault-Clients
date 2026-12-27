@@ -1,0 +1,66 @@
+<form
+  bit-dialog
+  [formGroup]="formGroup"
+  [bitSubmit]="submit"
+  dialogSize="default"
+  [title]="'approvePortalRequests' | i18n"
+>
+  <ng-container bitDialogContent>
+    <p bitTypography="body1">{{ "approvePortalRequestsDesc" | i18n }}</p>
+    <ul class="tw-list-disc tw-ps-5 tw-mb-4">
+      @for (title of data.titles; track $index) {
+        <li>{{ title }}</li>
+      }
+    </ul>
+
+    @if (providers.length > 1) {
+      <bit-radio-group formControlName="provider">
+        <bit-label>{{ "howToConfirmItsYou" | i18n }}</bit-label>
+        @for (option of providers; track option.type) {
+          <bit-radio-button [value]="option.type">
+            <bit-label>{{ option.nameKey | i18n }}</bit-label>
+          </bit-radio-button>
+        }
+      </bit-radio-group>
+    }
+
+    @if (usesSecurityKey()) {
+      @if (!readingSecurityKey()) {
+        <p bitTypography="body1" class="tw-mb-0">{{ "approveWithPasskeyDesc" | i18n }}</p>
+      }
+      <iframe
+        id="webauthn_iframe"
+        sandbox="allow-scripts allow-same-origin"
+        class="tw-w-full tw-h-20 tw-border-0"
+        [title]="'webAuthnTitle' | i18n"
+        [class.tw-hidden]="!readingSecurityKey()"
+      ></iframe>
+    } @else {
+      <bit-form-field>
+        <bit-label>{{ "verificationCode" | i18n }}</bit-label>
+        @if (usesAuthenticator()) {
+          <input
+            bitInput
+            type="text"
+            formControlName="code"
+            inputmode="numeric"
+            autocomplete="one-time-code"
+            maxlength="10"
+          />
+          <bit-hint>{{ "approveWithAuthenticatorDesc" | i18n }}</bit-hint>
+        } @else {
+          <input bitInput type="password" formControlName="code" autocomplete="off" />
+          <bit-hint>{{ "approveWithYubiKeyDesc" | i18n }}</bit-hint>
+        }
+      </bit-form-field>
+    }
+  </ng-container>
+  <ng-container bitDialogFooter>
+    <button type="submit" bitButton bitFormButton buttonType="primary">
+      {{ "approve" | i18n }}
+    </button>
+    <button type="button" bitButton bitFormButton buttonType="secondary" bitDialogClose>
+      {{ "cancel" | i18n }}
+    </button>
+  </ng-container>
+</form>

@@ -1,0 +1,34 @@
+<form
+  bit-dialog
+  [formGroup]="formGroup"
+  [bitSubmit]="submit"
+  dialogSize="default"
+  [title]="'showInCustomerPortal' | i18n"
+  [subtitle]="data.name"
+>
+  <ng-container bitDialogContent>
+    <bit-callout type="info">{{ "portalSharedFolderNameWarning" | i18n: data.name }}</bit-callout>
+    <bit-radio-group formControlName="canEdit">
+      <bit-label>{{ "portalSharedFolderAccess" | i18n }}</bit-label>
+      <bit-radio-button [value]="false">
+        <bit-label>{{ "portalSharedFolderView" | i18n }}</bit-label>
+      </bit-radio-button>
+      <bit-radio-button [value]="true">
+        <bit-label>{{ "portalSharedFolderEdit" | i18n }}</bit-label>
+      </bit-radio-button>
+    </bit-radio-group>
+    <bit-form-control disableMargin>
+      <input type="checkbox" bitCheckbox formControlName="studentsAllowed" />
+      <bit-label>{{ "studentsCanBeAdded" | i18n }}</bit-label>
+      <bit-hint>{{ "studentsCanBeAddedDesc" | i18n }}</bit-hint>
+    </bit-form-control>
+  </ng-container>
+  <ng-container bitDialogFooter>
+    <button type="submit" bitButton bitFormButton buttonType="primary">
+      {{ (data.shown ? "save" : "showInCustomerPortal") | i18n }}
+    </button>
+    <button type="button" bitButton bitFormButton buttonType="secondary" bitDialogClose>
+      {{ "cancel" | i18n }}
+    </button>
+  </ng-container>
+</form>

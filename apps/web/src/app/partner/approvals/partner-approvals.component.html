@@ -1,0 +1,108 @@
+<app-header></app-header>
+
+<bit-container>
+  @if (notManaged()) {
+    <p bitTypography="body1">{{ "portalNotUsed" | i18n }}</p>
+  } @else if (rows(); as rows) {
+    <p bitTypography="body1" class="tw-max-w-2xl">{{ "portalRequestsDesc" | i18n }}</p>
+
+    @if (needsTwoStep()) {
+      <bit-callout type="warning" [title]="'portalRequestsTwoStepTitle' | i18n">
+        <p>{{ "portalRequestsTwoStepDesc" | i18n }}</p>
+        <a bitLink routerLink="/settings/security/two-factor">{{
+          "setUpTwoStepLoginNow" | i18n
+        }}</a>
+      </bit-callout>
+    }
+
+    <div role="status">
+      @if (failures().length > 0) {
+        <bit-callout type="danger" [title]="'portalRequestsNotDone' | i18n">
+          <ul class="tw-list-disc tw-ps-5 tw-mb-0">
+            @for (failure of failures(); track $index) {
+              <li>{{ failure.title }}: {{ failure.message }}</li>
+            }
+          </ul>
+        </bit-callout>
+      }
+    </div>
+
+    @if (rows.length === 0) {
+      <p bitTypography="body1">{{ "noPortalRequests" | i18n }}</p>
+    } @else {
+      <bit-table layout="auto">
+        <ng-container header>
+          <tr>
+            <th bitCell class="tw-w-12">
+              <input
+                type="checkbox"
+                bitCheckbox
+                [checked]="allSelected()"
+                [disabled]="answerable().length === 0"
+                [attr.aria-label]="'selectAll' | i18n"
+                (change)="toggleAll()"
+              />
+            </th>
+            <th bitCell>{{ "portalRequest" | i18n }}</th>
+          </tr>
+        </ng-container>
+        <ng-template body>
+          @for (row of rows; track row.request.id) {
+            <tr bitRow>
+              <td bitCell>
+                <input
+                  type="checkbox"
+                  bitCheckbox
+                  [checked]="row.selected"
+                  [disabled]="row.request.isAboutYou"
+                  [attr.aria-label]="row.title"
+                  (change)="toggle(row.request.id)"
+                />
+              </td>
+              <td bitCell class="tw-break-words">
+                <div class="tw-font-medium">{{ row.title }}</div>
+                @for (detail of row.details; track $index) {
+                  <div class="tw-text-muted">{{ detail }}</div>
+                }
+                <div class="tw-text-muted">
+                  {{
+                    "portalRequestDates"
+                      | i18n
+                        : (row.request.requestedAt | date: "mediumDate")
+                        : (row.request.expiresAt | date: "mediumDate")
+                  }}
+                </div>
+                @if (row.request.isAboutYou) {
+                  <div class="tw-text-muted tw-italic">{{ "portalRequestAboutYou" | i18n }}</div>
+                }
+              </td>
+            </tr>
+          }
+        </ng-template>
+      </bit-table>
+
+      <div class="tw-flex tw-gap-2 tw-mt-4">
+        <button
+          type="button"
+          bitButton
+          buttonType="primary"
+          [disabled]="selected().length === 0 || needsTwoStep()"
+          [bitAction]="approve"
+        >
+          {{ "approveSelected" | i18n }}
+        </button>
+        <button
+          type="button"
+          bitButton
+          buttonType="secondary"
+          [disabled]="selected().length === 0"
+          [bitAction]="refuse"
+        >
+          {{ "refuseSelected" | i18n }}
+        </button>
+      </div>
+    }
+  } @else {
+    <bit-icon name="bwi-spinner" class="bwi-spin" [ariaLabel]="'loading' | i18n" />
+  }
+</bit-container>

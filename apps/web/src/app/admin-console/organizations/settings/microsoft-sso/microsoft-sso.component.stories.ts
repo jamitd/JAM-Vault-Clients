@@ -16,6 +16,8 @@ import { PlatformUtilsService } from "@bitwarden/common/platform/abstractions/pl
 import { ValidationService } from "@bitwarden/common/platform/abstractions/validation.service";
 import { DialogService, ToastService } from "@bitwarden/components";
 
+import { PartnerSharedFoldersClient } from "../../../../partner/shared-folders/partner-shared-folders.client";
+
 import { MicrosoftSsoApiService } from "./microsoft-sso-api.service";
 import { MicrosoftSsoComponent } from "./microsoft-sso.component";
 import { MicrosoftSsoResponse } from "./microsoft-sso.response";
@@ -67,6 +69,10 @@ function providers(
           get: () => Promise.resolve(response),
           update: () => Promise.resolve(response),
         },
+      },
+      {
+        provide: PartnerSharedFoldersClient,
+        useValue: { usesCustomerPortal: () => Promise.resolve(false) },
       },
       {
         provide: OrgDomainApiServiceAbstraction,

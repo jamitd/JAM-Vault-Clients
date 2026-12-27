@@ -3,9 +3,11 @@ import { Component, inject } from "@angular/core";
 import { takeUntilDestroyed } from "@angular/core/rxjs-interop";
 import { ActivatedRoute, RouterModule } from "@angular/router";
 import {
+  catchError,
   combineLatest,
   distinctUntilChanged,
   filter,
+  from,
   map,
   Observable,
   of,
@@ -48,6 +50,7 @@ import { FreeFamiliesPolicyService } from "../../../billing/services/free-famili
 import { OrgSwitcherComponent } from "../../../layouts/org-switcher/org-switcher.component";
 import { WebLayoutModule } from "../../../layouts/web-layout.module";
 import { PamOrgNavSlotComponent } from "../../../pam/org-nav-slot/pam-org-nav-slot.component";
+import { PartnerSharedFoldersClient } from "../../../partner/shared-folders/partner-shared-folders.client";
 import { InviteLinkCalloutService } from "../members/services/invite-link-callout/invite-link-callout.service";
 import { NeedsConfirmationCountService } from "../members/services/needs-confirmation-count/needs-confirmation-count.service";
 
@@ -87,6 +90,8 @@ export class OrganizationLayoutComponent {
   private readonly i18nService = inject(I18nService);
   private readonly needsConfirmationCountService = inject(NeedsConfirmationCountService);
 
+  private readonly partnerSharedFoldersClient = inject(PartnerSharedFoldersClient);
+
   protected readonly logo = AdminConsoleLogo;
 
   protected readonly orgFilter = (org: Organization) => canAccessOrgAdmin(org);
@@ -104,6 +109,19 @@ export class OrganizationLayoutComponent {
 
   readonly canAccessExport$: Observable<boolean> = this.organization$.pipe(
     map((org) => org.canAccessExport),
+  );
+
+  /** Whether the customer portal manages this business. Only its owners and admins can ask. */
+  protected readonly usesCustomerPortal$: Observable<boolean> = this.organization$.pipe(
+    map((org) => (org.isAdmin && !org.isProviderUser ? org.id : undefined)),
+    distinctUntilChanged(),
+    switchMap((id) =>
+      id == null
+        ? of(false)
+        : from(this.partnerSharedFoldersClient.usesCustomerPortal(id)).pipe(
+            catchError(() => of(false)),
+          ),
+    ),
   );
 
   readonly showPaymentAndHistory$: Observable<boolean> = this.organization$.pipe(

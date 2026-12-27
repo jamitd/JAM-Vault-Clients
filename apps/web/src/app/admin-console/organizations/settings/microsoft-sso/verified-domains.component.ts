@@ -28,6 +28,8 @@ import {
 } from "@bitwarden/components";
 import { I18nPipe } from "@bitwarden/ui-common";
 
+import { PartnerSharedFoldersClient } from "../../../../partner/shared-folders/partner-shared-folders.client";
+
 /** Lists an organization's email domains, and lets someone add, verify and remove them. */
 @Component({
   selector: "app-verified-domains",
@@ -51,10 +53,14 @@ export class VerifiedDomainsComponent {
   private readonly orgDomainApiService = inject(OrgDomainApiServiceAbstraction);
   private readonly dialogService = inject(DialogService);
   private readonly i18nService = inject(I18nService);
+  private readonly partnerSharedFoldersClient = inject(PartnerSharedFoldersClient);
   private readonly toastService = inject(ToastService);
   private readonly validationService = inject(ValidationService);
 
   protected readonly domains = signal<OrganizationDomainResponse[]>([]);
+
+  /** The portal puts back what is changed here by hand, so its businesses can only look. */
+  protected readonly managedByPortal = signal<boolean | undefined>(undefined);
 
   protected readonly formGroup = new FormGroup({
     domainName: new FormControl("", { nonNullable: true, validators: [Validators.required] }),
@@ -117,6 +123,9 @@ export class VerifiedDomainsComponent {
 
   private async load(organizationId: OrganizationId) {
     try {
+      this.managedByPortal.set(
+        await this.partnerSharedFoldersClient.usesCustomerPortal(organizationId),
+      );
       this.domains.set(await this.orgDomainApiService.getAllByOrgId(organizationId));
     } catch (error) {
       this.validationService.showError(error);

@@ -23,15 +23,17 @@
             {{ "verifyDomain" | i18n }}
           </button>
         }
-        <button
-          type="button"
-          bitIconButton="bwi-trash"
-          buttonType="dangerGhost"
-          size="small"
-          [id]="'verified-domains_button_remove-' + domain.id"
-          [label]="'removeDomainLabel' | i18n: domain.domainName"
-          [bitAction]="remove(domain)"
-        ></button>
+        @if (managedByPortal() === false) {
+          <button
+            type="button"
+            bitIconButton="bwi-trash"
+            buttonType="dangerGhost"
+            size="small"
+            [id]="'verified-domains_button_remove-' + domain.id"
+            [label]="'removeDomainLabel' | i18n: domain.domainName"
+            [bitAction]="remove(domain)"
+          ></button>
+        }
       </div>
     </div>
     @if (!domain.verifiedDate) {
@@ -59,25 +61,29 @@
   </div>
 }
 
-<form [formGroup]="formGroup" [bitSubmit]="add">
-  <bit-form-field>
-    <bit-label>{{ "domainName" | i18n }}</bit-label>
-    <input
-      bitInput
-      type="text"
-      id="verified-domains_input_domain-name"
-      formControlName="domainName"
-      autocomplete="off"
-      [spellcheck]="false"
-    />
-  </bit-form-field>
-  <button
-    type="submit"
-    bitButton
-    bitFormButton
-    buttonType="secondary"
-    id="verified-domains_button_add"
-  >
-    {{ "addDomain" | i18n }}
-  </button>
-</form>
+@if (managedByPortal()) {
+  <p bitTypography="body1">{{ "portalManagesDomains" | i18n }}</p>
+} @else if (managedByPortal() === false) {
+  <form [formGroup]="formGroup" [bitSubmit]="add">
+    <bit-form-field>
+      <bit-label>{{ "domainName" | i18n }}</bit-label>
+      <input
+        bitInput
+        type="text"
+        id="verified-domains_input_domain-name"
+        formControlName="domainName"
+        autocomplete="off"
+        [spellcheck]="false"
+      />
+    </bit-form-field>
+    <button
+      type="submit"
+      bitButton
+      bitFormButton
+      buttonType="secondary"
+      id="verified-domains_button_add"
+    >
+      {{ "addDomain" | i18n }}
+    </button>
+  </form>
+}
