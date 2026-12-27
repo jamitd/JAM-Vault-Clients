@@ -36,7 +36,13 @@ describe("GetAppsDialogComponent", () => {
     expect(link.hasAttribute("target")).toBe(false);
   });
 
-  it.each(["getAppsBrowserExtension", "getAppsAndroid", "getAppsIphone", "getAppsMac"])(
+  it("downloads the Android app straight from GitHub", () => {
+    expect(row("getAppsAndroid").querySelector("a")!.getAttribute("href")).toBe(
+      "https://github.com/jamitd/JAM-Vault-Android/releases/download/test-downloads/JAM-Vault-Test-Android.apk",
+    );
+  });
+
+  it.each(["getAppsBrowserExtension", "getAppsIphone", "getAppsMac"])(
     "shows %s as coming soon, without a link",
     (nameKey) => {
       expect(row(nameKey).textContent).toContain("comingSoon");

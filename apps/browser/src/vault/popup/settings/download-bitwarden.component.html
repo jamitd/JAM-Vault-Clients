@@ -11,8 +11,17 @@
     <span bitTypography="body2">
       {{ "getTheMobileAppDesc" | i18n }}
     </span>
+    <a
+      class="tw-text-primary-600 tw-mt-4 tw-flex tw-no-underline tw-gap-2 tw-items-center"
+      [href]="downloads.Android"
+      bitLink
+      target="_blank"
+      endIcon="bwi-download"
+    >
+      {{ "downloadTestVersionFor" | i18n: "Android" }}
+    </a>
     <p bitTypography="body2" class="tw-text-muted tw-mb-0 tw-mt-4">
-      {{ "comingSoon" | i18n }}
+      iPhone: {{ "comingSoon" | i18n }}
     </p>
   </bit-card>
 

@@ -8128,6 +8128,15 @@
   "serverSourceCode": {
     "message": "Source code for the server"
   },
+  "appTestVersion": {
+    "message": "$APP$ (test version)",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Android"
+      }
+    }
+  },
   "appComingSoon": {
     "message": "$APP$ (coming soon)",
     "placeholders": {
