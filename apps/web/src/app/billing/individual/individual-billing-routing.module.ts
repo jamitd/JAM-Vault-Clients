@@ -2,7 +2,6 @@ import { inject, NgModule } from "@angular/core";
 import { RouterModule, Routes } from "@angular/router";
 
 import { PlatformUtilsService } from "@bitwarden/common/platform/abstractions/platform-utils.service";
-import { hasPremiumPersonallyGuard } from "@bitwarden/web-vault/app/billing/guards/has-premium-personally.guard";
 import { AccountPaymentDetailsComponent } from "@bitwarden/web-vault/app/billing/individual/payment-details/account-payment-details.component";
 import { SelfHostedPremiumComponent } from "@bitwarden/web-vault/app/billing/individual/premium/self-hosted-premium.component";
 import { CloudHostedAccountSubscriptionComponent } from "@bitwarden/web-vault/app/billing/individual/subscription/cloud-hosted-account-subscription.component";
@@ -25,15 +24,14 @@ const routes: Routes = [
        * Two-Route Matching Strategy for /user-subscription:
        *
        * 1. Self-Hosted Environment → SelfHostedAccountSubscriptionComponent
-       *    (Redirects to /premium if the user lacks a personal premium subscription)
+       *    (Shows the user's plan, and sends them to /premium if no plan covers them)
        * 2. Cloud-Hosted (default) → CloudHostedAccountSubscriptionComponent
        */
       {
         path: "user-subscription",
         component: SelfHostedAccountSubscriptionComponent,
-        data: { titleId: "premiumMembership" },
+        data: { titleId: "yourPlan" },
         canMatch: [isSelfHosted],
-        canActivate: [hasPremiumPersonallyGuard],
       },
       {
         path: "user-subscription",

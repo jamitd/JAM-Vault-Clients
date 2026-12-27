@@ -1,4 +1,4 @@
-@if (shouldShowUpgradeView$ | async) {
+@if (plans.value()?.length === 0) {
   <div class="tw-max-w-4xl tw-mx-auto">
     <div class="tw-text-center">
       <h1 class="tw-mt-10 tw-text-4xl">{{ "upgradeCompleteSecurity" | i18n }}</h1>

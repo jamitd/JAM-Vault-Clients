@@ -1,44 +1,54 @@
-import { TestBed } from "@angular/core/testing";
+import { ComponentFixture, TestBed } from "@angular/core/testing";
 import { ActivatedRoute, Router } from "@angular/router";
 import { mock } from "jest-mock-extended";
-import { firstValueFrom, of } from "rxjs";
+import { of } from "rxjs";
 
 import { AccountService } from "@bitwarden/common/auth/abstractions/account.service";
-import { BillingAccountProfileStateService } from "@bitwarden/common/billing/abstractions";
+
+import { AccountPlansService, CustomerPlan } from "../../services/account-plans.service";
 
 import { SelfHostedPremiumComponent } from "./self-hosted-premium.component";
 
 describe("SelfHostedPremiumComponent", () => {
   const navigate = jest.fn().mockResolvedValue(true);
 
-  function create(hasPremium: boolean): SelfHostedPremiumComponent {
+  async function create(
+    plans: CustomerPlan[],
+  ): Promise<ComponentFixture<SelfHostedPremiumComponent>> {
     navigate.mockClear();
-    const billingAccountProfileStateService = mock<BillingAccountProfileStateService>();
-    billingAccountProfileStateService.hasPremiumPersonally$.mockReturnValue(of(hasPremium));
+    const accountPlansService = mock<AccountPlansService>();
+    accountPlansService.getPlans.mockResolvedValue(plans);
 
     TestBed.configureTestingModule({
       imports: [SelfHostedPremiumComponent],
       providers: [
         { provide: AccountService, useValue: { activeAccount$: of({ id: "user-id" }) } },
         { provide: ActivatedRoute, useValue: {} },
-        { provide: BillingAccountProfileStateService, useValue: billingAccountProfileStateService },
+        { provide: AccountPlansService, useValue: accountPlansService },
         { provide: Router, useValue: { navigate } },
       ],
-    }).overrideComponent(SelfHostedPremiumComponent, { set: { template: "", imports: [] } });
+    }).overrideComponent(SelfHostedPremiumComponent, {
+      set: { template: "{{ plans.value()?.length === 0 ? 'upgrade' : '' }}", imports: [] },
+    });
 
-    return TestBed.createComponent(SelfHostedPremiumComponent).componentInstance;
+    const fixture = TestBed.createComponent(SelfHostedPremiumComponent);
+    fixture.detectChanges();
+    await fixture.whenStable();
+    fixture.detectChanges();
+    return fixture;
   }
 
-  it("shows the plans to someone without a personal plan", async () => {
-    const component = create(false);
+  it("shows the plans to someone without a plan", async () => {
+    const fixture = await create([]);
 
-    expect(await firstValueFrom(component["shouldShowUpgradeView$"])).toBe(true);
+    expect(fixture.nativeElement.textContent).toBe("upgrade");
     expect(navigate).not.toHaveBeenCalled();
   });
 
-  it("sends someone with a personal plan to their subscription", () => {
-    create(true);
+  it("sends someone with a plan to the page about their plan", async () => {
+    const fixture = await create([mock<CustomerPlan>()]);
 
+    expect(fixture.nativeElement.textContent).toBe("");
     expect(navigate).toHaveBeenCalledWith(["../user-subscription"], expect.anything());
   });
 });

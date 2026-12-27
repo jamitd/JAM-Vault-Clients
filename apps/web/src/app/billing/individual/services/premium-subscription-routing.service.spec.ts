@@ -16,6 +16,8 @@ describe("PremiumSubscriptionRoutingService", () => {
   const previewClient = mock<SubscriptionPreviewClient>();
   const logService = mock<LogService>();
 
+  const platformUtils = mock<PlatformUtilsService>();
+
   let sut: PremiumSubscriptionRoutingService;
 
   beforeEach(() => {
@@ -25,7 +27,6 @@ describe("PremiumSubscriptionRoutingService", () => {
     accountService.activeAccount$ = of({ id: "user-1" } as any);
     const billingState = mock<BillingAccountProfileStateService>();
     billingState.hasPremiumFromAnyOrganization$.mockReturnValue(of(false));
-    const platformUtils = mock<PlatformUtilsService>();
     platformUtils.isSelfHost.mockReturnValue(false);
 
     TestBed.configureTestingModule({
@@ -71,5 +72,14 @@ describe("PremiumSubscriptionRoutingService", () => {
       "Failed to fetch subscription for routing",
       error,
     );
+  });
+
+  it("always offers the page about the user's plan when self-hosted", async () => {
+    platformUtils.isSelfHost.mockReturnValue(true);
+
+    await expect(firstValueFrom(sut.getSubscriptionRoute$())).resolves.toBe(
+      "settings/subscription/user-subscription",
+    );
+    expect(previewClient.getAccountSubscriptionPreview).not.toHaveBeenCalled();
   });
 });
