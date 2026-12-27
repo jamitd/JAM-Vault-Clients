@@ -154,9 +154,7 @@ export class AppComponent implements OnDestroy, OnInit {
               type: "info",
             });
             if (emailVerificationConfirmed) {
-              this.platformUtilsService.launchUri(
-                "https://jamitd.co.uk/help/create-account/",
-              );
+              this.platformUtilsService.launchUri("https://jamitd.co.uk/help/create-account/");
             }
             break;
           }
