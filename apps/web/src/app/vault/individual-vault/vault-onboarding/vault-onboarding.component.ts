@@ -45,7 +45,8 @@ export class VaultOnboardingComponent implements OnInit, OnDestroy {
 
   readonly ciphers = input<CipherViewLike[]>();
 
-  readonly extensionUrl = signal("");
+  /** `null` until the browser's store lists the extension */
+  readonly extensionUrl = signal<string | null>(null);
   private readonly destroy$ = new Subject<void>();
   protected readonly isNewAccount = signal(false);
   private readonly onboardingReleaseDate = new Date("2024-04-02");
@@ -166,6 +167,9 @@ export class VaultOnboardingComponent implements OnInit, OnDestroy {
   }
 
   navigateToExtension() {
-    window.open(this.extensionUrl(), "_blank");
+    const url = this.extensionUrl();
+    if (url != null) {
+      window.open(url, "_blank");
+    }
   }
 }

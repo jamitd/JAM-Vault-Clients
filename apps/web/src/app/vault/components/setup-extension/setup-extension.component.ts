@@ -72,8 +72,8 @@ export class SetupExtensionComponent implements OnInit, OnDestroy {
   /** The current state of the setup extension component. */
   protected state: SetupExtensionState = SetupExtensionState.Loading;
 
-  /** Download Url for the extension based on the browser */
-  protected webStoreUrl: string = "";
+  /** Download Url for the extension based on the browser, `null` until its store lists it */
+  protected webStoreUrl: string | null = null;
 
   /** Reference to the add it later dialog */
   protected dialogRef: DialogRef | null = null;

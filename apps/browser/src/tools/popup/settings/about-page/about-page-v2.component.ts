@@ -20,9 +20,6 @@ import { PopupHeaderComponent } from "../../../../platform/popup/layout/popup-he
 import { PopupPageComponent } from "../../../../platform/popup/layout/popup-page.component";
 import { AboutDialogComponent } from "../about-dialog/about-dialog.component";
 
-// JAM Vault has no store listings yet. Replace this with the review page of each store as they go live.
-const RATE_URL = "https://jamitd.co.uk/download/";
-
 // FIXME(https://bitwarden.atlassian.net/browse/CL-764): Migrate to OnPush
 // eslint-disable-next-line @angular-eslint/prefer-on-push-component-change-detection
 @Component({
@@ -79,18 +76,6 @@ export class AboutPageV2Component {
       const env = await firstValueFrom(this.environmentService.environment$);
       const url = env.getWebVaultUrl();
       await BrowserApi.createNewTab(url);
-    }
-  }
-
-  async rate() {
-    const confirmed = await this.dialogService.openSimpleDialog({
-      title: { key: "continueToBrowserExtensionStore" },
-      content: { key: "continueToBrowserExtensionStoreDesc" },
-      type: "info",
-      acceptButtonText: { key: "continue" },
-    });
-    if (confirmed) {
-      await BrowserApi.createNewTab(RATE_URL);
     }
   }
 }

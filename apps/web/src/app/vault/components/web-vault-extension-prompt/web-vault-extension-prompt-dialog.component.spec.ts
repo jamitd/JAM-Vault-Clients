@@ -60,7 +60,7 @@ describe("WebVaultExtensionPromptDialogComponent", () => {
     it("sets webStoreUrl", () => {
       expect(getDevice).toHaveBeenCalled();
 
-      expect(component["webStoreUrl"]).toBe("https://jamitd.co.uk/download/#downloads-web-browser");
+      expect(component["webStoreUrl"]).toBeNull();
     });
   });
 

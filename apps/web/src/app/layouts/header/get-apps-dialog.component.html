@@ -1,0 +1,40 @@
+<bit-dialog [title]="'getApps' | i18n">
+  <ng-container bitDialogContent>
+    <bit-callout type="warning" [title]="'getAppsTestVersionsTitle' | i18n">
+      {{ "getAppsTestVersionsDesc" | i18n }}
+    </bit-callout>
+    <ul class="tw-m-0 tw-list-none tw-p-0">
+      @for (app of apps; track app.nameKey) {
+        <li
+          class="tw-flex tw-items-center tw-justify-between tw-gap-4 tw-border-0 tw-border-b tw-border-solid tw-border-secondary-300 tw-py-3 last:tw-border-b-0"
+        >
+          <span bitTypography="body1">{{ app.nameKey | i18n }}</span>
+          <span class="tw-flex tw-gap-4">
+            @for (download of app.downloads; track download.url) {
+              <a
+                bitLink
+                [href]="download.url"
+                rel="noreferrer"
+                [attr.aria-label]="
+                  ('getAppsDownload' | i18n) +
+                  ' ' +
+                  (app.nameKey | i18n) +
+                  (app.downloads.length > 1 ? ' (' + download.label + ')' : '')
+                "
+              >
+                {{ app.downloads.length > 1 ? download.label : ("getAppsDownload" | i18n) }}
+              </a>
+            } @empty {
+              <span class="tw-text-muted">{{ "comingSoon" | i18n }}</span>
+            }
+          </span>
+        </li>
+      }
+    </ul>
+  </ng-container>
+  <ng-container bitDialogFooter>
+    <button type="button" bitButton buttonType="secondary" bitDialogClose>
+      {{ "close" | i18n }}
+    </button>
+  </ng-container>
+</bit-dialog>

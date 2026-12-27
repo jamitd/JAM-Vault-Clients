@@ -3,6 +3,7 @@ import log from "electron-log";
 import { autoUpdater, UpdateDownloadedEvent, VerifyUpdateSupport } from "electron-updater";
 
 import { I18nService } from "@bitwarden/common/platform/abstractions/i18n.service";
+import { APP_DOWNLOADS_PAGE } from "@bitwarden/common/platform/misc/app-downloads";
 import { UrlType } from "@bitwarden/common/platform/misc/safe-urls";
 import { LogService } from "@bitwarden/logging";
 
@@ -48,9 +49,15 @@ export class UpdaterMain {
     // we need to do to properly support this. Due to capacity, we decided to
     // temporarily disable AppImage auto updates. See PM-41518.
     const linuxCanUpdate = false;
+    // Windows and Mac updates stay off until JAM Vault installers are signed. An unsigned update
+    // cannot be checked against its publisher, so "Check for updates" opens the downloads instead.
+    const installersAreSigned = false;
     const windowsCanUpdate =
-      process.platform === "win32" && !isWindowsStore() && !isWindowsPortable();
-    const macCanUpdate = process.platform === "darwin" && !isMacAppStore();
+      installersAreSigned &&
+      process.platform === "win32" &&
+      !isWindowsStore() &&
+      !isWindowsPortable();
+    const macCanUpdate = installersAreSigned && process.platform === "darwin" && !isMacAppStore();
     this.canUpdate =
       !this.userDisabledUpdates() && (linuxCanUpdate || windowsCanUpdate || macCanUpdate);
   }
@@ -141,10 +148,7 @@ export class UpdaterMain {
 
     if (!this.canUpdate) {
       if (withFeedback) {
-        void this.shell.openExternal(
-          "https://github.com/jamitd/JAM-Vault-Clients/releases",
-          UrlType.WebUrl,
-        );
+        void this.shell.openExternal(APP_DOWNLOADS_PAGE, UrlType.WebUrl);
       }
 
       return;

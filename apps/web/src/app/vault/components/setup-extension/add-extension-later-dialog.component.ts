@@ -27,8 +27,8 @@ export class AddExtensionLaterDialogComponent implements OnInit {
   private platformUtilsService = inject(PlatformUtilsService);
   private data: AddExtensionLaterDialogData = inject(DIALOG_DATA);
 
-  /** Download Url for the extension based on the browser */
-  protected webStoreUrl: string = "";
+  /** Download Url for the extension based on the browser, `null` until its store lists it */
+  protected webStoreUrl: string | null = null;
 
   ngOnInit(): void {
     this.webStoreUrl = getWebStoreUrl(this.platformUtilsService.getDevice());

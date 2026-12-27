@@ -27,7 +27,7 @@
   "generateUpdatesFilesForAllChannels": true,
   "publish": {
     "provider": "generic",
-    "url": "https://artifacts.jamitd.co.uk/desktop"
+    "url": "https://github.com/jamitd/JAM-Vault-Clients/releases/download/test-downloads"
   },
   "mac": {
     "electronUpdaterCompatibility": ">=0.0.1",
@@ -94,7 +94,7 @@
   },
   "win": {
     "electronUpdaterCompatibility": ">=0.0.1",
-    "target": ["portable", "nsis-web", "appx"],
+    "target": ["portable", "nsis", "appx"],
     "signExts": [".dll", ".node"],
     "signtoolOptions": {
       "sign": "./sign.js",
@@ -185,7 +185,7 @@
     },
     "provisioningProfile": "jamvault_stable_desktop_appstore.provisionprofile"
   },
-  "nsisWeb": {
+  "nsis": {
     "oneClick": false,
     "perMachine": false,
     "allowToChangeInstallationDirectory": false,

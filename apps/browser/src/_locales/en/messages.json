@@ -9713,5 +9713,17 @@
   },
   "serverSourceCode": {
     "message": "Source code for the server"
+  },
+  "comingSoon": {
+    "message": "Coming soon"
+  },
+  "downloadTestVersionFor": {
+    "message": "Download the test version for $SYSTEM$",
+    "placeholders": {
+      "system": {
+        "content": "$1",
+        "example": "Windows"
+      }
+    }
   }
 }

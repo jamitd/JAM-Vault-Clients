@@ -99,25 +99,9 @@ describe("VaultOnboardingComponent", () => {
   });
 
   describe("setInstallExtLink", () => {
-    it("should set extensionUrl to Chrome Web Store when isChrome is true", async () => {
-      jest.spyOn((component as any).platformUtilsService, "isChrome").mockReturnValue(true);
-      const expected = "https://jamitd.co.uk/download/#downloads-web-browser";
+    it("has no link while no store lists the extension", async () => {
       await component.ngOnInit();
-      expect(component.extensionUrl()).toEqual(expected);
-    });
-
-    it("should set extensionUrl to Firefox Store when isFirefox is true", async () => {
-      jest.spyOn((component as any).platformUtilsService, "isFirefox").mockReturnValue(true);
-      const expected = "https://jamitd.co.uk/download/#downloads-web-browser";
-      await component.ngOnInit();
-      expect(component.extensionUrl()).toEqual(expected);
-    });
-
-    it("should set extensionUrl when isSafari is true", async () => {
-      jest.spyOn((component as any).platformUtilsService, "isSafari").mockReturnValue(true);
-      const expected = "https://jamitd.co.uk/download/#downloads-web-browser";
-      await component.ngOnInit();
-      expect(component.extensionUrl()).toEqual(expected);
+      expect(component.extensionUrl()).toBeNull();
     });
   });
 

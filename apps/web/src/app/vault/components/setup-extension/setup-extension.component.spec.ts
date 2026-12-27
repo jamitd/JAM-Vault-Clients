@@ -63,8 +63,8 @@ describe("SetupExtensionComponent", () => {
     expect(spinner.nativeElement.title).toBe("loading");
   });
 
-  it("sets webStoreUrl", () => {
-    expect(component["webStoreUrl"]).toBe("https://jamitd.co.uk/download/#downloads-web-browser");
+  it("has no store link while no store lists the extension", () => {
+    expect(component["webStoreUrl"]).toBeNull();
   });
 
   describe("initialization", () => {

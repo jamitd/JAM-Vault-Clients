@@ -2,7 +2,6 @@ import { ComponentFixture, TestBed } from "@angular/core/testing";
 import { By } from "@angular/platform-browser";
 import { BehaviorSubject } from "rxjs";
 
-import { DeviceType } from "@bitwarden/common/enums";
 import { I18nService } from "@bitwarden/common/platform/abstractions/i18n.service";
 import { PlatformUtilsService } from "@bitwarden/common/platform/abstractions/platform-utils.service";
 
@@ -15,7 +14,6 @@ import { BrowserExtensionPromptInstallComponent } from "./browser-extension-prom
 
 describe("BrowserExtensionInstallComponent", () => {
   let fixture: ComponentFixture<BrowserExtensionPromptInstallComponent>;
-  let component: BrowserExtensionPromptInstallComponent;
   const pageState$ = new BehaviorSubject(BrowserPromptState.Loading);
 
   const getDevice = jest.fn();
@@ -40,7 +38,6 @@ describe("BrowserExtensionInstallComponent", () => {
     }).compileComponents();
 
     fixture = TestBed.createComponent(BrowserExtensionPromptInstallComponent);
-    component = fixture.componentInstance;
     fixture.detectChanges();
   });
 
@@ -74,72 +71,9 @@ describe("BrowserExtensionInstallComponent", () => {
       expect(errorText.textContent).toBe("doNotHaveExtension");
     });
 
-    it("links to JAM Vault installation page by default", () => {
-      const link = fixture.debugElement.query(By.css("a")).nativeElement;
-
-      expect(link.getAttribute("href")).toBe(
-        "https://jamitd.co.uk/download/#downloads-web-browser",
-      );
-    });
-
-    it("links to JAM Vault installation page for Chrome", () => {
-      getDevice.mockReturnValue(DeviceType.ChromeBrowser);
-      component.ngOnInit();
-      fixture.detectChanges();
-
-      const link = fixture.debugElement.query(By.css("a")).nativeElement;
-
-      expect(link.getAttribute("href")).toBe(
-        "https://jamitd.co.uk/download/#downloads-web-browser",
-      );
-    });
-
-    it("links to JAM Vault installation page for Firefox", () => {
-      getDevice.mockReturnValue(DeviceType.FirefoxBrowser);
-      component.ngOnInit();
-      fixture.detectChanges();
-
-      const link = fixture.debugElement.query(By.css("a")).nativeElement;
-
-      expect(link.getAttribute("href")).toBe(
-        "https://jamitd.co.uk/download/#downloads-web-browser",
-      );
-    });
-
-    it("links to JAM Vault installation page for Safari", () => {
-      getDevice.mockReturnValue(DeviceType.SafariBrowser);
-      component.ngOnInit();
-      fixture.detectChanges();
-
-      const link = fixture.debugElement.query(By.css("a")).nativeElement;
-
-      expect(link.getAttribute("href")).toBe(
-        "https://jamitd.co.uk/download/#downloads-web-browser",
-      );
-    });
-
-    it("links to JAM Vault installation page for Opera", () => {
-      getDevice.mockReturnValue(DeviceType.OperaBrowser);
-      component.ngOnInit();
-      fixture.detectChanges();
-
-      const link = fixture.debugElement.query(By.css("a")).nativeElement;
-
-      expect(link.getAttribute("href")).toBe(
-        "https://jamitd.co.uk/download/#downloads-web-browser",
-      );
-    });
-
-    it("links to JAM Vault installation page for Edge", () => {
-      getDevice.mockReturnValue(DeviceType.EdgeBrowser);
-      component.ngOnInit();
-      fixture.detectChanges();
-
-      const link = fixture.debugElement.query(By.css("a")).nativeElement;
-
-      expect(link.getAttribute("href")).toBe(
-        "https://jamitd.co.uk/download/#downloads-web-browser",
-      );
+    it("says the extension is coming soon while no store lists it", () => {
+      expect(fixture.nativeElement.textContent).toContain("comingSoon");
+      expect(fixture.debugElement.query(By.css("a"))).toBeNull();
     });
   });
 });
