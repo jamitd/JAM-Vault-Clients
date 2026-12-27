@@ -1,0 +1,55 @@
+<app-header></app-header>
+
+<bit-container>
+  @if (request() === null) {
+    <bit-callout type="warning">{{ "newSharedFolderBadLink" | i18n }}</bit-callout>
+  } @else if (request() && loaded()) {
+    @let link = request()!;
+    @if (existing(); as folder) {
+      <p bitTypography="body1" class="tw-max-w-2xl tw-break-words" role="status">
+        {{ "newSharedFolderExists" | i18n: folder.name }}
+      </p>
+      <button
+        id="new-shared-folder_button_use-existing"
+        type="button"
+        bitButton
+        buttonType="primary"
+        (click)="useExisting()"
+      >
+        {{ "goBackTo" | i18n: link.returnTo.host }}
+      </button>
+    } @else {
+      <p bitTypography="body1" class="tw-max-w-2xl">
+        {{ "newSharedFolderDesc" | i18n: link.returnTo.host }}
+      </p>
+      <dl class="tw-max-w-2xl">
+        <dt class="tw-font-medium">{{ "name" | i18n }}</dt>
+        <dd class="tw-mb-4 tw-break-words">{{ link.name }}</dd>
+        <dt class="tw-font-medium">{{ "access" | i18n }}</dt>
+        <dd class="tw-break-words">
+          @if (parent(); as parent) {
+            {{ "newSharedFolderSameAccess" | i18n: parent.name }}
+          } @else {
+            {{ "newSharedFolderOnlyYou" | i18n }}
+          }
+        </dd>
+      </dl>
+      @if (link.parent && !parent()) {
+        <bit-callout type="info">
+          {{ "newSharedFolderNoParent" | i18n: link.parent }}
+        </bit-callout>
+      }
+      <button
+        id="new-shared-folder_button_create"
+        type="button"
+        bitButton
+        buttonType="primary"
+        [bitAction]="create"
+      >
+        {{ "createSharedFolder" | i18n }}
+      </button>
+    }
+  } @else {
+    <bit-icon name="bwi-spinner" class="bwi-spin" [ariaLabel]="'loading' | i18n" />
+  }
+</bit-container>

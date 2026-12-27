@@ -19,6 +19,7 @@ import { FeatureFlag } from "@bitwarden/common/enums/feature-flag.enum";
 import { deepLinkGuard } from "../../auth/guards/deep-link/deep-link.guard";
 import { PAM_ORG_ADMIN_ROUTE } from "../../pam/pam-org-admin-route.token";
 import { PartnerApprovalsComponent } from "../../partner/approvals/partner-approvals.component";
+import { NewSharedFolderComponent } from "../../partner/new-shared-folder/new-shared-folder.component";
 import { PartnerSharedFoldersComponent } from "../../partner/shared-folders/partner-shared-folders.component";
 
 import { VaultModule } from "./collections/vault.module";
@@ -85,6 +86,13 @@ const routes: Routes = [
         component: PartnerSharedFoldersComponent,
         canActivate: [organizationPermissionsGuard((org) => org.isAdmin)],
         data: { titleId: "sharedFolders" },
+      },
+      {
+        path: "new-shared-folder",
+        component: NewSharedFolderComponent,
+        // Others are not told about folders they cannot open, so could make a second one by mistake.
+        canActivate: [organizationPermissionsGuard((org) => org.isAdmin)],
+        data: { titleId: "newSharedFolder" },
       },
       {
         path: "billing",

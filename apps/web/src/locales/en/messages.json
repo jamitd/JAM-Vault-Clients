@@ -23354,5 +23354,62 @@
         "example": "14 Mar 2027"
       }
     }
+  },
+  "newSharedFolder": {
+    "message": "New shared folder"
+  },
+  "createSharedFolder": {
+    "message": "Create shared folder"
+  },
+  "newSharedFolderDesc": {
+    "message": "$SITE$ asked for this shared folder. Nothing is made until you select Create shared folder.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "crm.example.com"
+      }
+    }
+  },
+  "newSharedFolderSameAccess": {
+    "message": "The same people and groups as $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1",
+        "example": "Customers"
+      }
+    }
+  },
+  "newSharedFolderOnlyYou": {
+    "message": "Only you are added to it for now"
+  },
+  "newSharedFolderNoParent": {
+    "message": "There is no shared folder called $FOLDER$. To give your team access to new folders automatically, make one with that name first and add the team to it.",
+    "placeholders": {
+      "folder": {
+        "content": "$1",
+        "example": "Customers"
+      }
+    }
+  },
+  "newSharedFolderExists": {
+    "message": "This shared folder has already been made. It is called $FOLDER$.",
+    "placeholders": {
+      "folder": {
+        "content": "$1",
+        "example": "Customers/Acme Ltd"
+      }
+    }
+  },
+  "newSharedFolderBadLink": {
+    "message": "This link is incomplete, or leads to a site that JAM Vault does not trust. Go back to where you found it and try again."
+  },
+  "goBackTo": {
+    "message": "Go back to $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "crm.example.com"
+      }
+    }
   }
 }
