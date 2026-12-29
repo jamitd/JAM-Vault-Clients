@@ -29,12 +29,16 @@ export function buildFlightRecorderCsvExport(
     process: e.process,
   }));
 
-  const blobData = papa.unparse(rows, {
-    columns: [...CSV_COLUMNS],
-    header: true,
-    quotes: true,
-    escapeFormulae: ESCAPED_PREFIX,
-  });
+  // Otherwise the file for an empty log would hold only the column names.
+  const blobData =
+    rows.length === 0
+      ? ""
+      : papa.unparse(rows, {
+          columns: [...CSV_COLUMNS],
+          header: true,
+          quotes: true,
+          escapeFormulae: ESCAPED_PREFIX,
+        });
 
   const datePart = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
   const fileName = `JAM-Vault-diagnostic-report-${datePart}.csv`;
